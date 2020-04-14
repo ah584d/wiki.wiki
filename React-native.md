@@ -1,3 +1,22 @@
+### ********************** General ********************
+expo cli vs react-native cli (npx)
+
+- A React Native app created with the react-native init command is said to be a pure React Native app
+- expo better than npx it has ExpoKit , many tools and a smaller boilerplate to create a project
+- I encourage you start by using Expo for your React Native development workflow, unless you’re sure you’ll need access to the native code.
+- Expo is usually the best starting place. It significantly improves the quality of life during development, streamlines push notifications and publishing to the store, and provides a wealth of features via the Expo SDK.
+
+I used expo to create where are my stuff, and i installed both cli, npm install -g expo-cli , and react-native-cli
+
+* run with expo
+ - npm run web
+
+* run with npx
+ - npx react-native run-android
+
+* In-App Developer Menu
+ - command + m
+
 ### ********************** General android configuration ********************
 export ANDROID_HOME=$HOME/Library/Android/sdk
 export PATH=$PATH:$ANDROID_HOME/emulator
