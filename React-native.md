@@ -44,6 +44,7 @@ avd mac in command line without launching android studio:
     *  ~/Library/Android/sdk/emulator/emulator @galaxy_4_mini_API_28
 
 ### ********************** Debug with vs code [prefered] ********************
+1. make sure any debug session is opened in chrome (from running `react-native run-android` it opens a debug session in chrome)
 1. open emulator
 2. click on run debug android [from within vscode] ---> the app will be loaded in the emulator
 3. Ctrl+ m on emulator and choose 'debug'
