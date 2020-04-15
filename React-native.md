@@ -17,9 +17,13 @@ I used expo to create where are my stuff, and i installed both cli, npm install 
 * In-App Developer Menu
  - command + m
 
+***
+
 ### ********************** react native cli ********************
 * react-native start //starts the webserver 
 * Using react-native start when app already installed on device. Using react-native run-ios when we need to install app on device and start the server. 
+
+***
 
 ### ********************** General android configuration ********************
 export ANDROID_HOME=$HOME/Library/Android/sdk
@@ -29,6 +33,8 @@ export PATH=$PATH:$ANDROID_HOME/tools/bin
 export PATH=$PATH:$ANDROID_HOME/platform-tools
 export ANDROID_SDK=$HOME/Library/Android/sdk
 export PATH=$ANDROID_SDK/emulator:$ANDROID_SDK/tools:$PATH
+
+***
 
 ### ********************** emulator command line ********************
 avd mac in command line without launching android studio:
@@ -43,6 +49,8 @@ avd mac in command line without launching android studio:
     *  ~/Library/Android/sdk/emulator/emulator @Pixel_3a_XL_API_28
     *  ~/Library/Android/sdk/emulator/emulator @galaxy_4_mini_API_28
 
+***
+
 ### ********************** Debug with vs code [prefered] ********************
 1. make sure any debug session is opened in chrome (from running `react-native run-android` it opens a debug session in chrome)
 1. open emulator
@@ -50,11 +58,15 @@ avd mac in command line without launching android studio:
 3. Ctrl+ m on emulator and choose 'debug'
 4. you can use the breakpoints into vs code
 
+***
+
 ### ********************** Debug in chome ********************
 1. open emulator
 2. npm run android
 3. chrome will be opened at : http://localhost:8081/debugger-ui/
 4. in Emulator Ctrl + D will activate debug and in source file in chrome we could debug only JS files
+
+***
 
 ### ********************** Debug with react-devtools ********************
 1. Install the react-devtools package globally using this command : npm install -g react-devtools
@@ -66,6 +78,8 @@ avd mac in command line without launching android studio:
 
 click toggle inspector from the developper menu
 
+***
+
 ### ********************** Emulator ********************
 
  * clean up old application
@@ -74,3 +88,8 @@ click toggle inspector from the developper menu
     Tools > Android > AVD Manager
     Select your emulator device
     Click "Wipe data"
+
+***
+
+### ********************** Troubleshooting ********************
+ * if you don't see your modification into the emulator, wide the emulator and make sure you don't have another debug session running in chrome
