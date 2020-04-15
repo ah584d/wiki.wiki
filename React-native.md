@@ -55,12 +55,12 @@ avd mac in command line without launching android studio:
 1. make sure any debug session is opened in chrome (from running `react-native run-android` it opens a debug session in chrome)
 1. open emulator
 2. click on run debug android [from within vscode] ---> the app will be loaded in the emulator
-3. Ctrl+ m on emulator and choose 'debug'
+3. Ctrl+ m on emulator and choose 'debug' [make sure you have clicked also on enable fast refresh and have tsc -w in package.json]
 4. you can use the breakpoints into vs code
 
 ***
 
-### ********************** Debug in chome ********************
+### ********************** Debug in chrome ********************
 1. open emulator
 2. npm run android
 3. chrome will be opened at : http://localhost:8081/debugger-ui/
@@ -70,13 +70,13 @@ avd mac in command line without launching android studio:
 
 ### ********************** Debug with react-devtools ********************
 1. Install the react-devtools package globally using this command : npm install -g react-devtools
-2. Goto your Project Directory and run project : npm run android
+2. Go to your Project Directory and run project : npm run android
 3. Open other command prompt and goto at Project Directory and run following command: npx react-devtools 
 4. It will open "React Developer Tools"
-5. Now at Emulator press Ctrl+M and select DEBUG and then 'Toggle Inspector' whil the app is connected to debugger tool
+5. Now at Emulator press Ctrl+M and select DEBUG and then 'Toggle Inspector' while the app is connected to debugger tool
 6. Now you can inspect in React Developer Tools
 
-click toggle inspector from the developper menu
+click toggle inspector from the developer menu
 
 ***
 
@@ -93,3 +93,6 @@ click toggle inspector from the developper menu
 
 ### ********************** Troubleshooting ********************
  * if you don't see your modification into the emulator, wide the emulator and make sure you don't have another debug session running in chrome
+
+ * Invariant Violation: Module AppRegistry is not a registered callable module (calling runApplication)
+  - run npm server again [react-native start], it occurs after adding new lib in package.json
