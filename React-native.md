@@ -17,6 +17,8 @@ I used expo to create where are my stuff, and i installed both cli, npm install 
 * In-App Developer Menu
  - command + m
 
+* react-native start //starts the webserver 
+* Using react-native start when app already installed on device. Using react-native run-ios when we need to install app on device and start the server. 
 ### ********************** General android configuration ********************
 export ANDROID_HOME=$HOME/Library/Android/sdk
 export PATH=$PATH:$ANDROID_HOME/emulator
