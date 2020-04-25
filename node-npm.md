@@ -1,3 +1,3 @@
-npm login
-npm version patch
-npm publish
+* npm login
+* npm version patch
+* npm publish
