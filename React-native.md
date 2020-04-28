@@ -1,4 +1,4 @@
-### ********************** General ********************
+## General
 expo cli vs react-native cli (npx)
 
 - A React Native app created with the react-native init command is said to be a pure React Native app
@@ -17,15 +17,10 @@ I used expo to create where are my stuff, and i installed both cli, npm install 
 * In-App Developer Menu
  - command + m
 
-***
-
-### ********************** react native cli ********************
-* react-native start //starts the webserver 
+## React-native cli 
 * Using react-native start when app already installed on device. Using react-native run-ios when we need to install app on device and start the server. 
 
-***
-
-### ********************** General android configuration ********************
+## General android configuration
 export ANDROID_HOME=$HOME/Library/Android/sdk
 export PATH=$PATH:$ANDROID_HOME/emulator
 export PATH=$PATH:$ANDROID_HOME/tools
@@ -34,9 +29,7 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 export ANDROID_SDK=$HOME/Library/Android/sdk
 export PATH=$ANDROID_SDK/emulator:$ANDROID_SDK/tools:$PATH
 
-***
-
-### ********************** emulator command line ********************
+## Emulator command line
 avd mac in command line without launching android studio:
 
 1. list emulator availables:
@@ -49,26 +42,29 @@ avd mac in command line without launching android studio:
     *  ~/Library/Android/sdk/emulator/emulator @Pixel_3a_XL_API_28
     *  ~/Library/Android/sdk/emulator/emulator @galaxy_4_mini_API_28
 
-***
+## Emulator troubleshooting
 
-### ********************** Debug with vs code [prefered] ********************
+ * clean up old application
+   In Android Studio go to:
+
+    Tools > Android > AVD Manager
+    Select your emulator device
+    Click "Wipe data"
+
+## Debug with vs code [preferred]
 1. make sure any debug session is opened in chrome (from running `react-native run-android` it opens a debug session in chrome)
 1. open emulator
 2. click on run debug android [from within vscode] ---> the app will be loaded in the emulator
 3. Ctrl+ m on emulator and choose 'debug' [make sure you have clicked also on enable fast refresh and have tsc -w in package.json]
 4. you can use the breakpoints into vs code
 
-***
-
-### ********************** Debug in chrome ********************
+## Debug in chrome
 1. open emulator
 2. npm run android
 3. chrome will be opened at : http://localhost:8081/debugger-ui/
 4. in Emulator Ctrl + D will activate debug and in source file in chrome we could debug only JS files
 
-***
-
-### ********************** Debug with react-devtools ********************
+## Debug with react-devtools
 1. Install the react-devtools package globally using this command : npm install -g react-devtools
 2. Go to your Project Directory and run project : npm run android
 3. Open other command prompt and goto at Project Directory and run following command: npx react-devtools 
@@ -78,20 +74,7 @@ avd mac in command line without launching android studio:
 
 click toggle inspector from the developer menu
 
-***
-
-### ********************** Emulator ********************
-
- * clean up old application
-   In Android Studio go to:
-
-    Tools > Android > AVD Manager
-    Select your emulator device
-    Click "Wipe data"
-
-***
-
-### ********************** Troubleshooting ********************
+## Troubleshooting
  * if you don't see your modification into the emulator, wide the emulator and make sure you don't have another debug session running in chrome
 
  * Invariant Violation: Module AppRegistry is not a registered callable module (calling runApplication)
