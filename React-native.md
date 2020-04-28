@@ -57,7 +57,9 @@ avd mac in command line without launching android studio:
 2. click on run debug android [from within vscode] ---> the app will be loaded in the emulator
 3. Ctrl+ m on emulator and choose 'debug' [make sure you have clicked also on enable fast refresh and have tsc -w in package.json]
 4. you can use the breakpoints into vs code
-
+![](https://github.com/ah584d/wiki/blob/master/pictures/react-native/vscode_1.jpg)
+![](https://github.com/ah584d/wiki/blob/master/pictures/react-native/vscode2.jpg)
+![](https://github.com/ah584d/wiki/blob/master/pictures/react-native/vscode_3.jpg)
 ## Debug in chrome
 1. open emulator
 2. npm run android
