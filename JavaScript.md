@@ -20,24 +20,18 @@ console.log(nameB);
 
 
 
----------------------- Angular ------------------------------
+## AngularJS
 
-
----------------------------------------------------------------------------------------------------------
-BINDING
----------------------------------------------------------------------------------------------------------
-
+### BINDING
 ng-bind has one-way data binding ($scope --> view). It has a shortcut {{ val }} which displays the scope value $scope.val inserted into html where val is a variable name.
 
 ng-model is intended to be put inside of form elements and has two-way data binding ($scope --> view and view --> $scope) e.g. <input ng-model="val"/>.
 
-
-
- tinyurl.com/AngularJSDemos
- builtwith.angularjs.org
- angular-ui.github.io
- mgcrea.github.io/angular-strap
- pluralsight.com
+* tinyurl.com/AngularJSDemos
+* builtwith.angularjs.org
+* angular-ui.github.io
+* mgcrea.github.io/angular-strap
+* pluralsight.com
 
  data-ng-app="  <!-- avraham : this is the way to bind field content to a variable -->"
  data-ng-model="inputField"   {{binding data to var inputField}}
@@ -49,18 +43,11 @@ view <-- $scope --> controller
 The function SearchController will get $ scope and it will able to communicate
 between view and controller
 
- var app = angular.module('myApp', []);   in the [] we get the dependency injection
+var app = angular.module('myApp', []);   in the [] we get the dependency injection
 
+data-ng-app="" adding it will break the appli
 
-
-
- data-ng-app="" adding it will break the appli
-
-
-
----------------------------------------------------------------------------------------------------------
-FORM VALIDATION
----------------------------------------------------------------------------------------------------------
+### FORM VALIDATION
 
     $pristine: It will be TRUE, if the user has not interacted with the form yet
     $dirty: It will be TRUE, if the user has already interacted with the form.
@@ -70,9 +57,9 @@ FORM VALIDATION
         keys are validation tokens (error names)
         values are arrays of controls or forms that are invalid with given error.
 
----------------------------------------------------------------------------------------------------------
-directive
----------------------------------------------------------------------------------------------------------
+
+### Directive
+
 
     @ Attribute string binding
     = Two-way model binding
