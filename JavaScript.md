@@ -226,6 +226,12 @@ const {value, name, age} = {'value': 'eeret', 'name':'fhghgj', 'age':3434}
     	c: new value
     }
 
+adding a key on condition:
+
+const buildAnObjectFromAQuery = query => ({
+  ...query.foo && { foo: query.foo },
+  ...query.bar && { bar: query.bar },
+});
 
 - https://pawelgrzybek.com/til-the-power-of-json-stringify-replacer-parameter/
 
