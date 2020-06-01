@@ -233,7 +233,7 @@ use myArray.map((itemMember:type)=>{return itemMember +1}) to transform existing
 find
 reject
 
-## AngularJS
+# AngularJS
 
 ### BINDING
 ng-bind has one-way data binding ($scope --> view). It has a shortcut {{ val }} which displays the scope value $scope.val inserted into html where val is a variable name.
@@ -273,7 +273,6 @@ data-ng-app="" adding it will break the appli
 
 ### Directive
 
-
     @ Attribute string binding
     = Two-way model binding
     & Callback method binding
@@ -292,7 +291,7 @@ data-ng-app="" adding it will break the appli
 5. entryComponents:
 
 
-## TS
+# TS
 
 ### pair object definition:
 ```
@@ -337,7 +336,7 @@ export type RequestStatus  = 'loading' | 'idle' | 'error';
 
 ```
 
-## Rx/JS
+# Rx/JS
 
  * use switMap if the return value is an observable
  * use map when you return an object which is not an observable
