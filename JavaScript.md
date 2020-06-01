@@ -49,26 +49,26 @@ const {value, name, age} = {'value': 'eeret', 'name':'fhghgj', 'age':3434}
 
 ### Using Object destructuring and Property Shorthand
 ```
-  const object = { a: 5, b: 6, c: 7  };
-  const objectWithPickedProps = (({ a, c }) => ({ a, c }))(object);
+const object = { a: 5, b: 6, c: 7  };
+const objectWithPickedProps = (({ a, c }) => ({ a, c }))(object);
 
-  console.log(objectWithPickedProps); // { a: 5, c: 7 }
+console.log(objectWithPickedProps); // { a: 5, c: 7 }
 ```
-### Equivalents syntaxes
+### Equivalents syntaxs
 ```
 Following snippet :
 const subFlowParams = (({ organization, project , env: flowEnvironment }) => ({ organization, project, flowEnvironment }))(flowParams);
 
-const subflowServiceParams = (({ contextPath:flowUri, hostAddress }) => ({ flowUri, hostAddress }))(flowServiceParams);
+const subflowServiceParams = (({ contextPath:flowUri, hostAddress }) => ({ flowUri, hostAddress}))(flowServiceParams);
 
-		const iFlowBaseUrl = {...subFlowParams, ...subflowServiceParams,
-			namespace: this.defaultNamespace,
-			version: DEFAULT_VERSION,
-			envType: this.envType,
-			properties: null,
-			routeOffer: 'DEFAULT',
-			grmEnv: this.getGrmEnv(flowParams)
-		    };
+const iFlowBaseUrl = {...subFlowParams, ...subflowServiceParams,
+		namespace: this.defaultNamespace,
+		version: DEFAULT_VERSION,
+		envType: this.envType,
+		properties: null,
+		routeOffer: 'DEFAULT',
+		grmEnv: this.getGrmEnv(flowParams)
+};
 ```
 is the same as same as:
 ```
@@ -91,25 +91,25 @@ return {
 
 pass the full object as parameter and split it in the function signature
 ```
- function removeBreakpoint({ url, line, column }) {
+function removeBreakpoint({ url, line, column }) {
   // ...
- }
+}
 ```
 ### Spread operator
 ```
-    let copyObject = {
-    	a: originalObject.a,
-    	b: originalObject.b
-    	c: new value
-    }
-    is equivalent to
+let copyObject = {
+   a: originalObject.a,
+   b: originalObject.b
+   c: new value
+}
+is equivalent to
 
-    let copyObject = {
-    	...originalObject,
-    	c: new value
-    }
+let copyObject = {
+   ...originalObject,
+   c: new value
+}
 ```
-### dding a key on condition:
+### Adding a key on condition:
 ```
 const buildAnObjectFromAQuery = query => ({
   ...query.foo && { foo: query.foo },
@@ -118,29 +118,30 @@ const buildAnObjectFromAQuery = query => ({
 ```
 - https://pawelgrzybek.com/til-the-power-of-json-stringify-replacer-parameter/
 ```
-    const dude = {
-      name: "Pawel",
-      friends: new Set(["Dan", "Pedro", "Mr Gregory"])
-    };
-    const dudeStringified = JSON.stringify(dude, (key, value) =>
-      value instanceof Set ? [...value] : value
-    );
+const dude = {
+    name: "Pawel",
+    friends: new Set(["Dan", "Pedro", "Mr Gregory"])
+};
+const dudeStringified = JSON.stringify(dude, (key, value) =>
+    value instanceof Set ? [...value] : value
+);
 
-    console.log(dudeStringified);
-    // {"name":"Pawel","friends":["Dan","Pedro","Mr Gregory"]}
+console.log(dudeStringified);
+// {"name":"Pawel","friends":["Dan","Pedro","Mr Gregory"]}
 ```
 ### Get Unique Values of an Array
 ```
-    var j = [...new Set([1, 2, 3, 3])]
-    >> [1, 2, 3]
+var j = [...new Set([1, 2, 3, 3])]
+>> [1, 2, 3]
 ```
 ### Create Empty Objects
-    Sure you can create an object that seems empty with {}, but that object still has a __proto__ and the usual hasOwnProperty and other object methods. There is a way, however, to create a pure "dictionary" object:
-    let dict = Object.create(null);
+Sure you can create an object that seems empty with {}, but that object still has a __proto__ and the usual hasOwnProperty and other object methods. There is a way, however, to create a pure "dictionary" object:
+```
+let dict = Object.create(null);
 
-    // dict.__proto__ === "undefined"
-    // No object properties exist until you add them
-
+// dict.__proto__ === "undefined"
+// No object properties exist until you add them
+```
 ### Assign default values to object use Object.assign
 ```
     Object.assign(target, source_1, ..., source_n)// it read from right to left
@@ -168,9 +169,9 @@ const buildAnObjectFromAQuery = query => ({
 ```
 
 ### Convert arrays element types:
-    // number to strings
-    var strArr = [1,2,3,4,5].map(String);
-    // ["1","2","3","4","5"]
+// number to strings
+var strArr = [1,2,3,4,5].map(String);
+// ["1","2","3","4","5"]
 
 https://blog.bitsrc.io/6-tricks-with-resting-and-spreading-javascript-objects-68d585bdc83
 
@@ -219,6 +220,18 @@ https://blog.bitsrc.io/6-tricks-with-resting-and-spreading-javascript-objects-68
     console.log(usersAge);
 
     // outputs: {John: 49, Frank: 25, David: 36}
+
+### Parsing
+
+lodash loops objects property while native filter/map loops maps
+
+use filter to exclude a member of an arrays: myArray.filter((property:string)=>{ return property.name==='coucou'})
+use Object.keys(obj).forEach((property:string)=>{}) to loop key object
+use let keys = Array.from( myMap.keys() ); to get array containing a map keys
+use _.forEach(obj, (property:ValueType)=>{}) to loop values object
+use myArray.map((itemMember:type)=>{return itemMember +1}) to transform existing array
+find
+reject
 
 ## AngularJS
 
@@ -270,50 +283,38 @@ data-ng-app="" adding it will break the appli
     The '=' binding is intended for structured data that should be shared between scopes
     The '&' binding is intended for repeatedly executing an expression that is bound to the parent scope
 
----------------------------------------------------------------------------------------------------------
-Angular 2
----------------------------------------------------------------------------------------------------------
 
+## Angular X
 1. add reference in the components index
 2. add reference in the module index
 3. @ViewChild('modal') _modal;  will get the html object #modal="bs-modal"
 4. call function after view rendered:ngAfterViewChecked
 5. entryComponents:
----------------------------------------------------------------------------------------------------------
-Parsing
----------------------------------------------------------------------------------------------------------
 
-lodash loops objects property while native filter/map loops maps
 
-use filter to exclude a member of an arrays: myArray.filter((property:string)=>{ return property.name==='coucou'})
-use Object.keys(obj).forEach((property:string)=>{}) to loop key object
-use let keys = Array.from( myMap.keys() ); to get array containing a map keys
-use _.forEach(obj, (property:ValueType)=>{}) to loop values object
-use myArray.map((itemMember:type)=>{return itemMember +1}) to transform existing array
-find
-reject
----------------------------------------------------------------------------------------------------------
-TS
----------------------------------------------------------------------------------------------------------
-* pair object definition:
+## TS
+
+### pair object definition:
+```
 { [id: string]: number; }
-
-
-* Map
+```
+### Map
+```
 var arr : { [key:string]:number; } = {};
 var arr = new Map<string, any>();
-
-* get function arguments as an array
+```
+### get function arguments as an array
+```
 style('opacity', (...args)=> {
                 let index = args[1];
 				});
-
-* use TS type from third party in ng1
+```
+### use TS type from third party in ng1
 
 declare var Expo:any; and then you could use the type Expo
 
-* singleton
-
+### singleton
+```
 class MyClass
 {
     private static _instance: MyClass;
@@ -334,10 +335,9 @@ const myClassInstance = MyClass.Instance;
 
 export type RequestStatus  = 'loading' | 'idle' | 'error';
 
+```
 
- ---------------------------------------------------------------------------------------------------------
- Rx/JS
- ---------------------------------------------------------------------------------------------------------
+## Rx/JS
 
  * use switMap if the return value is an observable
  * use map when you return an object which is not an observable
