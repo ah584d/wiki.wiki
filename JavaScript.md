@@ -1,5 +1,5 @@
 # General JS
-## Function parameter passed by value or reference
+### Function parameter passed by value or reference
 It's always pass by value, but for objects the value of the variable is a reference. Because of this, when you pass an object and change its members, those changes persist outside of the function. This makes it look like pass by reference. But if you actually change the value of the object variable you will see that the change does not persist, proving it's really pass by value.
 ```
 Example:
@@ -25,7 +25,7 @@ changeMember(x);
 console.log("after changeMember: " + x.member); /* change persists */
 ```
 
-## Promises
+### Promises
 * https://italonascimento.github.io/applying-a-timeout-to-your-promises/
 
 ## Destructuring
@@ -42,25 +42,24 @@ console.log(nameB);
 // "Flexo"
 ```
 
-## Destructuring Aliases
+### Destructuring Aliases
 ```
 const {value, name, age} = {'value': 'eeret', 'name':'fhghgj', 'age':3434}
 ```
 
-## Using Object Destructuring and Property Shorthand
+### Using Object destructuring and Property Shorthand
 ```
   const object = { a: 5, b: 6, c: 7  };
   const objectWithPickedProps = (({ a, c }) => ({ a, c }))(object);
 
-   console.log(objectWithPickedProps); // { a: 5, c: 7 }
+  console.log(objectWithPickedProps); // { a: 5, c: 7 }
 ```
-## Equivalent syntax
+### Equivalents syntaxes
+```
+Following snippet :
+const subFlowParams = (({ organization, project , env: flowEnvironment }) => ({ organization, project, flowEnvironment }))(flowParams);
 
-        const subFlowParams = (({ organization, project , env: flowEnvironment }) =>
-									({ organization, project, flowEnvironment }))(flowParams);
-
-		const subflowServiceParams = (({ contextPath:flowUri, hostAddress }) =>
-									({ flowUri, hostAddress }))(flowServiceParams);
+const subflowServiceParams = (({ contextPath:flowUri, hostAddress }) => ({ flowUri, hostAddress }))(flowServiceParams);
 
 		const iFlowBaseUrl = {...subFlowParams, ...subflowServiceParams,
 			namespace: this.defaultNamespace,
@@ -69,32 +68,34 @@ const {value, name, age} = {'value': 'eeret', 'name':'fhghgj', 'age':3434}
 			properties: null,
 			routeOffer: 'DEFAULT',
 			grmEnv: this.getGrmEnv(flowParams)
-		};
- same as:
-		return {
-			flowUri: flowServiceParams.contextPath,
-			organization: flowParams.organization,
-			namespace: this.defaultNamespace,
-			project:flowParams.project,
-			flowEnvironment: flowParams.env,
-			version: DEFAULT_VERSION,
-			envType: this.envType,
-			properties: null,
-			routeOffer: 'DEFAULT',
-			hostAddress: flowServiceParams.hostAddress,
-			grmEnv: this.getGrmEnv(flowParams)
-		};
+		    };
+```
+is the same as same as:
+```
+return {
+ 	flowUri: flowServiceParams.contextPath,
+	organization: flowParams.organization,
+	namespace: this.defaultNamespace,
+	project:flowParams.project,
+	flowEnvironment: flowParams.env,
+	version: DEFAULT_VERSION,
+ 	envType: this.envType,
+	properties: null,
+	routeOffer: 'DEFAULT',
+	hostAddress: flowServiceParams.hostAddress,
+	grmEnv: this.getGrmEnv(flowParams)
+};
 
+```
+### Destructuring for function parameters
 
-## destructuring for function parameters
-
- pass the full object as parameter and split it in the function signature
+pass the full object as parameter and split it in the function signature
 ```
  function removeBreakpoint({ url, line, column }) {
   // ...
  }
 ```
-## spread operator
+### Spread operator
 ```
     let copyObject = {
     	a: originalObject.a,
@@ -108,7 +109,7 @@ const {value, name, age} = {'value': 'eeret', 'name':'fhghgj', 'age':3434}
     	c: new value
     }
 ```
-adding a key on condition:
+### dding a key on condition:
 ```
 const buildAnObjectFromAQuery = query => ({
   ...query.foo && { foo: query.foo },
@@ -128,18 +129,19 @@ const buildAnObjectFromAQuery = query => ({
     console.log(dudeStringified);
     // {"name":"Pawel","friends":["Dan","Pedro","Mr Gregory"]}
 ```
-## Get Unique Values of an Array
+### Get Unique Values of an Array
+```
     var j = [...new Set([1, 2, 3, 3])]
     >> [1, 2, 3]
-
-## Create Empty Objects
+```
+### Create Empty Objects
     Sure you can create an object that seems empty with {}, but that object still has a __proto__ and the usual hasOwnProperty and other object methods. There is a way, however, to create a pure "dictionary" object:
     let dict = Object.create(null);
 
     // dict.__proto__ === "undefined"
     // No object properties exist until you add them
 
-## Assign default values to object use Object.assign
+### Assign default values to object use Object.assign
 ```
     Object.assign(target, source_1, ..., source_n)// it read from right to left
 
@@ -165,14 +167,14 @@ const buildAnObjectFromAQuery = query => ({
     createShape(shapeConfig);
 ```
 
-## Convert arrays element types:
+### Convert arrays element types:
     // number to strings
     var strArr = [1,2,3,4,5].map(String);
     // ["1","2","3","4","5"]
 
 https://blog.bitsrc.io/6-tricks-with-resting-and-spreading-javascript-objects-68d585bdc83
 
-## Dynamically Exclude Properties : Create function which receive a model a remove an attribute from this model, and return another function.
+### Dynamically Exclude Properties : Create function which receive a model a remove an attribute from this model, and return another function.
 
     const removeProperty = (prop) => ({ [prop]: _, ...rest }) => rest;
 	//                      ----        ------
@@ -184,11 +186,11 @@ https://blog.bitsrc.io/6-tricks-with-resting-and-spreading-javascript-objects-68
 		return removeOrgId(payload);
 	}
 
-## check that property exists in a inner object
+### check that property exists in a inner object
  - ${deploymentSpec.metadata.name} will fail if deploymentSpec is undefined
  - ${((deploymentSpec || {} as any).metadata || {} as any).name} will not fail
 
-## or using destructuring:
+### or using destructuring:
 
     var results;
     if(data && data.hits && data.hits.hits && data.hits.hits && data.hits.hits.results) {
@@ -199,10 +201,10 @@ https://blog.bitsrc.io/6-tricks-with-resting-and-spreading-javascript-objects-68
     --->
  const {data: {hits: {hits: results = []} = {}} = {}} = response;
 
-## print all array members specific property in one line:
+### print all array members specific property in one line:
  - this.logger.info(`Pod(s) status successfully received ${podsStatusPerFlow.map(({ phase }) => phase).join(',')}`);
 
-## convert map/array into object (es2019)
+### convert map/array into object (es2019)
     Object.fromEntries()
 
     Object.fromEntries method transforms a list of key-value pairs into an object.
