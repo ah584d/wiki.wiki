@@ -29,6 +29,7 @@ console.log("after changeMember: " + x.member); /* change persists */
 * https://italonascimento.github.io/applying-a-timeout-to-your-promises/
 
 ## Destructuring
+### General example
 ```
 var robotA = { name: "Bender" };
 var robotB = { name: "Flexo" };
