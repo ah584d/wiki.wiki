@@ -48,7 +48,7 @@ console.log(nameB);
 const {value, name, age} = {'value': 'eeret', 'name':'fhghgj', 'age':3434}
 ```
 
-### Using Object destructuring and Property Shorthand
+### Using Object destructuring and Property Shorthand, to build new object with partials properties
 ```
 const object = { a: 5, b: 6, c: 7  };
 const objectWithPickedProps = (({ a, c }) => ({ a, c }))(object);
