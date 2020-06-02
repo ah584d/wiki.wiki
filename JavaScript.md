@@ -189,21 +189,22 @@ https://blog.bitsrc.io/6-tricks-with-resting-and-spreading-javascript-objects-68
 	}
 
 ### check that property exists in a inner object
+```
  - ${deploymentSpec.metadata.name} will fail if deploymentSpec is undefined
  - ${((deploymentSpec || {} as any).metadata || {} as any).name} will not fail
 
-### or using destructuring:
+or using destructuring:
 
-    var results;
-    if(data && data.hits && data.hits.hits && data.hits.hits && data.hits.hits.results) {
-        results = data.hits.hits.results;
-    } else {
-        results = [];
-    }
+var results;
+if(data && data.hits && data.hits.hits && data.hits.hits && data.hits.hits.results) {
+    results = data.hits.hits.results;
+} else {
+    results = [];
+}
     --->
- const {data: {hits: {hits: results = []} = {}} = {}} = response;
-
-### print all array members specific property in one line:
+const {data: {hits: {hits: results = []} = {}} = {}} = response;
+```
+### Print all array members specific property in one line:
  - this.logger.info(`Pod(s) status successfully received ${podsStatusPerFlow.map(({ phase }) => phase).join(',')}`);
 
 ### convert map/array into object (es2019)
