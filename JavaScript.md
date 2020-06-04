@@ -54,8 +54,17 @@ const object = { a: 5, b: 6, c: 7  };
 const objectWithPickedProps = (({ a, c }) => ({ a, c }))(object);
 
 console.log(objectWithPickedProps); // { a: 5, c: 7 }
+
+// more generic function:
+getPartialObject(keys: string[], sourceObject: any): any {
+   return _.pick(sourceObject, keys);
+}
+
+getPartialObject(['key1',
+		 'key2'
+		], sourceObject);
 ```
-### Equivalents syntaxs
+### Equivalents syntaxes
 ```
 Following snippet :
 const subFlowParams = (({ organization, project , env: flowEnvironment }) => ({ organization, project, flowEnvironment }))(flowParams);
