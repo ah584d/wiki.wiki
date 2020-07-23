@@ -144,6 +144,8 @@ console.log(dudeStringified);
 var j = [...new Set([1, 2, 3, 3])]
 >> [1, 2, 3]
 ```
+## Others general...
+
 ### Create Empty Objects
 Sure you can create an object that seems empty with {}, but that object still has a __proto__ and the usual hasOwnProperty and other object methods. There is a way, however, to create a pure "dictionary" object:
 ```
