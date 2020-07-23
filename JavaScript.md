@@ -235,7 +235,7 @@ const {data: {hits: {hits: results = []} = {}} = {}} = response;
 ### Parsing
 
 lodash loops objects property while native filter/map loops maps
-
+```
 use filter to exclude a member of an arrays: myArray.filter((property:string)=>{ return property.name==='coucou'})
 use Object.keys(obj).forEach((property:string)=>{}) to loop key object
 use let keys = Array.from( myMap.keys() ); to get array containing a map keys
@@ -243,7 +243,7 @@ use _.forEach(obj, (property:ValueType)=>{}) to loop values object
 use myArray.map((itemMember:type)=>{return itemMember +1}) to transform existing array
 find
 reject
-
+```
 # AngularJS
 
 ### BINDING
