@@ -1,35 +1,31 @@
-To force a Forerunner into mass storage mode:
+## To force a Forerunner into mass storage mode:
 
-*Disconnect device from computer
+* Disconnect device from computer
+* Power device off
+* Press and hold the Start/Stop key (top right*)
+* Plug device into computer
+* Wait until device is recognized by computer (may take up to 30 seconds)
+* If prompted, install USB device drivers:
+* Choose, "No, not at this time"
+* Click Next
+* Choose Install USB drivers automatically (Recommended)
+* Click Next and wait for USB driver installation to complete
+* Click Finish
+* Release appropriate button(s)
+* Sync history and update device firmware if not up to date using Garmin Express
+* Right-click on device drive
+* Click Eject
+* Disconnect device from computer
+* Power on device (wait for firmware update to complete if installed)
 
-*Power device off
+## Soft Reset [when no more detected by computer]
 
-*Press and hold the Start/Stop key (top right*)
+    Press and hold the “Power” button for 15 seconds
+    Press and hold down the “Power” button to restart
 
-*Plug device into computer
+## Hard Reset
 
-*Wait until device is recognized by computer (may take up to 30 seconds)
-
-*If prompted, install USB device drivers:
-
-*Choose, "No, not at this time"
-
-*Click Next
-
-*Choose Install USB drivers automatically (Recommended)
-
-*Click Next and wait for USB driver installation to complete
-
-*Click Finish
-
-*Release appropriate button(s)
-
-*Sync history and update device firmware if not up to date using Garmin Express
-
-*Right-click on device drive
-
-*Click Eject
-
-*Disconnect device from computer
-
-*Power on device (wait for firmware update to complete if installed)
+    Turn off the Forerunner by pressing and holding the “Power” button (top left), then select “Yes”
+    Press and hold the “Circle Arrow” button (bottom right button)
+    While continuing to hold the “Circle Arrow” button, press and hold the “Power” button
+    Select “Yes” when prompted
