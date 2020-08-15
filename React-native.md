@@ -11,7 +11,7 @@ I used expo to create where are my stuff, and i installed both cli, npm install 
 * run with expo
  - npm run web
 
-* run with npx
+* run with npx (npx for searching into node_modules)
  - npx react-native run-android
 
 * In-App Developer Menu
