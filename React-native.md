@@ -82,3 +82,12 @@ click toggle inspector from the developer menu
 
  * Invariant Violation: Module AppRegistry is not a registered callable module (calling runApplication)
   - run npm server again [react-native start], it occurs after adding new lib in package.json
+
+
+# Syntax
+### useEffect
+* Giving it an empty array acts like componentDidMount as in, it only runs once.
+
+* Giving it no second argument acts as both componentDidMount and componentDidUpdate, as in it runs first on mount and then on every re-render.
+
+* Giving it an array as second argument with any value inside, eg , [variable1] will only execute the code inside your useEffect hook ONCE on mount, as well as whenever that particular variable (variable1) changes.
