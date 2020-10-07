@@ -1,1 +1,40 @@
-gg
+# Promise 
+
+### Resolve promise inside a function
+
+This is the function test:
+```
+const openMap = (lat: string, lng: string): void => {
+        const url = 'dummy';
+
+        Linking.canOpenURL(url || '').then(supported => {
+            if (supported) {
+                Linking.openURL(url || '');
+            } else {
+                const browserUrl = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
+                Linking.openURL(browserUrl);
+            }
+        });
+    }
+```
+
+
+You can see that the function we want to test do not return a Promise so we can't use async/await on this function to wait for promise resolution.
+
+The solution is:
+
+```
+const flushPromises = () => new Promise(setImmediate);
+
+test('Test openMap function. ', async () => {
+        const spy1 = jest.spyOn(Linking, 'canOpenURL').mockResolvedValue(true);
+        const spy2 = jest.spyOn(Linking, 'openURL').mockImplementation(() => Promise.resolve());
+        const spy3 = jest.spyOn(Platform, 'select').mockResolvedValue(true);
+	ReactNativeNavigation.openMap('15', '20');
+	await flushPromises();
+        expect(spy1).toHaveBeenCalled();
+        expect(spy2).toHaveBeenCalled();
+        expect(spy3).toHaveBeenCalled();
+    });
+```
+flushPromises will kick off all the pending promises, including the one inside the function openUrl ===> it does the trick
