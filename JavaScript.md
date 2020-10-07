@@ -349,6 +349,14 @@ export type RequestStatus  = 'loading' | 'idle' | 'error';
 
 ```
 
+### Create conditional type
+```
+type LoginAction = 
+ | { type: string}
+ | { type: 'myField', fieldName: string, payload: string}
+```
+
+It means if the type is 'myField' then it must has two more properties in LoginAction
 # Rx/JS
 
  * use switMap if the return value is an observable
