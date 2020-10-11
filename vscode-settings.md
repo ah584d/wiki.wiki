@@ -1,3 +1,4 @@
+```
 {
     "workbench.colorTheme": "Visual Studio Dark",
     "files.autoSave": "afterDelay",
@@ -34,3 +35,4 @@
 	"eslint.runtime": "node",
 	"workbench.iconTheme": "vscode-icons"
 }
+```
