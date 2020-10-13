@@ -1,3 +1,5 @@
 ### 🏂🏽
 
-![Image of Yaktocat](https://www.tactics.com/a/bdg5/r/snowboard-main.jpg)
+![Image of Yaktocat](https://github.com/ah584d/wiki/blob/master/pictures/general/snowboard-main.jpg)
+
+<img src="https://github.com/ah584d/wiki/blob/master/pictures/general/snowboard-main.jpg">
