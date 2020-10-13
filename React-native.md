@@ -17,8 +17,9 @@ I used expo to create where are my stuff, and i installed both cli, npm install 
 * In-App Developer Menu
  - command + m
 
-## React-native cli 
-* Using react-native start when app already installed on device. Using react-native run-ios when we need to install app on device and start the server. 
+## react-native cli 
+* run: `react-native start` to start metro bundler
+* run: `react-native run-android/run-ios` to install app on emulator/simulator and get connected to running bundler in another command line
 
 ## General android configuration
 export ANDROID_HOME=$HOME/Library/Android/sdk
