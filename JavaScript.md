@@ -65,8 +65,9 @@ getPartialObject(['key1',
 		], sourceObject);
 ```
 ### Equivalents syntaxes
-```
+
 Following snippet :
+```
 const subFlowParams = (({ organization, project , env: flowEnvironment }) => ({ organization, project, flowEnvironment }))(flowParams);
 
 const subflowServiceParams = (({ contextPath:flowUri, hostAddress }) => ({ flowUri, hostAddress}))(flowServiceParams);
