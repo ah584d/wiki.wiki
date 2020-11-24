@@ -64,7 +64,7 @@ getPartialObject(['key1',
 		 'key2'
 		], sourceObject);
 ```
-### Equivalents syntaxes
+### Equivalents syntax's
 
 Following snippet :
 ```
@@ -98,13 +98,38 @@ return {
 };
 
 ```
-### Destructuring for function parameters
+### Destructuring for function parameters (js not Ts)
 
 pass the full object as parameter and split it in the function signature
 ```
 function removeBreakpoint({ url, line, column }) {
   // ...
 }
+```
+### Deep destructuring
+```
+let cagingIt = {
+      foo: {
+        bar: 'Nick Cage'
+      }
+    };
+let { foo: {bar: name} } = cagingIt;
+
+console.log(name); // "Nick Cage"
+```
+In this example, foo is referring to the property name "foo". Following the colon, we then use bar which refers to the property "bar". Finally, name acts as the variable storing the value.
+
+As for array destructuring, you would handle it like so:
+```
+let cagingIt = {
+      foo: {
+        bar: 'Nick Cage',
+        counts: [1, 2, 3]
+      }
+    };
+
+let { foo: {counts: [ ct1, ct2, ct3 ]} } = cagingIt;
+console.log(ct2); // prints 2
 ```
 ### Spread operator
 ```
