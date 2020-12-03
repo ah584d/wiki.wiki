@@ -38,3 +38,25 @@ test('Test openMap function. ', async () => {
     });
 ```
 flushPromises will kick off all the pending promises, including the one inside the function openUrl ===> it does the trick
+
+### useSelector
+
+```
+jest.mock('react-redux', () => ({
+	...jest.requireActual<any>('react-redux'),
+	useSelector: jest.fn()
+}));
+
+describe(``, ()=>{
+   beforeEach(() => {
+    useSelector.mockImplementation(callback => {
+      return callback(mockAppState);
+    });
+  });
+  afterEach(() => {
+    useSelector.mockClear();
+  });
+
+  test.....
+})
+```
