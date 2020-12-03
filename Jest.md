@@ -42,19 +42,21 @@ flushPromises will kick off all the pending promises, including the one inside t
 ### useSelector
 
 ```
+import { useSelector } from 'react-redux';
+
 jest.mock('react-redux', () => ({
-	...jest.requireActual<any>('react-redux'),
-	useSelector: jest.fn()
+  ...jest.requireActual<any>('react-redux'),
+  useSelector: jest.fn()
 }));
 
-describe(``, ()=>{
+describe(`my suite`, ()=>{
    beforeEach(() => {
-    useSelector.mockImplementation(callback => {
-      return callback(mockAppState);
-    });
+    (useSelector as any).mockImplementation(() => ({
+      key: "value"
+    }));
   });
   afterEach(() => {
-    useSelector.mockClear();
+    (useSelector as any).mockClear();
   });
 
   test.....
