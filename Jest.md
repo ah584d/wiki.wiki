@@ -62,3 +62,22 @@ describe(`my suite`, ()=>{
   test.....
 })
 ```
+
+### useState
+```
+ describe(`my suite`, () => {
+    let setState: any;
+    beforeAll(() => {
+	// ! NOTE: make sure that in the component the syntax is React.useState and not useState
+	// spy setState to check internal component state
+	setState = jest.fn();
+	const useStateSpy: any = jest.spyOn(React, 'useState');
+	useStateSpy.mockImplementation((init: any) => [init, setState]);
+  });
+
+ test(``, () => {
+  // do something
+  expect(setState).toHaveBeenLastCalledWith(MOCK);
+ });
+}
+```
