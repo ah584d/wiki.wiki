@@ -81,3 +81,27 @@ describe(`my suite`, ()=>{
  });
 }
 ```
+### Reestablish a module mock in general config file
+jest-modules-mock.js
+```
+jest.mock('./src/state-mngt/store/configureStore', jest.fn().mockReturnValue({ store: mockStore.store }));
+
+```
+
+TestFile
+```
+import { store } from '../../../../state-mngt/store/configureStore';
+
+jest.mock('../../../../state-mngt/store/configureStore', () => ({
+	...jest.requireActual<any>('../../../../state-mngt/store/configureStore'),
+	store: {
+		getState: jest.fn(), // won't do anything, but calling getState from the code (not from test file) won't fail
+		dispatch: jest.fn()
+	}
+}));
+```
+...and if we need to give a special return value, different than the one existing add simply:
+```
+jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialState }));
+
+```
