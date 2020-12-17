@@ -272,6 +272,16 @@ use myArray.map((itemMember:type)=>{return itemMember +1}) to transform existing
 find
 reject
 ```
+
+### Short if (with one condition only)
+```
+response.categorySuggestions?.length > 0 ? ...yourCode... : null 
+```
+is equivalent
+```
+response.categorySuggestions?.length > 0 ? && ....yourCode...
+```
+
 # TS
 
 ### Pair object definition:
