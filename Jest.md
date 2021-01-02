@@ -105,3 +105,6 @@ jest.mock('../../../../state-mngt/store/configureStore', () => ({
 jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialState }));
 
 ```
+
+# Test custom hook
+https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
