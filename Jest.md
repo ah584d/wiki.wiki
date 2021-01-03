@@ -39,6 +39,8 @@ test('Test openMap function. ', async () => {
 ```
 flushPromises will kick off all the pending promises, including the one inside the function openUrl ===> it does the trick
 
+# Hooks
+
 ### useSelector
 
 ```
@@ -66,18 +68,18 @@ describe(`my suite`, ()=>{
 ### useState
 ```
  describe(`my suite`, () => {
-    let setState: any;
+    let setMyState: any;
+    let myState: any;
     beforeAll(() => {
 	// ! NOTE: make sure that in the component the syntax is React.useState and not useState
 	// spy setState to check internal component state
-	setState = jest.fn();
-	const useStateSpy: any = jest.spyOn(React, 'useState');
-	useStateSpy.mockImplementation((init: any) => [init, setState]);
+	setMyState = jest.fn();
+	const useStateSpy: any = jest.spyOn(React, 'useState').mockImplementation((myState: any) => [myState, setMyState]);
   });
 
  test(``, () => {
   // do something
-  expect(setState).toHaveBeenLastCalledWith(MOCK);
+  expect(setMyState).toHaveBeenLastCalledWith(MOCK);
  });
 }
 ```
