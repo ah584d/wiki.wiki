@@ -110,3 +110,26 @@ jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialSta
 
 # Test custom hook
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
+
+# Restore/reset
+
+### jest.clearAllMocks() and clearMocks:[boolean]
+Resets all the mocks usage data, not their implementation. In other words, it only replaces fn.mock.calls and fn.mock.instances properties of a jest mock function.
+
+### jest.resetAllMocks() and the resetMocks:[boolean]
+A superset of clearAllMocks() which also takes care of resetting the implementation to a no return function. In other words, it will replace the mock function with a new jest.fn(), not just its fn.mock.calls and fn.mock.instances.
+
+### jest.restoreAllMocks() and restoreMocks:[boolean]
+Similar to resetAllMocks(), with one very important difference. It restores the original implementation of "spies". So, it goes like "replace mocks with jest.fn(), but replace spies with their original implementation".
+
+So, in cases where we manually assign things with jest.fn() (not spies), we have to take care of implementation restoration ourselves as jest won't be doing it.
+
+### jest.resetModules() and resetModules:[boolean]
+It resets Jest's module registry which is a cache for all required/imported modules. Jest will re-import any required module after a call to this. Imagine a clean slate without having to deal with all the mocked out modules in other tests.
+
+### jest.resetModuleRegistry
+It's just an alias for resetModules, see:
+https://github.com/facebook/jest/blob/7f69176c/packages/jest-runtime/src/index.ts#L1147
+
+See how clearing, resetting and restoring differ in action:
+https://repl.it/@sepehr/jest-mock-api-reset-restore#jest-mock-apis.test.js
