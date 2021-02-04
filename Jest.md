@@ -133,3 +133,16 @@ https://github.com/facebook/jest/blob/7f69176c/packages/jest-runtime/src/index.t
 
 See how clearing, resetting and restoring differ in action:
 https://repl.it/@sepehr/jest-mock-api-reset-restore#jest-mock-apis.test.js
+
+# react-testing-library
+
+ getByText: (text: string | RegExp) => ReactTestInstance;
+  getByPlaceholderText: (placeholder: string | RegExp) => ReactTestInstance;
+  getByDisplayValue: (value: string | RegExp) => ReactTestInstance;
+  getByTestId: (testID: string | RegExp) => ReactTestInstance;
+  getAllByTestId: (testID: string | RegExp) => Array<ReactTestInstance>;
+  getAllByText: (text: string | RegExp) => Array<ReactTestInstance>;
+  getAllByPlaceholderText: (
+    placeholder: string | RegExp
+  ) => Array<ReactTestInstance>;
+  getAllByDisplayValue: (value: string | RegExp) => Array<ReactTestInstance>;
