@@ -135,7 +135,7 @@ See how clearing, resetting and restoring differ in action:
 https://repl.it/@sepehr/jest-mock-api-reset-restore#jest-mock-apis.test.js
 
 # react-testing-library
-
+```
  getByText: (text: string | RegExp) => ReactTestInstance;
   getByPlaceholderText: (placeholder: string | RegExp) => ReactTestInstance;
   getByDisplayValue: (value: string | RegExp) => ReactTestInstance;
@@ -146,3 +146,5 @@ https://repl.it/@sepehr/jest-mock-api-reset-restore#jest-mock-apis.test.js
     placeholder: string | RegExp
   ) => Array<ReactTestInstance>;
   getAllByDisplayValue: (value: string | RegExp) => Array<ReactTestInstance>;
+
+```
