@@ -282,6 +282,14 @@ is equivalent
 response.categorySuggestions?.length > 0 ? && ....yourCode...
 ```
 
+## Array operations
+```
+shift = Remove the first item of an array
+push = Add a new item to an array
+pop = Remove the last element of an array
+unshift = Add new items to the beginning of an array
+```
+
 # TS
 
 ### Pair object definition:
