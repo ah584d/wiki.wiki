@@ -83,32 +83,23 @@ describe(`my suite`, ()=>{
  });
 }
 ```
-### Reestablish a module mock in general config file
-jest-modules-mock.js
-```
-jest.mock('./src/state-mngt/store/configureStore', jest.fn().mockReturnValue({ store: mockStore.store }));
+# Test custom hook
+https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
+# Others
+### Mock a child component
+ * Neutralise children tag with default export:
+```
+jest.mock('../../../container/DeviceUpgrade/DeviceUpgradeModal', () => () => null);
 ```
 
-TestFile
+ * With specific import
 ```
-import { store } from '../../../../state-mngt/store/configureStore';
-
-jest.mock('../../../../state-mngt/store/configureStore', () => ({
-	...jest.requireActual<any>('../../../../state-mngt/store/configureStore'),
-	store: {
-		getState: jest.fn(), // won't do anything, but calling getState from the code (not from test file) won't fail
-		dispatch: jest.fn()
-	}
+jest.mock('../../EditSearchLocation/EditSearchLocation', () => ({
+	EditSearchLocation: () => null
 }));
 ```
-...and if we need to give a special return value, different than the one existing add simply:
-```
-jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialState }));
 
-```
-
-# Test custom hook
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
 # Restore/reset
@@ -134,6 +125,30 @@ https://github.com/facebook/jest/blob/7f69176c/packages/jest-runtime/src/index.t
 See how clearing, resetting and restoring differ in action:
 https://repl.it/@sepehr/jest-mock-api-reset-restore#jest-mock-apis.test.js
 
+### Reestablish a module, previously mocked in general config file
+jest-modules-mock.js
+```
+jest.mock('./src/state-mngt/store/configureStore', jest.fn().mockReturnValue({ store: mockStore.store }));
+
+```
+
+TestFile
+```
+import { store } from '../../../../state-mngt/store/configureStore';
+
+jest.mock('../../../../state-mngt/store/configureStore', () => ({
+	...jest.requireActual<any>('../../../../state-mngt/store/configureStore'),
+	store: {
+		getState: jest.fn(), // won't do anything, but calling getState from the code (not from test file) won't fail
+		dispatch: jest.fn()
+	}
+}));
+```
+...and if we need to give a special return value, different than the one existing add simply:
+```
+jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialState }));
+
+```
 # react-testing-library
 ```
  getByText: (text: string | RegExp) => ReactTestInstance;
