@@ -152,14 +152,14 @@ jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialSta
 # react-testing-library
 ```
  getByText: (text: string | RegExp) => ReactTestInstance;
-  getByPlaceholderText: (placeholder: string | RegExp) => ReactTestInstance;
-  getByDisplayValue: (value: string | RegExp) => ReactTestInstance;
-  getByTestId: (testID: string | RegExp) => ReactTestInstance;
-  getAllByTestId: (testID: string | RegExp) => Array<ReactTestInstance>;
-  getAllByText: (text: string | RegExp) => Array<ReactTestInstance>;
-  getAllByPlaceholderText: (
+ getByPlaceholderText: (placeholder: string | RegExp) => ReactTestInstance;
+ getByDisplayValue: (value: string | RegExp) => ReactTestInstance;
+ getByTestId: (testID: string | RegExp) => ReactTestInstance;
+ getAllByTestId: (testID: string | RegExp) => Array<ReactTestInstance>;
+ getAllByText: (text: string | RegExp) => Array<ReactTestInstance>;
+ getAllByPlaceholderText: (
     placeholder: string | RegExp
   ) => Array<ReactTestInstance>;
-  getAllByDisplayValue: (value: string | RegExp) => Array<ReactTestInstance>;
-
+ getAllByDisplayValue: (value: string | RegExp) => Array<ReactTestInstance>;
 ```
+use getBy... when you expect to fund the object, and queryBy... when you do not expect to find it
