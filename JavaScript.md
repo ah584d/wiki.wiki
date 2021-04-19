@@ -81,7 +81,7 @@ const iFlowBaseUrl = {...subFlowParams, ...subflowServiceParams,
 		grmEnv: this.getGrmEnv(flowParams)
 };
 ```
-is the same as same as:
+is the same as:
 ```
 return {
  	flowUri: flowServiceParams.contextPath,
@@ -151,6 +151,10 @@ const buildAnObjectFromAQuery = query => ({
   ...query.foo && { foo: query.foo },
   ...query.bar && { bar: query.bar },
 });
+
+const a = {
+   ...(someCondition && {b: 5})
+}
 ```
 - https://pawelgrzybek.com/til-the-power-of-json-stringify-replacer-parameter/
 ```
