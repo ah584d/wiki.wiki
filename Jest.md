@@ -162,4 +162,5 @@ jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialSta
   ) => Array<ReactTestInstance>;
  getAllByDisplayValue: (value: string | RegExp) => Array<ReactTestInstance>;
 ```
-use getBy... when you expect to fund the object, and queryBy... when you do not expect to find it
+* use getBy... when you expect to find the object, and queryBy... when you do not expect to find it.
+* use act when the component contains a useEffect and we need to wait for end of useEffect before assertion occurs
