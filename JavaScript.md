@@ -293,6 +293,24 @@ push = Add a new item to an array
 pop = Remove the last element of an array
 unshift = Add new items to the beginning of an array
 ```
+### Reduce
+```
+export const displayGlobalDiscountRibbon = (discounts: Discount[]): boolean => {
+  const result = discounts?.reduce(
+    (accumulator: [number, boolean], item: Discount): [number, boolean] => {
+      if (item.discountType === DiscountType.GLOBAL_DISCOUNT) {
+        return [item.discountPercentage, true];
+      }
+      if (item.discountType === DiscountType.IRU_DISCOUNT) {
+        return [item.discountPercentage, accumulator[0] > item.discountPercentage];
+      }
+      return [0, false] as [number, boolean];
+    },
+    [0, false]
+  );
+  return result?.[1] ?? false;
+};
+```
 
 # TS
 
