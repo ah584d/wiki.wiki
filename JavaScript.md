@@ -317,6 +317,9 @@ export const displayGlobalDiscountRibbon = (discounts: Discount[]): boolean => {
 ### Pair object definition:
 ```
 { [id: string]: number; }
+Record<string, number>
+
+empty object {} is represented by Record<string, never>
 ```
 ### Map
 ```
