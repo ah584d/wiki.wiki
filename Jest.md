@@ -102,6 +102,12 @@ jest.mock('../../EditSearchLocation/EditSearchLocation', () => ({
 
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
+### Spy
+* syntax to check only the second argument of the spy function
+```
+expect(spyFetch.mock.calls[0][1]).toEqual(expect.objectContaining(expectedGetHeaderValue));
+```
+
 # Restore/reset
 
 ### jest.clearAllMocks() and clearMocks:[boolean]
