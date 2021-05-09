@@ -119,6 +119,42 @@ console.log(name); // "Nick Cage"
 ```
 In this example, foo is referring to the property name "foo". Following the colon, we then use bar which refers to the property "bar". Finally, name acts as the variable storing the value.
 
+* Deep destructuring with default value
+```
+const user ={
+   id: 339,
+   name: 'fred',
+   age: 42,
+   education: {
+      degree: 'master'
+   }
+};
+
+const {education: {degree}} = user
+console.log(degree); //master
+```
+But what happens when the nested object is missing?
+```
+const user ={
+   id: 339,
+   name: 'fred',
+   age: 42
+};
+
+const {education: {degree}} = user // TypeError: Cannot match against 'undefined' or 'null'.
+console.log(degree); //master
+```
+We can solve it by adding a default value
+```
+const user ={
+   id: 339,
+   name: 'fred',
+   age: 42
+};
+
+const {education: {degree}={}} = user
+console.log(degree); //undefined
+```
 As for array destructuring, you would handle it like so:
 ```
 let cagingIt = {
