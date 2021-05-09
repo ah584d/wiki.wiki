@@ -133,7 +133,7 @@ const user ={
 const {education: {degree}} = user
 console.log(degree); //master
 ```
-But what happens when the nested object is missing?
+* But what happens when the nested object is missing?
 ```
 const user ={
    id: 339,
@@ -144,7 +144,7 @@ const user ={
 const {education: {degree}} = user // TypeError: Cannot match against 'undefined' or 'null'.
 console.log(degree); //master
 ```
-We can solve it by adding a default value
+* We can solve it by adding a default value
 ```
 const user ={
    id: 339,
@@ -155,7 +155,7 @@ const user ={
 const {education: {degree}={}} = user
 console.log(degree); //undefined
 ```
-As for array destructuring, you would handle it like so:
+* As for array destructuring, you would handle it like so:
 ```
 let cagingIt = {
       foo: {
