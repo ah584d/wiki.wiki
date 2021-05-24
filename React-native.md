@@ -83,7 +83,8 @@ click toggle inspector from the developer menu
 
  * Invariant Violation: Module AppRegistry is not a registered callable module (calling runApplication)
   - run npm server again [react-native start], it occurs after adding new lib in package.json
-
+## Create empty new TS project
+ - npx react-native init MyApp --template react-native-template-typescript
 
 # Syntax
 ### useEffect
