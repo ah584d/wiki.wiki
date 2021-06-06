@@ -392,6 +392,7 @@ const myClassInstance = MyClass.Instance;
 export type RequestStatus  = 'loading' | 'idle' | 'error';
 
 ```
+## Types
 
 ### Create conditional type
 ```
@@ -399,8 +400,13 @@ type LoginAction =
  | { type: string}
  | { type: 'myField', fieldName: string, payload: string}
 ```
-
 It means if the type is 'myField' then it must has two more properties in LoginAction
+
+### Create type with only one key of other existing type
+```
+asyncSetState = <K extends keyof ChooseNewDeviceState>(newState: Pick<ChooseNewDeviceState, K>): Promise<void> => {....
+```
+means that newState is a type with only one key of existing type ChooseNewDeviceState
 # Rx/JS
 
  * use switMap if the return value is an observable
