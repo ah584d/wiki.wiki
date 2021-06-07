@@ -39,6 +39,11 @@ test('Test openMap function. ', async () => {
 ```
 flushPromises will kick off all the pending promises, including the one inside the function openUrl ===> it does the trick
 
+### Delayed a promise response in mock
+```
+jest.spyOn(deviceUpgradeApiService, 'getAccessoriesList').mockImplementation(() => new Promise((resolve) => setTimeout(() => resolve([null, {} as AccessoriesPayload]), 20000)));
+```
+
 # Hooks
 
 ### useSelector
@@ -103,9 +108,9 @@ jest.mock('../../EditSearchLocation/EditSearchLocation', () => ({
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
 ### Spy
-* syntax to check only the second argument of the spy function
+* syntax to check only the X cal of a spied function
 ```
-expect(spyFetch.mock.calls[0][1]).toEqual(expect.objectContaining(expectedGetHeaderValue));
+expect(spyFetch.mock.calls[X][1]).toEqual(expect.objectContaining(expectedGetHeaderValue));
 ```
 
 # Restore/reset
