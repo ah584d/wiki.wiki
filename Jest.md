@@ -187,7 +187,8 @@ it('should open modal with one touch payment screen, on clicking on cta button',
       fireEvent.press(ctaButton);
         
       const titleLabel = getByText('Make a payment');
-      const paymentDue = await findByText('Pay Today, May 3'); //<== this label is rendered upon a fetch query result so we need to wait for     the end of the rendering function before searching it
+      const paymentDue = await findByText('Pay Today, May 3'); //<== this label is rendered upon a fetch query result so we need to wait for 
+the end of the rendering function before searching it
 
       // Assert
       expect(titleLabel).toBeTruthy();
