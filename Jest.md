@@ -79,7 +79,7 @@ describe(`my suite`, ()=>{
 	// ! NOTE: make sure that in the component the syntax is React.useState and not useState
 	// spy setState to check internal component state
 	setMyState = jest.fn();
-	const useStateSpy: any = jest.spyOn(React, 'useState').mockImplementation((myState: any) => [myState, setMyState]);
+	jest.spyOn(React, 'useState').mockImplementation(() => [myState, setMyState]);
   });
 
  test(``, () => {
