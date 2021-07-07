@@ -88,6 +88,9 @@ describe(`my suite`, ()=>{
  });
 }
 ```
+# mock a constant dinamically
+https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
+
 # Test custom hook
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
