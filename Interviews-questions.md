@@ -5,3 +5,4 @@
 * https://angularjobs.com/learn/angular-interview-questions/
 * https://quiz.typeofnan.dev/
 * https://jakearchibald.com/2021/export-default-thing-vs-thing-as-default/
+* https://jsisweird.com/
