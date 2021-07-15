@@ -88,7 +88,7 @@ describe(`my suite`, ()=>{
  });
 }
 ```
-# mock a constant dinamically
+# Mock a constant dynamically
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
 
 # Test custom hook
