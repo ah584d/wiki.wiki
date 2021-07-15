@@ -107,10 +107,18 @@ jest.mock('../../EditSearchLocation/EditSearchLocation', () => ({
 	EditSearchLocation: () => null
 }));
 ```
+### Different ways to test an assert
  * Test part of object
 ```
 expect(thumbIconComponent).toEqual(expect.objectContaining({ autoPlay: true, loop: false, style: { height: 30, width: 30 } }));
 ```
+
+* Test specific argument of spy
+```
+// we test here only the 4th argument which has been prepared in the function 'getShopComponentsToRender'.
+// the others arguments as passed 'as is' without transformation
+expect(mockFn).toHaveBeenCalledWith(expect.anything(), expect.anything(), expect.anything(), { props: MOCK_SHOP_LANDER_PROPS }, expect.anything());
+``` 
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
 ### Spy
