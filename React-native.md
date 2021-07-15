@@ -96,8 +96,11 @@ click toggle inspector from the developer menu
 
 *  add following function into useEffect:
 ```
+useEffect(() =>
+    ...make my stuff
     return () => {
       // componentWillUnmount in functional component. (like a destructor)
       dispatch(clearAccessoriesReducer());
     };
+);
 ```
