@@ -107,7 +107,10 @@ jest.mock('../../EditSearchLocation/EditSearchLocation', () => ({
 	EditSearchLocation: () => null
 }));
 ```
-
+ * Test part of object
+```
+expect(thumbIconComponent).toEqual(expect.objectContaining({ autoPlay: true, loop: false, style: { height: 30, width: 30 } }));
+```
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
 ### Spy
