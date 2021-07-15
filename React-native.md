@@ -104,3 +104,6 @@ useEffect(() =>
     };
 );
 ```
+
+* nices hooks
+ https://usehooks-typescript.com/react-hook/use-interval 
