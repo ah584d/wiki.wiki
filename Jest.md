@@ -209,3 +209,11 @@ the end of the rendering function before searching it
       expect(paymentDue).toBeTruthy();
     });
 ```
+
+* Force ui render
+```
+// force UI render
+fireEvent(swipeButton, 'layout', {
+   nativeEvent: { layout: { width: 100 } },
+});
+```
