@@ -402,6 +402,17 @@ type LoginAction =
 ```
 It means if the type is 'myField' then it must has two more properties in LoginAction
 
+### Check type
+
+* primitive type
+```
+if (typeof error === 'string') 
+```
+* Complex type
+```
+if (error instanceof Error 
+```
+
 ### Create type with only one key of other existing type
 ```
 asyncSetState = <K extends keyof ChooseNewDeviceState>(newState: Pick<ChooseNewDeviceState, K>): Promise<void> => {....
