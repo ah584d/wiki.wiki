@@ -1,1 +1,70 @@
-d
+### Pair object definition:
+```
+{ [id: string]: number; }
+Record<string, number>
+
+empty object {} is represented by Record<string, never>
+```
+### Map
+```
+var arr : { [key:string]:number; } = {};
+var arr = new Map<string, any>();
+```
+### Get function arguments as an array
+```
+style('opacity', (...args)=> {
+                let index = args[1];
+				});
+```
+
+### Singleton
+```
+class MyClass
+{
+    private static _instance: MyClass;
+
+    private constructor()
+    {
+        //...
+    }
+
+    public static get Instance()
+    {
+        // Do you need arguments? Make it a regular method instead.
+        return this._instance || (this._instance = new this());
+    }
+}
+
+const myClassInstance = MyClass.Instance;
+
+export type RequestStatus  = 'loading' | 'idle' | 'error';
+
+```
+## Types
+
+### Create conditional type
+```
+type LoginAction = 
+ | { type: string}
+ | { type: 'myField', fieldName: string, payload: string}
+```
+It means if the type is 'myField' then it must has two more properties in LoginAction
+
+### Check type
+
+* primitive type
+```
+if (typeof error === 'string') 
+```
+* Complex type
+```
+if (error instanceof Error 
+```
+
+### Create type with only one key of other existing type
+```
+asyncSetState = <K extends keyof ChooseNewDeviceState>(newState: Pick<ChooseNewDeviceState, K>): Promise<void> => {....
+```
+means that newState is a type with only one key of existing type ChooseNewDeviceState
+* Pick<ChooseNewDeviceState, K> ==> indicates that we take a part of type ChooseNewDeviceState with keys as K
+* K extends keyof ChooseNewDeviceState ==> keyof ChooseNewDeviceState enumerates all the keys of ChooseNewDeviceState, and 'K extends ' means that we make sure that the key K of Pick<ChooseNewDeviceState, K>, is guaranteed to be on of the key returned by keyof
