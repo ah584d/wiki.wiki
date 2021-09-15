@@ -210,7 +210,7 @@ console.log(dudeStringified);
 var j = [...new Set([1, 2, 3, 3])]
 >> [1, 2, 3]
 ```
-## Others general...
+## Objects operations
 
 ### Create Empty Objects
 Sure you can create an object that seems empty with {}, but that object still has a __proto__ and the usual hasOwnProperty and other object methods. There is a way, however, to create a pure "dictionary" object:
@@ -281,24 +281,6 @@ if(data && data.hits && data.hits.hits && data.hits.hits && data.hits.hits.resul
     --->
 const {data: {hits: {hits: results = []} = {}} = {}} = response;
 ```
-### Print all array members specific property in one line:
- - this.logger.info(`Pod(s) status successfully received ${podsStatusPerFlow.map(({ phase }) => phase).join(',')}`);
-
-### Convert map/array into object (es2019)
-    Object.fromEntries()
-
-    Object.fromEntries method transforms a list of key-value pairs into an object.
-    You can transform a map or array of arrays into an object.
-    It does the reverse of Object.entries, which converts the given object into its key-value pair representation.
-
-    Imagine that you have a list of users containing the user name and age as individual items.
-    You can use Object.fromEntries to transform that list into an object.
-
-    const users = [['John', 49], ['Frank', 25], ['David', 36]];
-    const usersAge = Object.fromEntries(users);
-    console.log(usersAge);
-
-    // outputs: {John: 49, Frank: 25, David: 36}
 
 ### Parsing
 
@@ -313,6 +295,8 @@ find
 reject
 ```
 
+## Others...
+
 ### Short if (with one condition only)
 ```
 response.categorySuggestions?.length > 0 ? ...yourCode... : null 
@@ -320,6 +304,10 @@ response.categorySuggestions?.length > 0 ? ...yourCode... : null
 is equivalent
 ```
 response.categorySuggestions?.length > 0 ? && ....yourCode...
+```
+### Nice print to debug object
+```
+JSON.stringify(obj, null, 2); // 2 stands for space
 ```
 
 ## Array operations
@@ -347,6 +335,26 @@ export const displayGlobalDiscountRibbon = (discounts: Discount[]): boolean => {
   return result?.[1] ?? false;
 };
 ```
+
+### Print all array members specific property in one line:
+ - this.logger.info(`Pod(s) status successfully received ${podsStatusPerFlow.map(({ phase }) => phase).join(',')}`);
+
+### Convert map/array into object (es2019)
+    Object.fromEntries()
+
+    Object.fromEntries method transforms a list of key-value pairs into an object.
+    You can transform a map or array of arrays into an object.
+    It does the reverse of Object.entries, which converts the given object into its key-value pair representation.
+
+    Imagine that you have a list of users containing the user name and age as individual items.
+    You can use Object.fromEntries to transform that list into an object.
+
+    const users = [['John', 49], ['Frank', 25], ['David', 36]];
+    const usersAge = Object.fromEntries(users);
+    console.log(usersAge);
+
+    // outputs: {John: 49, Frank: 25, David: 36}
+
 
 # Rx/JS
 
