@@ -220,4 +220,14 @@ fireEvent(swipeButton, 'layout', {
 
 ### Helpers functions
 * .not.toHaveProperty
-*
+* instead of writing this:
+```
+const myMockProps = cloneDeep(mockProps);
+myMockProps.deviceUpgradePayload.content.wireless.devices['pkey12038'].variants['sku1000482'].applicableInsurances = ['prod10350232'];
+```
+prefer this:
+```
+const myMockProps = produce(mockProps, draftProps => {
+        draftProps.deviceUpgradePayload.content.wireless.devices['pkey12038'].variants['sku1000482'].applicableInsurances = ['prod10350232'];
+});
+```
