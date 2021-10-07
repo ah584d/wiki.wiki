@@ -210,10 +210,14 @@ the end of the rendering function before searching it
     });
 ```
 
-* Force ui render
+### Force ui render
 ```
 // force UI render
 fireEvent(swipeButton, 'layout', {
    nativeEvent: { layout: { width: 100 } },
 });
 ```
+
+### Helpers functions
+* .not.toHaveProperty
+*
