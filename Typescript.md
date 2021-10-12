@@ -58,8 +58,13 @@ if (typeof error === 'string')
 ```
 * Complex type
 ```
-if (error instanceof Error 
+if (error instanceof Error )
 ```
+### Hand Made types
+
+* export type DeepPartial<T> = {
+  [K in keyof T]?: T[K] extends object ? DeepPartial<T[K]> : T[K]
+}
 
 ### Create type with only one key of other existing type
 ```
