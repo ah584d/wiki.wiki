@@ -309,7 +309,10 @@ response.categorySuggestions?.length > 0 ? && ....yourCode...
 ```
 JSON.stringify(obj, null, 2); // 2 stands for space
 ```
-
+### Creates object with dynamic key
+```
+{ [myVarForKeyName]: 'value' }
+```
 ## Array operations
 ```
 shift = Remove the first item of an array
