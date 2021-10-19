@@ -231,3 +231,10 @@ const myMockProps = produce(mockProps, draftProps => {
         draftProps.deviceUpgradePayload.content.wireless.devices['pkey12038'].variants['sku1000482'].applicableInsurances = ['prod10350232'];
 });
 ```
+* setup
+```
+function setup(overrides: Partial<InsuranceComponentProps>) {
+  const myMockProps = produce(Object.assign)(mockedProps, overrides);
+  return render(<InsuranceComponent {...myMockProps} />);
+}
+```
