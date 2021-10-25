@@ -57,6 +57,8 @@ Run from the folder of the client which will consume your lib:
 ```
 npm install $(npm pack /Users/ah584d/Documents/_GITWORK/myATT/myatt-native-common-package/client-packages/ssaf | tail -1)
 ```
+the command npm pack will take only files from dist folder
+
 One it is work you can publish:
 
 * npm version patch
