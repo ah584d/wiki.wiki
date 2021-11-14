@@ -71,6 +71,10 @@ describe(`my suite`, ()=>{
 ```
 Or better option:
 ```
+jest.mock('react-redux', () => ({
+  ...jest.requireActual<any>('react-redux'),
+  useSelector: jest.fn(),
+}));
 export const mockedUseSelector = <T>(mockedState: T) => (callback: (arg: T) => void): void => callback(mockedState);
 beforeAll(() => {
      (useSelector as any).mockImplementation(mockedUseSelector<RootState>(StoreMock));
