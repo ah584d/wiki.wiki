@@ -69,7 +69,13 @@ describe(`my suite`, ()=>{
   test.....
 })
 ```
-
+Or better option:
+```
+export const mockedUseSelector = <T>(mockedState: T) => (callback: (arg: T) => void): void => callback(mockedState);
+beforeAll(() => {
+     (useSelector as any).mockImplementation(mockedUseSelector<RootState>(StoreMock));
+});
+```
 ### useState
 ```
  describe(`my suite`, () => {
