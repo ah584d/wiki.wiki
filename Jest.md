@@ -98,6 +98,25 @@ beforeAll(() => {
  });
 }
 ```
+### useNavigation (mocking a deep function)
+```generally the following part must be in jest mock module file
+
+jest.mock('@react-navigation/native', () => ({
+  ...jest.requireActual('@react-navigation/native'),
+  useRoute: jest.fn().mockImplementation(() => ({ params: {} })),
+  useNavigation: jest.fn(() => ({
+    navigate: jest.fn(),
+  })),
+}));
+
+and the trick is:
+const mockNavigate = jest.fn().mockImplementation(() => undefined);
+  beforeAll(() => {
+    (useNavigation as any).mockImplementation(() => ({
+      navigate: mockNavigate,  // <-- you can't write here directly navigate: jest.fn().mockImplementation(() => undefined);
+    }));                       // it must be done separately, first define a mock implementation with mockNavigate and then bind it to navigate
+  });
+```
 # Mock a constant dynamically
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
 
