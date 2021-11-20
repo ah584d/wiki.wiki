@@ -66,8 +66,11 @@ One it is work you can publish:
 
 ### Global commands
 * list npm globally installed on computer
- -npm list -g --depth=0
+ - npm list -g --depth=0
 
 * npm cache clean --force
 
 * npm i -g npm@latest
+
+* check who imported a lib in node_modules:
+ - npm ls <lodash>
