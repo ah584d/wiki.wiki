@@ -73,4 +73,4 @@ One it is work you can publish:
 * npm i -g npm@latest
 
 * check who imported a lib in node_modules:
- - npm ls <lodash>
+ - npm ls --only=production <lodash>
