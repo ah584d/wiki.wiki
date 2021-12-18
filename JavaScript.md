@@ -364,3 +364,6 @@ export const displayGlobalDiscountRibbon = (discounts: Discount[]): boolean => {
  * use switMap if the return value is an observable
  * use map when you return an object which is not an observable
  * dont do switchMap(() return of('something')) but use instead map(()=> return 'something')
+
+# All operations Utils
+ https://1loc.dev/
