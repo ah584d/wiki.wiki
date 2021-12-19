@@ -107,3 +107,12 @@ useEffect(() =>
 
 * nices hooks
  https://usehooks-typescript.com/react-hook/use-interval 
+
+# Performance
+### useCallback
+
+https://dmitripavlutin.com/dont-overuse-react-usecallback/
+
+Don't forget that useCallback() hook is called every time MyComponent renders. Even useCallback() returning the same function object, still, the inline function is re-created on every re-rendering (useCallback() just skips it).
+
+
