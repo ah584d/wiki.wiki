@@ -86,7 +86,13 @@ click toggle inspector from the developer menu
 ## Create empty new TS project
  - npx react-native init MyApp --template react-native-template-typescript
 
-# Syntax
+# Hooks
+### Summary
+* useMemo is to memoize a calculation result between a function's calls and between renders
+* useCallback is to memoize a callback itself (referential equality) between renders
+* useRef is to keep data between renders (updating does not fire re-rendering)
+* useState is to keep data between renders (updating will fire re-rendering)
+
 ### useEffect
 * Giving it an empty array acts like componentDidMount as in, it only runs once.
 
