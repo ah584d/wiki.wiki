@@ -81,17 +81,17 @@ beforeAll(() => {
 ```
 ### useState
 ```
- describe(`my suite`, () => {
-    let setMyState: any;
-    let myState: any;
-    beforeAll(() => {
-	// ! NOTE: make sure that in the component the syntax is React.useState and not useState
-	// spy setState to check internal component state
-	setMyState = jest.fn();
-	jest.spyOn(React, 'useState').mockImplementation(() => [myState, setMyState]);
-  });
+describe(`my suite`, () => {
+  let setMyState: any;
+  let myState: any;
+  beforeAll(() => {
+     // ! NOTE: make sure that in the component the syntax is React.useState and not useState
+     // spy setState to check internal component state
+     setMyState = jest.fn();
+     jest.spyOn(React, 'useState').mockImplementation(() => [myState, setMyState]);
+});
 
- test(``, () => {
+test(``, () => {
   // do something
   expect(setMyState).toHaveBeenLastCalledWith(MOCK);
  });
@@ -126,12 +126,12 @@ jest.mock('react-redux', () => ({
 ```
 if you have in you component for example:
 ```
-    dispatch(setBoostersOffer(boostersOffer));
+dispatch(setBoostersOffer(boostersOffer));
 ```
 then you will still be able to track the function called into the mocked dispatch by simply:
 ```
-    const setSpy = jest.spyOn(wbbSlice, 'setBoostersOffer'); //setBoostersOffer is the action called in the dispatch
-    expect(setSpy).toHaveBeenLastCalledWith(expectedResult);
+const setSpy = jest.spyOn(wbbSlice, 'setBoostersOffer'); //setBoostersOffer is the action called in the dispatch
+expect(setSpy).toHaveBeenLastCalledWith(expectedResult);
 ```
 # Mock a constant dynamically
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
@@ -149,7 +149,7 @@ jest.mock('../../../container/DeviceUpgrade/DeviceUpgradeModal', () => () => nul
  * With specific import
 ```
 jest.mock('../../EditSearchLocation/EditSearchLocation', () => ({
-	EditSearchLocation: () => null
+  EditSearchLocation: () => null
 }));
 ```
 ### Different ways to test an assert
@@ -207,10 +207,10 @@ TestFile
 import { store } from '../../../../state-mngt/store/configureStore';
 
 jest.mock('../../../../state-mngt/store/configureStore', () => ({
-	...jest.requireActual<any>('../../../../state-mngt/store/configureStore'),
-	store: {
-		getState: jest.fn(), // won't do anything, but calling getState from the code (not from test file) won't fail
-		dispatch: jest.fn()
+   ...jest.requireActual<any>('../../../../state-mngt/store/configureStore'),
+   store: {
+	getState: jest.fn(), // won't do anything, but calling getState from the code (not from test file) won't fail
+	dispatch: jest.fn()
 	}
 }));
 ```
@@ -275,7 +275,7 @@ prefer this:
 import produce from 'immer';
 
 const myMockProps = produce(mockProps, draftProps => {
-        draftProps.deviceUpgradePayload.content.wireless.devices['pkey12038'].variants['sku1000482'].applicableInsurances = ['prod10350232'];
+   draftProps.deviceUpgradePayload.content.wireless.devices['pkey12038'].variants['sku1000482'].applicableInsurances = ['prod10350232'];
 });
 ```
 * setup
