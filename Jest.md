@@ -116,6 +116,23 @@ const mockNavigate = jest.fn().mockImplementation(() => undefined);
     }));                       // it must be done separately, first define a mock implementation with mockNavigate and then bind it to navigate
   });
 ```
+### useDispatch
+```
+jest.mock('react-redux', () => ({
+  ...jest.requireActual<any>('react-redux'),
+  useDispatch: jest.fn().mockImplementation(() => () => undefined),
+  useSelector: jest.fn(),
+}));
+```
+if you have in you component for example:
+```
+    dispatch(setBoostersOffer(boostersOffer));
+```
+then you will still be able to track the function called into the mocked dispatch by simply:
+```
+    const setSpy = jest.spyOn(wbbSlice, 'setBoostersOffer'); //setBoostersOffer is the action called in the dispatch
+    expect(setSpy).toHaveBeenLastCalledWith(expectedResult);
+```
 # Mock a constant dynamically
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
 
