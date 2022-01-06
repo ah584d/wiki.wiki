@@ -51,6 +51,8 @@ jest.spyOn(deviceUpgradeApiService, 'getAccessoriesList').mockImplementation(() 
 ```
 import { useSelector } from 'react-redux';
 
+export const mockedUseSelector = <T>(mockedState: T) => (callback: (arg: T) => void): void => callback(mockedState);
+
 jest.mock('react-redux', () => ({
   ...jest.requireActual<any>('react-redux'),
   useSelector: jest.fn()
@@ -58,13 +60,10 @@ jest.mock('react-redux', () => ({
 
 describe(`my suite`, ()=>{
    beforeEach(() => {
-    (useSelector as any).mockImplementation(() => ({
-      key: "value"
-    }));
+    (useSelector as any).mockImplementation(() => ({ key: "value" }));
   });
-  afterEach(() => {
-    (useSelector as any).mockClear();
-  });
+
+  afterEach(() => (useSelector as any).mockClear());
 
   test.....
 })
