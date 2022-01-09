@@ -171,7 +171,15 @@ https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 ```
 expect(spyFetch.mock.calls[X][1]).toEqual(expect.objectContaining(expectedGetHeaderValue));
 ```
-
+* checks only some arguments of the func. call
+```
+.toHaveBeenCalledWith(
+    1,
+    expect.anything(),
+    expect.anything(),
+    new RegExp('.*')
+  );
+```
 # Restore/reset
 
 ### jest.clearAllMocks() and clearMocks:[boolean]
