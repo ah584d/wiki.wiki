@@ -9,3 +9,16 @@
 
 ### motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
+* create new file wpa_supplicant.conf
+```
+country=us
+update_config=1
+ctrl_interface=/var/run/wpa_supplicant
+
+network={
+ scan_ssid=1
+ ssid="YOUR_NETWORK_NAME"
+ psk="YOUR_NETWORK_PASSWORD"
+}
+
+```
