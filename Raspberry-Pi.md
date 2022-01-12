@@ -6,3 +6,6 @@
 * sudo raspi-config ==> interface options ==> vnc
 * choose display resolution node 16
 * open vnc client on PC with IP : raspberrypi.local
+
+### motioneyeos
+* https://github.com/ccrisan/motioneyeos/releases
