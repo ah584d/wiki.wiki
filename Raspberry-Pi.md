@@ -9,6 +9,7 @@
 
 ### motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
+* configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
 * create new file wpa_supplicant.conf
 ```
 country=us
