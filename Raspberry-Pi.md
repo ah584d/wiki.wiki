@@ -23,5 +23,5 @@ network={
 }
 
 ```
-* https://your_raspbetty_lan_ip:8765
+* https://your_raspbetty_lan_ip
 * default user/pass = admin/
