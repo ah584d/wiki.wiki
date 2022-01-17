@@ -22,3 +22,4 @@ network={
 }
 
 ```
+* https://your_raspbetty_lan_ip:8765
