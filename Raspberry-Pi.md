@@ -25,4 +25,9 @@ network={
 ```
 * https://your_raspbetty_lan_ip
 * default user/pass = admin/
-* on adding camera choose 'network camera'
+* on adding camera choose
+```
+ network camera
+ rtsp://my_ip:554//h264Preview_01_sub
+ username + password
+```
