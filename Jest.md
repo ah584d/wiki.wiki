@@ -120,7 +120,7 @@ const mockNavigate = jest.fn().mockImplementation(() => undefined);
 ```
 jest.mock('react-redux', () => ({
   ...jest.requireActual<any>('react-redux'),
-  useDispatch: jest.fn().mockImplementation(() => () => undefined),
+  useDispatch: jest.fn(() => () => undefined),
   useSelector: jest.fn(),
 }));
 ```
