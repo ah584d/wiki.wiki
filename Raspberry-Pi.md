@@ -25,3 +25,4 @@ network={
 ```
 * https://your_raspbetty_lan_ip
 * default user/pass = admin/
+* on adding camera choose 'network camera'
