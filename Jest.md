@@ -241,10 +241,13 @@ jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialSta
  getAllByDisplayValue: (value: string | RegExp) => Array<ReactTestInstance>;
 ```
 * use getBy... when you expect to find the object [and expect(...).tobeTruthy()], and queryBy... when you do not expect to find it [and expect(...).toBeNull()].
+
 * use 'act' when the component contains a useEffect and we need to wait for end of useEffect before assertion occurs.
 ```
 import { act } from 'react-dom/test-utils';
 ```
+* how to use waitFor correctly: https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
+
 * use 'findByText' when you need to wait for the end of rendering (useEffect completion) before asserting for an element
 ```
 e.g.
