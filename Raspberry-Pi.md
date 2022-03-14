@@ -2,6 +2,7 @@
 ### Installation
 
 * add empty file ssh in the SD card
+* connect raspberry directly to PC through network cable
 * from PC get connected through ssh pi@raspberrypi.local (default user/pass - pi/raspberry)
 * sudo raspi-config ==> interface options ==> vnc
 * choose display resolution node 16
