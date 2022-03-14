@@ -7,6 +7,13 @@
 * choose display resolution node 16
 * open vnc client on PC with IP : raspberrypi.local
 
+### Change Raspberry Pi Password on the Command-line
+* From a command line prompt type passwd followed by the Enter key.
+* Type the current password followed by the Enter key.
+* Type the new password followed by the Enter key.
+* Re-enter the new password followed by the Enter key.
+* Your password has now been changed.
+
 ### motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
 * configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
