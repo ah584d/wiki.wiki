@@ -42,3 +42,4 @@ network={
 
 ### pi-hole
 * install: curl -sSL https://install.pi-hole.net | bash
+* http://pi.hole/admin
