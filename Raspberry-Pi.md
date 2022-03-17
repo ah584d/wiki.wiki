@@ -39,3 +39,6 @@ network={
  rtsp://my_ip:554//h264Preview_01_sub
  username + password
 ```
+
+### pi-hole
+* install: curl -sSL https://install.pi-hole.net | bash
