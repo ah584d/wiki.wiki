@@ -246,6 +246,10 @@ jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialSta
 ```
 import { act } from 'react-dom/test-utils';
 ```
+... or use waitFor with following import: 
+```
+import { waitFor } from '@testing-library/react-native';
+```
 * how to use waitFor correctly: https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
 
 * use 'findByText' when you need to wait for the end of rendering (useEffect completion) before asserting for an element
