@@ -66,3 +66,23 @@ launch.json
   ]
 }
 ```
+Recommended plugins:
+CSS Flexbox Cheatsheet
+ESLint
+Git History
+GitLens — Git supercharged
+glean
+Jest Runner
+Live Share
+LottieFiles for VSCode
+Move TS and JS - Move TypeScript/JS files and update relative imports
+Peacock
+Prettier - Code formatter
+React Native Tools
+SonarLint
+Syntax Xcode Project Data
+Unused CSS Classes for JavaScript/Angular/React
+vscode-icons
+Color Highlight
+
+
