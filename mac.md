@@ -1,0 +1,36 @@
+==================================== mac  - macOS===================================
+
+* reset SMC: shut down computer and then press left shift , ctrl, option and power button for 10 sec
+* reduce launchpad icons size
+   - defaults write com.apple.dock springboard-rows -int 9
+   - defaults write com.apple.dock springboard-columns -int 9;killall Dock
+
+ * icons original size
+   - defaults delete com.apple.dock springboard-rows
+   - defaults delete com.apple.dock springboard-columns;killall Dock
+
+* refresh browser: command + shift + R
+
+* hard reset : shut down , tehn shift ctrl option and power togetger,
+after logo releaseand restrart
+
+* hrad reload firefox : command shift R
+https://www.fonepaw.com/hardware/trackpad-not-working-macbook.html
+
+
+* clear DNS cache
+
+ - sudo killall -HUP mDNSResponder
+
+* List of all packages installed using Homebrew
+ - brew list
+* update specific brew package:
+* brew upgrade deno
+* cheatsheet : https://devhints.io/homebrew
+
+* get cpu info:
+  - sysctl -n machdep.cpu.brand_string
+
+* java path on mac: /Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home/
+
+* jump head of line / end of line : ctrl + a / ctrl + e
