@@ -86,3 +86,9 @@ Recommended plugins:
 * Color Highlight
 
 
+* vertical Selection
+ - holding down Shift + Alt , then click and drag with the mouse
+
+* collapse functions
+
+ - Use : Ctrl + K + 0 to fold all Ctrl + K + J to unfold all.
