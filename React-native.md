@@ -1,5 +1,5 @@
-## General
-expo cli vs react-native cli (npx)
+# General
+## expo cli vs react-native cli (npx)
 
 - A React Native app created with the react-native init command is said to be a pure React Native app
 - expo better than npx it has ExpoKit , many tools and a smaller boilerplate to create a project
@@ -30,20 +30,49 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 export ANDROID_SDK=$HOME/Library/Android/sdk
 export PATH=$ANDROID_SDK/emulator:$ANDROID_SDK/tools:$PATH
 
-## Emulator command line
+## Emulator Android
 avd mac in command line without launching android studio:
 
-1. list emulator availables:
+1. list emulator available:
     *  ~/Library/Android/sdk/tools/emulator -list-avds
 
-2. avd commad line
+2. avd command line
     *  ~/Library/Android/sdk/tools/bin/avdmanager
 
 3. launch specific emulator
     *  ~/Library/Android/sdk/emulator/emulator @Pixel_3a_XL_API_28
     *  ~/Library/Android/sdk/emulator/emulator @galaxy_4_mini_API_28
 
-## Emulator troubleshooting
+4. Divers
+
+ * activate reactotron on real device:
+  - adb reverse tcp:9090 tcp:9090
+
+ * run local js bundle on real device
+  - adb reverse tcp:8081 tcp:8081
+  - then shake the phone and in field 'change bundle location' type 'localhost:8081' without http
+ * cancel forward
+  -adb reverse --remove tcp:8081
+
+ * The application could not be installed: INSTALL_FAILED_INSUFFICIENT_STORAGE
+   - adb devices
+   - adb shell
+   - cd /data/app
+   - su
+   - ls
+   - rm -rf *
+   - wipe data in avg
+
+ * restart adb : `adb kill-server && adb usb`
+
+ * if you can't install the app on simulator:
+    File -> Invalidate cache and restart
+
+********************* ios Simulator ******************
+
+ * npx react-native run-ios --verbose --scheme=myATT --simulator='iPhone 11 Pro'
+
+### Emulator troubleshooting
 
  * clean up old application
    In Android Studio go to:
@@ -53,6 +82,7 @@ avd mac in command line without launching android studio:
     Click "Wipe data"
 
 ## Debug with vs code [preferred]
+
 1. make sure any debug session is opened in chrome (from running `react-native run-android` it opens a debug session in chrome)
 1. open emulator
 2. click on run debug android [from within vscode] ---> the app will be loaded in the emulator
@@ -83,7 +113,38 @@ click toggle inspector from the developer menu
 
  * Invariant Violation: Module AppRegistry is not a registered callable module (calling runApplication)
   - run npm server again [react-native start], it occurs after adding new lib in package.json
-## Create empty new TS project
+
+# ********************* android studio ******************
+
+ - close the running emulator
+ - build clean project
+
+ - close the running emulator
+ - build clean project
+ - index.android.js and npm run start for hot reload
+ - see wiki table for vpn config
+# iOS
+* clean build: Product --> clean build folder
+
+* if you have troubleshooting in xcode build delete the following folder:
+  - /Users/xxx/Library/Developer/Xcode/DerivedData
+   - or go to file--> workspace settings
+
+* Embedded binary is not signed with the same certificate as the parent app. Verify the embedded binary target's code sign settings match the parent app's. Embedded Binary Signing Certificate: Not Code Signed Parent App Signing Certificate: - (Ad Hoc Code Signed)
+  - We had this problem as well. Try switching to the legacy build system (under File->Project Settings or File->Workspace Settings).
+
+* switch xcode version
+ - check which version is installed: xcode-select -p
+ ( should get output : /Users/xxx/Documents/_MY_APP/xCode12.2/Xcode.app/Contents/Developer)
+ - switch to other version: sudo xcode-select -s /Users/xxx/Documents/_MY_APP/xCode12.2/Xcode.app
+
+* show sdk version
+ - xcodebuild -showsdks
+
+* run unit test
+ - cmd+shift+u
+
+# Create empty new TS project
  - npx react-native init MyApp --template react-native-template-typescript
 
 # Hooks
@@ -122,4 +183,86 @@ https://dmitripavlutin.com/dont-overuse-react-usecallback/
 
 Don't forget that useCallback() hook is called every time MyComponent renders. Even useCallback() returning the same function object, still, the inline function is re-created on every re-rendering (useCallback() just skips it).
 
+# Accessibility/CATO
+
+ * accessible "only to read many elements consecutively"
+ * accessibilityLabel='closes maps modal'  ---> no need on text
+ * accessibilityRole='button'
+ * --> super important
+  https://reactnative.dev/docs/accessibility#accessibilityrole-android-ios
+
+
+  accessible
+  accessibilityRole={'button'}
+  accessibilityLabel={catoLabel || text}
+  accessibilityState={{ disabled }}
+
+* use minHeight instead of height in View
+* check that lineHeight does nor limit the extention of the letter in 200% for <Text>
+* <Text> maxFontSizeMultiplier={MAX_FONT_SIZE_MULTIPLIER} ellipsizeMode={'tail'} numberOfLines={3}
+// mean that if will spread text over 3 lines if it gets bigger and after 3 lines it will add ellipsis
+additionalAttributes={{ accessibilityLabel: mainLabel }}
+* <TextWithStyle text={mainLabel} styleName={'bodyRegular'} customStyle={styles.mainLabel} additionalAttributes={{ accessibilityLabel: mainLabel }} />
+* by default break line for long text do not show ellipsis if it does not appears in UX guide
+for touchable opacity use also
+* not two lines in button text, use ellipsis instead
+- accessibilityHint
+
+********************* performance guides ******************
+
+* usecallback
+ - https://dmitripavlutin.com/dont-overuse-react-usecallback/
+* React.memo().
+ - Use React.memo() wisely
+
+
+to read:
+
+https://reactnative.dev/docs/performance   perf monitor
+https://blog.codemagic.io/improve-react-native-app-performance/
+https://github.com/microsoft/TypeScript/wiki/Performance#using-type-annotations
+https://blog.logrocket.com/improve-react-native-performance-with-immutability/
+https://blog.logrocket.com/optimize-your-react-native-app-performance/
+https://reactnative.dev/docs/performance
+https://github.com/oblador/react-native-performance
+
+
+youtube:
+--> js only optimzation Anna Doubková
+https://www.youtube.com/watch?v=jTdi9oTM22c
+
+--> turbo react package and split bundle //hodi ===> implement RAM bundling from this video min 24:00
+https://www.youtube.com/watch?v=Pa2uN2KRbj0&ab_channel=CodingTech
+
+   --> turbo react package
+   http://blog.nparashuram.com/2019/04/lazy-native-modules-react-native-android.html
+   https://blog.bam.tech/developer-news/how-to-speed-up-the-opening-of-your-application-react-native-on-android-using-turbo-modules
+
+--> how to use profiler and React.memo and useMemo
+https://www.youtube.com/watch?v=00RoZflFE34
+
+--> tradeoff memoization
+https://www.youtube.com/watch?v=3cYtqrNUiVw&ab_channel=JustinKim
+
+    --> why not using memo and useCallback all the time as shown in the previous movie
+    https://dmitripavlutin.com/dont-overuse-react-usecallback/
+    https://kentcdodds.com/blog/usememo-and-usecallback
+
+
+--> Ram bundling
+https://kirillzyusko.github.io/react-native-bundle-splitter/docs/metro
+
+--> split bundle [ to implements ]
+https://varunon9.medium.com/loading-multiple-bundles-in-react-native-code-splitting-using-metro-44d45530e958
+
+
+TS optimization:
+https://github.com/microsoft/TypeScript/wiki/Performance#using-type-annotations
+
+******************** circular dependencies ************
+
+madge --circular --extensions ts,tsx --exclude '*.test.*' --image circularGraph.svg src
+madge --circular --extensions ts,tsx --exclude 'test.*' src
+
+madge --circular --extensions ts,tsx src
 
