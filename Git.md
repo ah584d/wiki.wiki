@@ -1,0 +1,116 @@
+-------------------- GIT -------------------------------
+
+* generate key for mac:
+
+ssh-keygen -t rsa 1024 -C "xxx@xxx.com"
+the value "ah584d@intl.att.com" MUST fit the value of field "title" in github ssh add key page
+the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
+FIRST GIT installation:
+install git + git extension
+generate key from git bash and upload it to gitlab (copy content of file id_rsa.pub)
+do the first clone from git bash:git clone git@gitlab:xxxx
+coa
+
+git clone git@gitlab:xxxx.git
+git checkout develop
+git pull --rebase
+
+* delete remote branche
+git push origin --delete feature/login
+
+* list of branches available:
+git branch
+
+new branch (name could be 4.0-features/new_name) //can't give name with three level of deep
+IF THERE IS ALREADY A BRANCH NAMED 4.0-features, THE NEW BRANCH CREATION 4.0-features/new_name WILL FAIL,
+WE CAN'T USE AN EXISTING BRANCH NAME AS PART OF A NEW BRANCH NAME.
+-create folder where you want to add the new branch
+-cd into the folder with git bashrc (or clone from git extension)
+-git clone git@gitlab:xxxx
+-open the folder with git extensions
+-right click on the last commit and create new branch
+-push the new branch
+-create tag: right click on the last commit and select create tag and check 'push tag to origin'
+
+Rebase a branch from another branch:
+go into "commands" menu-->merge branches, current branch is the target
+and 'merge with' is the source and make sure 'keep a single branch'
+is selected
+OR from gui make fetch and then right click on the origin branch that we want to merge into the actual branche
+- stash untracked file :git stash save -u
+- git mv for renaming or moving file and saving history
+
+If someone did some commits during the long time of my merge, i won't be able to push,
+i will need to to a rebase and git will apply all the commits of the big merge branch,
+one by one, which is very  long and very risky.
+So if during the branch merge there was only 2 or 3 commits, use pell merge,
+and all the last commit will be flattened, and it will be ok.
+
+
+* apply a disappearing commit from reflog
+ - git reflog
+ - git cherry-pick hashcode
+
+* check changes on folder
+	- git log path_to_folder/*
+	- git show commit_hash_numberorigin/
+
+* solve long path file name issue
+  - git config  --global core.longpaths true
+
+* git add
+ - git add --all
+
+* git commit
+  - git commit -m "added my github name"
+  - git commit -a -m "set application FQDN in env file"
+
+* git push origin bugfix/fixTests
+
+* search a string among all the repo in an organization
+  org:iot-platform relic
+
+* see list of managed files by git
+   - git ls-files
+
+* merge branch into another
+   git checkout target-branch-name
+   git fetch --all
+   git merge origin/branch-name-to-be-merged
+   git push origin feature/oracle-maintenance
+
+	or
+
+   git push origin HEAD:feature/mergeApi
+
+   git push --set-upstream origin feature/grmAPI
+
+* use merge instead of rebase in command linked
+ - git pull merge (default is rebase)
+* reset one files
+ - git checkout HEAD -- package-lock.json
+
+* setting up kdiff3 as acomparator to fi conflicts in command licenseKey
+  - git config merge.tool kdiff3
+
+* start merge conflicts
+ - git mergetool
+
+* git create branch
+ - git remote add [name_of_your_remote] [name_of_your_new_branch]
+ - git push -u origin HEAD:dev
+ - git branch -a
+
+ * git checkout branch with slash
+ - git checkout -b origin/rc/7.0
+
+ * cancel many commits
+  - go the commit one below the one you want to be in the head of the branch
+  - right click reset to this commit (mixed)
+  - stash the changes
+  - click back to the commit at the head of the branch (the higher), and right click reset to this commit (soft)
+  - now you will see in stage the files changes that you want to cancel, and commit all of them
+
+ * unable to update local ref
+  - git gc --prune=now
+  - git remote prune origin
