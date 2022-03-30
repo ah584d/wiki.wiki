@@ -74,3 +74,39 @@ One it is work you can publish:
 
 * check who imported a lib in node_modules:
  - npm ls --only=production <lodash>
+
+
+
+
+
+npm i -g npm
+npm i -g npm@latest
+npm update -g npm
+npm init :creates an empty json file
+
+
+npm ERR! notarget No compatible version found: grunt-debug-task@'>=0.4.2-0 <0.5.0-0'
+
+run again
+npm install package --save-dev
+--save-dev: Package will appear in your devDependencies - package.json
+
+* list npm globally installed on computer
+ -npm list -g --depth=0
+
+*  npm tree
+ - npm list --depth=2
+
+npm ls graceful-ls
+
+* uninstall global package
+  -npm uninstall -g jshint
+
+* install local repository into another repo:
+  - npm install [--save] ../my-local-repo
+
+  or :
+  - "scripts": {
+    "preinstall": "npm install ../my-own-module/"
+	}
+* npm cache clean --force
