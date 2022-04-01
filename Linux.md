@@ -45,6 +45,17 @@
 * netstat --listen
 * netstat -aon then kill the process from windows task manager
 * convert dns to ip: nslookup att.com (works in windows also)
+* static ip:
+```
+sudo nano /etc/dhcpcd.conf
+
+interface eth0 
+static ip_address=static_ip/24
+static routers=default gateway ip
+static domain_name_servers=default gateway ip
+
+```
+check your ip with : `hostname -I`
 
 ## Date
 * date -d '06/12/2012 07:21:22' +"%s"
