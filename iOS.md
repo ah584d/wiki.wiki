@@ -1,3 +1,0 @@
-# cocoapod
-
-- pod update
