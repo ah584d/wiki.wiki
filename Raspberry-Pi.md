@@ -7,7 +7,13 @@
 * sudo raspi-config ==> interface options ==> vnc
 * choose display resolution node 16
 * open vnc client on PC with IP : raspberrypi.local
-
+* disable wifi/BT
+```
+sudo nano /boot/config.txt
+[all]
+dtoverlay=disable-wifi
+dtoverlay=disable-bt
+```
 ### Change Raspberry Pi Password on the Command-line
 * From a command line prompt type passwd followed by the Enter key.
 * Type the current password followed by the Enter key.
@@ -15,7 +21,7 @@
 * Re-enter the new password followed by the Enter key.
 * Your password has now been changed.
 
-### motioneyeos
+## motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
 * configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
 * create new file wpa_supplicant.conf
@@ -40,7 +46,7 @@ network={
  username + password
 ```
 
-### pi-hole
+## pi-hole
 * install: curl -sSL https://install.pi-hole.net | bash
 * http://pi.hole/admin or http://localhost/admin
 * change ui pwd in command line only :`pihole -a -p`
