@@ -21,52 +21,11 @@ I used expo to create where are my stuff, and i installed both cli, npm install 
 * run: `react-native start` to start metro bundler
 * run: `react-native run-android/run-ios` to install app on emulator/simulator and get connected to running bundler in another command line
 
-## General android configuration
-export ANDROID_HOME=$HOME/Library/Android/sdk
-export PATH=$PATH:$ANDROID_HOME/emulator
-export PATH=$PATH:$ANDROID_HOME/tools
-export PATH=$PATH:$ANDROID_HOME/tools/bin
-export PATH=$PATH:$ANDROID_HOME/platform-tools
-export ANDROID_SDK=$HOME/Library/Android/sdk
-export PATH=$ANDROID_SDK/emulator:$ANDROID_SDK/tools:$PATH
 
-## Emulator Android
-avd mac in command line without launching android studio:
-
-1. list emulator available:
-    *  ~/Library/Android/sdk/tools/emulator -list-avds
-
-2. avd command line
-    *  ~/Library/Android/sdk/tools/bin/avdmanager
-
-3. launch specific emulator
-    *  ~/Library/Android/sdk/emulator/emulator @Pixel_3a_XL_API_28
-    *  ~/Library/Android/sdk/emulator/emulator @galaxy_4_mini_API_28
 
 4. Divers
 
- * activate reactotron on real device:
-  - adb reverse tcp:9090 tcp:9090
-
- * run local js bundle on real device
-  - adb reverse tcp:8081 tcp:8081
-  - then shake the phone and in field 'change bundle location' type 'localhost:8081' without http
- * cancel forward
-  -adb reverse --remove tcp:8081
-
- * The application could not be installed: INSTALL_FAILED_INSUFFICIENT_STORAGE
-   - adb devices
-   - adb shell
-   - cd /data/app
-   - su
-   - ls
-   - rm -rf *
-   - wipe data in avg
-
- * restart adb : `adb kill-server && adb usb`
-
- * if you can't install the app on simulator:
-    File -> Invalidate cache and restart
+ 
 
 ********************* ios Simulator ******************
 
