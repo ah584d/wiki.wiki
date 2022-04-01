@@ -1,0 +1,23 @@
+## ios Simulator
+* npx react-native run-ios --verbose --scheme=myATT --simulator='iPhone 11 Pro'
+
+## xcode
+* clean build: Product --> clean build folder
+
+* if you have troubleshooting in xcode build delete the following folder:
+  - /Users/xxx/Library/Developer/Xcode/DerivedData
+  - or go to file--> workspace settings
+
+* Embedded binary is not signed with the same certificate as the parent app. Verify the embedded binary target's code sign settings match the parent app's. Embedded Binary Signing Certificate: Not Code Signed Parent App Signing Certificate: - (Ad Hoc Code Signed)
+  - We had this problem as well. Try switching to the legacy build system (under File->Project Settings or File->Workspace Settings).
+
+* switch xcode version
+  - check which version is installed: xcode-select -p
+ ( should get output : /Users/xxx/Documents/_MY_APP/xCode12.2/Xcode.app/Contents/Developer)
+  - switch to other version: sudo xcode-select -s /Users/xxx/Documents/_MY_APP/xCode12.2/Xcode.app
+
+* show sdk version
+  - xcodebuild -showsdks
+
+* run unit test
+  - cmd+shift+u
