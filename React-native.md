@@ -1,4 +1,3 @@
-# General
 ## expo cli vs react-native cli (npx)
 
 - A React Native app created with the react-native init command is said to be a pure React Native app
@@ -9,36 +8,15 @@
 I used expo to create where are my stuff, and i installed both cli, npm install -g expo-cli , and react-native-cli
 
 * run with expo
- - npm run web
-
+  - npm run web
 * run with npx (npx for searching into node_modules)
- - npx react-native run-android
-
+  - npx react-native run-android
 * In-App Developer Menu
- - command + m
+  - command + m
 
 ## react-native cli 
 * run: `react-native start` to start metro bundler
 * run: `react-native run-android/run-ios` to install app on emulator/simulator and get connected to running bundler in another command line
-
-
-
-4. Divers
-
- 
-
-********************* ios Simulator ******************
-
- * npx react-native run-ios --verbose --scheme=myATT --simulator='iPhone 11 Pro'
-
-### Emulator troubleshooting
-
- * clean up old application
-   In Android Studio go to:
-
-    Tools > Android > AVD Manager
-    Select your emulator device
-    Click "Wipe data"
 
 ## Debug with vs code [preferred]
 
@@ -73,37 +51,7 @@ click toggle inspector from the developer menu
  * Invariant Violation: Module AppRegistry is not a registered callable module (calling runApplication)
   - run npm server again [react-native start], it occurs after adding new lib in package.json
 
-# ********************* android studio ******************
-
- - close the running emulator
- - build clean project
-
- - close the running emulator
- - build clean project
- - index.android.js and npm run start for hot reload
- - see wiki table for vpn config
-# iOS
-* clean build: Product --> clean build folder
-
-* if you have troubleshooting in xcode build delete the following folder:
-  - /Users/xxx/Library/Developer/Xcode/DerivedData
-   - or go to file--> workspace settings
-
-* Embedded binary is not signed with the same certificate as the parent app. Verify the embedded binary target's code sign settings match the parent app's. Embedded Binary Signing Certificate: Not Code Signed Parent App Signing Certificate: - (Ad Hoc Code Signed)
-  - We had this problem as well. Try switching to the legacy build system (under File->Project Settings or File->Workspace Settings).
-
-* switch xcode version
- - check which version is installed: xcode-select -p
- ( should get output : /Users/xxx/Documents/_MY_APP/xCode12.2/Xcode.app/Contents/Developer)
- - switch to other version: sudo xcode-select -s /Users/xxx/Documents/_MY_APP/xCode12.2/Xcode.app
-
-* show sdk version
- - xcodebuild -showsdks
-
-* run unit test
- - cmd+shift+u
-
-# Create empty new TS project
+## Create empty new TS project
  - npx react-native init MyApp --template react-native-template-typescript
 
 # Hooks
@@ -167,7 +115,7 @@ for touchable opacity use also
 * not two lines in button text, use ellipsis instead
 - accessibilityHint
 
-********************* performance guides ******************
+# performance guides
 
 * usecallback
  - https://dmitripavlutin.com/dont-overuse-react-usecallback/
