@@ -49,3 +49,12 @@ avd mac in command line without launching android studio:
   - Tools > Android > AVD Manager
   - Select your emulator device
   - Click "Wipe data"
+
+## android studio
+
+  - close the running emulator
+  - build clean project
+  - close the running emulator
+  - build clean project
+  - index.android.js and npm run start for hot reload
+  - see wiki table for vpn config
