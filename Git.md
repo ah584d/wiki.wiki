@@ -3,7 +3,7 @@
 * generate key for mac:
 
 ssh-keygen -t rsa 1024 -C "xxx@xxx.com"
-the value "ah584d@intl.att.com" MUST fit the value of field "title" in github ssh add key page
+the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
 the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
 FIRST GIT installation:
 install git + git extension
