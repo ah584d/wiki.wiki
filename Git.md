@@ -1,6 +1,6 @@
--------------------- GIT -------------------------------
 
-* generate key for mac:
+
+### Generate key for mac:
 
 ssh-keygen -t rsa 1024 -C "xxx@xxx.com"
 the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
