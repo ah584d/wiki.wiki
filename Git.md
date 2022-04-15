@@ -11,7 +11,7 @@ do the first clone from git bash:git clone git@gitlab:xxxx
 the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
 
 ### Generate key for windows
-* ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+* ssh-keygen -t rsa -b 1024 -C "your_email@example.com"
 the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
 
 
