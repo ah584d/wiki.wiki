@@ -1,15 +1,21 @@
+### Install
 
-
-### Generate key for mac:
-
-ssh-keygen -t rsa 1024 -C "xxx@xxx.com"
-the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
-the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
 FIRST GIT installation:
 install git + git extension
 generate key from git bash and upload it to gitlab (copy content of file id_rsa.pub)
 do the first clone from git bash:git clone git@gitlab:xxxx
-coa
+
+### Generate key for mac:
+
+* ssh-keygen -t rsa 1024 -C "xxx@xxx.com"
+the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
+
+### Generate key for windows
+* ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
+
+
+### Commands
 
 git clone git@gitlab:xxxx.git
 git checkout develop
