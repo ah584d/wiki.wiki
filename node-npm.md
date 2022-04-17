@@ -3,7 +3,7 @@
 
 ### To check locally:
 ```
-define into your lin package.json 
+define into your package.json 
 
 "main": "dist/index.js",
 "typings": "dist/index.d.ts",
@@ -11,7 +11,7 @@ define into your lin package.json
 in order to point out to the first entry file
 
 ```
-in tsconfig.json make sure your are flattening the content of dist folder
+In tsconfig.json make sure your are flattening the content of dist folder
 ```
 {
   "compilerOptions": {
@@ -55,7 +55,7 @@ This will create your dist folder with all the file *.js and *.d.ts
 Once it is done you need to pack your package to check it:
 Run from the folder of the client which will consume your lib:
 ```
-npm install $(npm pack /Users/ah584d/Documents/_GITWORK/myATT/myatt-native-common-package/client-packages/ssaf | tail -1)
+npm install $(npm pack /Users/xxxx/Documents/native-common-package/client-packages | tail -1)
 ```
 the command npm pack will take only files from dist folder
 
