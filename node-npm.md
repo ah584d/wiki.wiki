@@ -1,17 +1,15 @@
-## Publish lib
+### Publish lib
 * npm login
 
-### To check locally:
-```
-define into your package.json 
+### Check locally your lib
 
+* define into your package.json, the followings entries in order to point out to the first entry file. 
+```
 "main": "dist/index.js",
 "typings": "dist/index.d.ts",
-
-in order to point out to the first entry file
-
 ```
-In tsconfig.json make sure your are flattening the content of dist folder
+
+* In tsconfig.json make sure your are flattening the content of dist folder
 ```
 {
   "compilerOptions": {
@@ -34,10 +32,9 @@ In tsconfig.json make sure your are flattening the content of dist folder
   "include": ["src/**/**.*"],
   "exclude": ["node_modules", "**/*.spec.ts"]
 }
-
 ```
+* then define another tssconfig.build.json file for builds:
 
-then define another tssconfig.build.json file for builds:
 ```
 {
   "extends": "./tsconfig.json",
@@ -45,7 +42,7 @@ then define another tssconfig.build.json file for builds:
 }
 ```
 
-and run the packaging:
+* and run the packaging:
 ```
 tsc -p tsconfig.build.json
 ```
@@ -59,7 +56,7 @@ npm install $(npm pack /Users/xxxx/Documents/native-common-package/client-packag
 ```
 the command npm pack will take only files from dist folder
 
-One it is work you can publish:
+* Once it works you can publish:
 
 * npm version patch
 * npm publish
@@ -75,14 +72,13 @@ One it is work you can publish:
 * check who imported a lib in node_modules:
  - npm ls --only=production <lodash>
 
+* install npm
+ - npm i -g npm
+ - npm i -g npm@latest
+ - npm update -g npm
 
-
-
-
-npm i -g npm
-npm i -g npm@latest
-npm update -g npm
-npm init :creates an empty json file
+* init project
+ - npm init :creates an empty json file
 
 
 npm ERR! notarget No compatible version found: grunt-debug-task@'>=0.4.2-0 <0.5.0-0'
@@ -92,12 +88,11 @@ npm install package --save-dev
 --save-dev: Package will appear in your devDependencies - package.json
 
 * list npm globally installed on computer
- -npm list -g --depth=0
+  - npm list -g --depth=0
 
 *  npm tree
- - npm list --depth=2
-
-npm ls graceful-ls
+  - npm list --depth=2
+  - npm ls graceful-ls
 
 * uninstall global package
   -npm uninstall -g jshint
