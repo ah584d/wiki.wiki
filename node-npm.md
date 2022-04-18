@@ -60,6 +60,10 @@ the command npm pack will take only files from dist folder
 
 * npm version patch
 * npm publish
+* list available packages
+ - npm view mypack-name versions
+* unpublish specific verion
+ - npm unpublish <package-name>@<version>
 
 ### Global commands
 * list npm globally installed on computer
