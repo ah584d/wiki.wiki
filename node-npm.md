@@ -1,4 +1,4 @@
-### Publish lib
+## Publish lib
 * npm login
 
 ### Check locally your lib
@@ -65,7 +65,7 @@ the command npm pack will take only files from dist folder
 * unpublish specific verion
  - npm unpublish <package-name>@<version>
 
-### Global commands
+## Global commands
 * list npm globally installed on computer
  - npm list -g --depth=0
 
@@ -84,13 +84,6 @@ the command npm pack will take only files from dist folder
 * init project
  - npm init :creates an empty json file
 
-
-npm ERR! notarget No compatible version found: grunt-debug-task@'>=0.4.2-0 <0.5.0-0'
-
-run again
-npm install package --save-dev
---save-dev: Package will appear in your devDependencies - package.json
-
 * list npm globally installed on computer
   - npm list -g --depth=0
 
@@ -99,7 +92,7 @@ npm install package --save-dev
   - npm ls graceful-ls
 
 * uninstall global package
-  -npm uninstall -g jshint
+  - npm uninstall -g jshint
 
 * install local repository into another repo:
   - npm install [--save] ../my-local-repo
@@ -109,3 +102,7 @@ npm install package --save-dev
     "preinstall": "npm install ../my-own-module/"
 	}
 * npm cache clean --force
+
+### Troubleshooting
+ * Cannot npm install due to node-gyp: binding.gyp not found
+ - npm config set node_gyp "C:\Users\myUser\AppData\Roaming\nvm\v16.14.2\node_modules\node-gyp\bin"
