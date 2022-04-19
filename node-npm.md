@@ -63,23 +63,23 @@ the command npm pack will take only files from dist folder
 * list available packages
  - npm view mypack-name versions
 * unpublish specific verion
- - npm unpublish <package-name>@<version>
+  - npm unpublish <package-name>@<version>
 
 ## Global commands
 * list npm globally installed on computer
- - npm list -g --depth=0
+  - npm list -g --depth=0
 
 * npm cache clean --force
 
 * npm i -g npm@latest
 
 * check who imported a lib in node_modules:
- - npm ls --only=production <lodash>
+  - npm ls --only=production <lodash>
 
 * install npm
- - npm i -g npm
- - npm i -g npm@latest
- - npm update -g npm
+  - npm i -g npm
+  - npm i -g npm@latest
+  - npm update -g npm
 
 * init project
  - npm init :creates an empty json file
@@ -105,4 +105,4 @@ the command npm pack will take only files from dist folder
 
 ### Troubleshooting
  * Cannot npm install due to node-gyp: binding.gyp not found
- - npm config set node_gyp "C:\Users\myUser\AppData\Roaming\nvm\v16.14.2\node_modules\node-gyp\bin"
+  - npm config set node_gyp "C:\Users\myUser\AppData\Roaming\nvm\v16.14.2\node_modules\node-gyp\bin"
