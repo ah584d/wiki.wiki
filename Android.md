@@ -18,6 +18,8 @@ avd mac in command line without launching android studio:
 * launch specific emulator:
   - ~/Library/Android/sdk/emulator/emulator @Pixel_3a_XL_API_28
   - ~/Library/Android/sdk/emulator/emulator @galaxy_4_mini_API_28
+
+### adb (Android Debug Bridge)
 * activate reactotron on real device:
   - adb reverse tcp:9090 tcp:9090
 
