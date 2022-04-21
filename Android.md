@@ -50,7 +50,7 @@ avd mac in command line without launching android studio:
   - Select your emulator device
   - Click "Wipe data"
 
-## android studio
+## Android studio troubleshooting
 
   - close the running emulator
   - build clean project
