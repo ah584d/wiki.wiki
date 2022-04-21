@@ -44,7 +44,7 @@ avd mac in command line without launching android studio:
 * if you can't install the app on simulator:
   - File -> Invalidate cache and restart
 
-## Emulator troubleshooting
+### Emulator troubleshooting
 * clean up old application
   In Android Studio go to:
 
@@ -52,7 +52,7 @@ avd mac in command line without launching android studio:
   - Select your emulator device
   - Click "Wipe data"
 
-## Android studio troubleshooting
+### Android studio troubleshooting
 
   - close the running emulator
   - build clean project
