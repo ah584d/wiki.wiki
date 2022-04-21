@@ -72,12 +72,12 @@ Container is the ecosystem in which we run an image
   - sudo docker push xxxxx/avraham-express:v1
 
 * [Container]:run image, and instantiate new container:
-	- docker run --rm -p 49160:8080 -d --name james unbuntu
-	- docker run -d --rm -p 49160:8080 --name james unbuntu
-	- docker run -d -p 8080:1880 48f419768e56
+	-  docker run --rm -p 49160:8080 -d --name james unbuntu
+	-  docker run -d --rm -p 49160:8080 --name james unbuntu
+	-  docker run -d -p 8080:1880 48f419768e56
 	[ The -p flag redirects a public port to a private port inside the container,
-	  -d runs the container in detached mode, leaving the container running in the background,
-	  -it interactive mode]
+	  - d runs the container in detached mode, leaving the container running in the background,
+	  - it interactive mode]
 
 * Attach docker
   - docker attach james
@@ -86,7 +86,7 @@ Container is the ecosystem in which we run an image
   - docker logs -f <container id>
 
 * admin console
-  -docker-machine env --shell cmd default
+  - docker-machine env --shell cmd default
 
 * restart daemon in windows : docker-machine restart
   and then:docker-machine env default
@@ -94,6 +94,8 @@ Container is the ecosystem in which we run an image
 * [Image]debug crashibg container, by investigating the image:
  -docker run -it --entrypoint /bin/bash $IMAGE_NAME -s
 
-////////// Common errors //////////////
+### Troubleshooting
+
 * error during connect: Get http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.30/info: open //./pipe/docker_engine: The system cannot find the file specified. In the default daemon configuration on Windows,
- the docker client must be run elevated to connect. This error may also indicate that the docker daemon is not running.
+ the docker client must be run elevated to connect.
+ -  This error may also indicate that the docker daemon is not running.
