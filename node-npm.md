@@ -14,6 +14,9 @@
   - npm i -g npm@latest
   - npm update -g npm
 
+* install custom npm from git + branch
+ - npm i --save ah584d/RNSwipeButton#master -d
+
 * init project
  - npm init :creates an empty json file
 
