@@ -1,4 +1,5 @@
-==================================== dockers ===================================
+### Useful commands
+
 Container is the ecosystem in which we run an image
 
 * run deamon in mac: restart docker desktop
