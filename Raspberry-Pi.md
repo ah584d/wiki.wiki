@@ -50,3 +50,4 @@ network={
 * install: curl -sSL https://install.pi-hole.net | bash
 * http://pi.hole/admin or http://localhost/admin
 * change ui pwd in command line only :`pihole -a -p`
+* change page on forbidden domain: http://knowcitrix.com/pihole-custom-block-page/
