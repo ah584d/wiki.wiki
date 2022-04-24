@@ -1,5 +1,5 @@
 ## ios Simulator
-* npx react-native run-ios --verbose --scheme=myATT --simulator='iPhone 11 Pro'
+* npx react-native run-ios --verbose --scheme=myAPP --simulator='iPhone 11 Pro'
 
 ## xcode
 * clean build: Product --> clean build folder
