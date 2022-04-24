@@ -1,5 +1,3 @@
-==================================== mac  - macOS===================================
-
 * reset SMC: shut down computer and then press left shift , ctrl, option and power button for 10 sec
 * reduce launchpad icons size
    - defaults write com.apple.dock springboard-rows -int 9
