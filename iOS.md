@@ -8,7 +8,14 @@ gem uninstall cocoapods
 gem uninstall cocoapods-core
 gem uninstall cocoapods-downloader
 ``` 
-
+## reset build hardly
+```
+rm -rf ~/Library/Developer/Xcode/DerivedData
+rm -rf Pods
+rm Podfile.lock
+pod cache clean --all
+pod install --repo-update
+```
 ## xcode
 * clean build: Product --> clean build folder
 
