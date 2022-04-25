@@ -1,6 +1,14 @@
 ## ios Simulator
 * npx react-native run-ios --verbose --scheme=myAPP --simulator='iPhone 11 Pro'
 
+## cocoapods
+* uninstall
+```
+gem uninstall cocoapods
+gem uninstall cocoapods-core
+gem uninstall cocoapods-downloader
+``` 
+
 ## xcode
 * clean build: Product --> clean build folder
 
