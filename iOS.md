@@ -36,3 +36,7 @@ pod install --repo-update
 
 * run unit test
   - cmd+shift+u
+
+* Check the Xcode Command Line Tools version
+ - clang --version
+ - https://mac.install.guide/commandlinetools/2.html
