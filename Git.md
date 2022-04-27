@@ -30,15 +30,17 @@ git branch
 new branch (name could be 4.0-features/new_name) //can't give name with three level of deep
 IF THERE IS ALREADY A BRANCH NAMED 4.0-features, THE NEW BRANCH CREATION 4.0-features/new_name WILL FAIL,
 WE CAN'T USE AN EXISTING BRANCH NAME AS PART OF A NEW BRANCH NAME.
--create folder where you want to add the new branch
--cd into the folder with git bashrc (or clone from git extension)
--git clone git@gitlab:xxxx
--open the folder with git extensions
--right click on the last commit and create new branch
--push the new branch
--create tag: right click on the last commit and select create tag and check 'push tag to origin'
 
-Rebase a branch from another branch:
+-  create folder where you want to add the new branch
+-  cd into the folder with git bashrc (or clone from git extension)
+-  git clone git@gitlab:xxxx
+-  open the folder with git extensions
+-  right click on the last commit and create new branch
+-  push the new branch
+-  create tag: right click on the last commit and select create tag and check 'push tag to origin'
+
+ * Rebase a branch from another branch:
+
 go into "commands" menu-->merge branches, current branch is the target
 and 'merge with' is the source and make sure 'keep a single branch'
 is selected
@@ -51,7 +53,6 @@ i will need to to a rebase and git will apply all the commits of the big merge b
 one by one, which is very  long and very risky.
 So if during the branch merge there was only 2 or 3 commits, use pell merge,
 and all the last commit will be flattened, and it will be ok.
-
 
 * apply a disappearing commit from reflog
  - git reflog
