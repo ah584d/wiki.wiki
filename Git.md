@@ -91,30 +91,31 @@ or
   - git push --set-upstream origin feature/grmAPI
 
 * use merge instead of rebase in command linked
- - git pull merge (default is rebase)
+  - git pull merge (default is rebase)
 
 * reset one files
- - git checkout HEAD -- package-lock.json
-
+  - git checkout HEAD -- package-lock.json
 
 * start merge conflicts
- - git mergetool
+  - git mergetool
 
 * git create branch
- - git remote add [name_of_your_remote] [name_of_your_new_branch]
- - git push -u origin HEAD:dev
- - git branch -a
+  - git remote add [name_of_your_remote] [name_of_your_new_branch]
+  - git push -u origin HEAD:dev
+  - git branch -a
 
- * git checkout branch with slash
+* git checkout branch with slash
   - git checkout -b origin/rc/7.0
 
+### Scenarios
+
  * cancel many commits
-  - go the commit one below the one you want to be in the head of the branch
-  - right click reset to this commit (mixed)
-  - stash the changes
-  - click back to the commit at the head of the branch (the higher), and right click reset to this commit (soft)
-  - now you will see in stage the files changes that you want to cancel, and commit all of them
+   - go the commit one below the one you want to be in the head of the branch
+   - right click reset to this commit (mixed)
+   - stash the changes
+   - click back to the commit at the head of the branch (the higher), and right click reset to this commit (soft)
+   - now you will see in stage the files changes that you want to cancel, and commit all of them
 
  * unable to update local ref
-  - git gc --prune=now
-  - git remote prune origin
+   - git gc --prune=now
+   - git remote prune origin
