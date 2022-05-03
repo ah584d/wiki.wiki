@@ -43,6 +43,13 @@ avd mac in command line without launching android studio:
 
 * if you can't install the app on simulator:
   - File -> Invalidate cache and restart
+### ADB troubleshooting
+*  if the device in 'unauthorized' in `adb devices` command:
+  - Revoke USB debugging authorization on the device 
+```
+adb kill-server
+adb start-server
+```
 
 ### Emulator troubleshooting
 * clean up old application
