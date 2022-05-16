@@ -183,7 +183,7 @@ let copyObject = {
    c: new value
 }
 ```
-### Adding a key on condition:
+### Adding a key on condition (how to conditionally add a member to an object?):
 ```
 const buildAnObjectFromAQuery = query => ({
   ...query.foo && { foo: query.foo },
