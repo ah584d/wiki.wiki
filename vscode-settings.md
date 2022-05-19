@@ -66,29 +66,28 @@ launch.json
   ]
 }
 ```
-Recommended plugins:
-* CSS Flexbox Cheatsheet
-* ESLint
-* Git History
-* GitLens — Git supercharged
-* glean
-* Jest Runner
-* Live Share
-* LottieFiles for VSCode
-* Move TS and JS - Move TypeScript/JS files and update relative imports
-* Peacock
-* Prettier - Code formatter
-* React Native Tools
-* SonarLint
-* Syntax Xcode Project Data
-* Unused CSS Classes for JavaScript/Angular/React
-* vscode-icons
-* Color Highlight
+ * Recommended plugins:
+   - CSS Flexbox Cheatsheet
+   - ESLint
+   - Git History
+   - GitLens — Git supercharged
+   - glean
+   - Jest Runner
+   - Live Share
+   - LottieFiles for VSCode
+   - Move TS and JS - Move TypeScript/JS files and update relative imports
+   - Peacock
+   - Prettier - Code formatter
+   - React Native Tools
+   - SonarLint
+   - yntax Xcode Project Data
+   - Unused CSS Classes for JavaScript/Angular/React
+   - vscode-icons
+   - Color Highlight
 
 
 * vertical Selection
- - holding down Shift + Alt , then click and drag with the mouse
+  - holding down Shift + Alt , then click and drag with the mouse
 
 * collapse functions
-
- - Use : Ctrl + K + 0 to fold all Ctrl + K + J to unfold all.
+  - Use : Ctrl + K + 0 to fold all Ctrl + K + J to unfold all.
