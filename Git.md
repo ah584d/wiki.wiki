@@ -1,4 +1,4 @@
-### Install
+## Install
 
 FIRST GIT installation:<br>
 install git + git extension<br>
@@ -14,17 +14,22 @@ do the first clone from git bash:git clone git@gitlab:xxxx<br>
   -  the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
   -  the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
 
-### Commands
+## Commands
+### Managing repos
+### Managing files
 
+### Managing branches
 * git clone git@gitlab:xxxx.git
 * git checkout develop
 * git pull --rebase
 
-* delete remote branche
+* delete remote branch
   - git push origin --delete feature/login
 
-* list of branches available:
-  - git branch
+* list of remotes branches available:
+  - git branch -r --sort=-committerdate (ordered by the most recent)
+* count number of opened branches
+  - git branch -r | wc -l
 
 * new branch (name could be 4.0-features/new_name) //can't give name with three level of deep<br>
 IF THERE IS ALREADY A BRANCH NAMED 4.0-features, THE NEW BRANCH CREATION 4.0-features/new_name WILL FAIL,<br>
@@ -107,8 +112,7 @@ or
 * git checkout branch with slash
   - git checkout -b origin/rc/7.0
 
-* count number of opened branches
-  - git branch -r | wc -l
+
 ### Scenarios
 
  * cancel many commits
