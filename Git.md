@@ -54,8 +54,8 @@ So if during the branch merge there was only 2 or 3 commits, use pell merge,
 and all the last commit will be flattened, and it will be ok.
 
 * apply a disappearing commit from reflog
- - git reflog
- - git cherry-pick hashcode
+  - git reflog
+  - git cherry-pick hashcode
 
 * check changes on folder
   - git log path_to_folder/*
@@ -107,6 +107,8 @@ or
 * git checkout branch with slash
   - git checkout -b origin/rc/7.0
 
+* count number of opened branches
+  - git branch -r | wc -l
 ### Scenarios
 
  * cancel many commits
