@@ -104,10 +104,18 @@ return {
 
 pass the full object as parameter and split it in the function signature
 ```
+JS
 function removeBreakpoint({ url, line, column }) {
   // ...
 }
 ```
+
+```
+TS
+const myFunction = (
+  { arg1, arg2 }: MyPayload | undefined = {}, blablabla....
+```
+
 ### Deep destructuring
 ```
 let cagingIt = {
