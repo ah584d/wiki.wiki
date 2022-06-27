@@ -223,7 +223,7 @@ var j = [...new Set([1, 2, 3, 3])]
 ## Objects operations
 
 ### Create Empty Objects
-Sure you can create an object that seems empty with {}, but that object still has a __proto__ and the usual hasOwnProperty and other object methods. There is a way, however, to create a pure "dictionary" object:
+Sure you can create an object that seems empty with {}, but that object still has a __proto__ and the usual hasOwnProperty and other object methods. It is better to create "lean" new object in order to avoid [prototype pollution attack](https://github.com/HoLyVieR/prototype-pollution-nsec18/blob/master/paper/JavaScript_prototype_pollution_attack_in_NodeJS.pdf).There is a way, however, to create a pure "dictionary" object:
 ```
 let dict = Object.create(null);
 
