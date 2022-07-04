@@ -10,6 +10,21 @@ empty object {} is represented by Record<string, never>
 var arr : { [key:string]:number; } = {};
 var arr = new Map<string, any>();
 ```
+
+### Enum
+```
+export const enumValueValidator =
+  <T>(enumToScan: T) =>
+  (token: unknown): token is T[keyof T] =>
+    Object.values(enumToScan).includes(token as T[keyof T]);
+
+export const getEnumKeyByValue =
+  <T>(enumToScan: T) =>
+  (token: unknown): string | undefined =>
+    Object.keys(enumToScan).find((key) => enumToScan[key as keyof T] === (token as T[keyof T]));
+
+
+```
 ### Get function arguments as an array
 ```
 style('opacity', (...args)=> {
