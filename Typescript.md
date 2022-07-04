@@ -23,7 +23,7 @@ export const getEnumKeyByValue =
   (token: unknown): string | undefined =>
     Object.keys(enumToScan).find((key) => enumToScan[key as keyof T] === (token as T[keyof T]));
 
-
+e.g. MyEnum[getEnumKeyByValue(MyEnum)('myStringValue') as keyof typeof MyEnum]
 ```
 ### Get function arguments as an array
 ```
