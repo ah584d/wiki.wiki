@@ -20,8 +20,8 @@ export const enumValueValidator =
 
 export const getEnumKeyByValue =
   <T>(enumToScan: T) =>
-  (token: unknown): string | undefined =>
-    Object.keys(enumToScan).find((key) => enumToScan[key as keyof T] === (token as T[keyof T]));
+  (token: unknown): keyof T | undefined =>
+    Object.keys(enumToScan).find((key) => enumToScan[key as keyof T] === (token as T[keyof T])) as keyof T;
 
 e.g. MyEnum[getEnumKeyByValue(MyEnum)('myStringValue') as keyof typeof MyEnum]
 ```
