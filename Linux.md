@@ -44,6 +44,7 @@
 ## Network
 * netstat --listen
 * netstat -aon then kill the process from windows task manager
+* list of running app per port: lsof -i -P -n | grep LISTEN
 * convert dns to ip: nslookup att.com (works in windows also)
 * static ip:
 ```
