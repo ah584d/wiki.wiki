@@ -368,7 +368,14 @@ export const displayGlobalDiscountRibbon = (discounts: Discount[]): boolean => {
 
     // outputs: {John: 49, Frank: 25, David: 36}
 
+### Bind
+```
+var sum = function(a, b, c) { return a + b + c };
+var sumAB = sum.bind(null, 1, 5);
+var sumC = sumAB.bind(null, 2);
 
+console.log(sumC()); //8
+```
 # Rx/JS
 
  * use switMap if the return value is an observable
