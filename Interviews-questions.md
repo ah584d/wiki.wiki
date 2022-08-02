@@ -55,3 +55,28 @@ We expect
     — Fluent in written and spoken English
     — Get it done attitude
 
+My Background
+
+Hi I'm a software engineer with 20 years experience in multiple languages and platforms.
+I have been working on mobile development for the last 3 years in React native.
+
+I was part of a large project at XXXX, I developed B2C application many millions users a day.
+The project was the end point customer application to manage billing , device upgrade, insurance , smart home management,
+scam call filters....and so on.
+
+I was a senior developer and was very involved in the large picture.
+I lead many architecture deep changes, performance improvements, customer experience enhancements,
+and in the day to day adding new features, by inspiring others developers.
+
+I'm also BE programmer I developed many micro services managed by kubernetes, and was also internal lecturer of react native and node js.
+
+I knew almost each line of code, I went through each pull request and I decide to leave after 7 years to meet new challenges.
+
+I join recently a small cyber start up, but this is not what I expected in term on domain expertise and business area.
+
+In my personal life I'm married + 3 kids and my hobby is running marathon which describe the best my DNA, I never renounce to a fight to matter how much it is difficult
+
+I' m searching technical challenge above all, interesting project.
+my main quality are great organization and details attention
+
+
