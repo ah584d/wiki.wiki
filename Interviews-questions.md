@@ -80,3 +80,16 @@ I' m searching technical challenge above all, interesting project.
 my main quality are great organization and details attention
 
 
+
+מחפש אתגר טכני לפני הכל
+טכנולוגיות חדשות ותחום עיסוק חדש עבורי
+צוות חזק
+אווירה טובה
+best practices
+performance
+התחלות חדשות של פרוייקטיים
+different platform
+web cloud FE/BE
+
+
+
