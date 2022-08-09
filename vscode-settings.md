@@ -66,7 +66,17 @@ launch.json
   ]
 }
 ```
- * Recommended plugins:
+
+* Snippets => Code => Preferences => Configure User Snippets => create globelSnipperFile
+```
+"Debug console": {
+		"scope": "javascript,typescript,javascriptreact, typescriptreact",
+		"prefix": ["cl"],
+		"body": ["console.log(`====> DEBUG ${CLIPBOARD/[^0-9^a-z]//gi}: `, ${CLIPBOARD}$1);"],
+		"description": "DEBUG LOG"
+	  }
+```  
+* Recommended plugins:
    - CSS Flexbox Cheatsheet
    - ESLint
    - Git History
