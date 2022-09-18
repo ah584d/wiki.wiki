@@ -41,6 +41,7 @@
 
 ### Publish lib
 * npm login
+* https://snyk.io/blog/best-practices-create-modern-npm-package/
 
 #### Test locally your lib
 
