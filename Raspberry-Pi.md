@@ -24,7 +24,7 @@ dtoverlay=disable-bt
 ## motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
 * configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
-* create new file /etc/wpa_supplicant.conf
+* create new file /etc/wpa_supplicant.conf  (can be created only directly on memory card, not in command line)
 ```
 country=us
 update_config=1
