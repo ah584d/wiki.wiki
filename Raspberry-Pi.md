@@ -23,6 +23,7 @@ dtoverlay=disable-bt
 
 ## motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
+* First start with LAN, and only then copy config file for WIFI - no need to add ssh file
 * configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
 * create new file wpa_supplicant.conf (can be created only directly on memory card, not in command line, from windows computer)
 ```
