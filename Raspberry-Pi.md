@@ -24,10 +24,10 @@ dtoverlay=disable-bt
 ## motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
 * First start with LAN, and only then copy config file for WIFI - no need to add ssh file
-* configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
-* create new file wpa_supplicant.conf (can be created only directly on memory card, not in command line, from windows computer and make sure to have UNIX LF)
+* PI ZERO ONLY! configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
+* create new file wpa_supplicant.conf (must be created only directly on memory card, not in command line, from windows computer and make sure to have UNIX LF)
 ```
-country=us
+country=IL
 update_config=1
 ctrl_interface=/var/run/wpa_supplicant
 
@@ -38,7 +38,7 @@ network={
 }
 
 ```
-* https://your_raspbetty_lan_ip
+* http://your_raspberry_lan_ip without https
 * default user/pass = admin/
 * on adding camera choose
 ```
