@@ -23,8 +23,8 @@ dtoverlay=disable-bt
 
 ## motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
-* First start with LAN, and only then copy config file for WIFI - no need to add ssh file
-* PI ZERO ONLY! configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
+* Do not add empty ssh file, motioneyeos already has ssh
+* ---> PI ZERO ONLY! configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
 * create new file wpa_supplicant.conf (must be created only directly on memory card, not in command line, from windows computer and make sure to have UNIX LF)
 ```
 country=IL
@@ -36,7 +36,7 @@ network={
  ssid="YOUR_NETWORK_NAME"
  psk="YOUR_NETWORK_PASSWORD"
 }
-
+* When you are connected first time with LAN, in the GUI configuration you can activate wifi and define a static IP
 ```
 * http://your_raspberry_lan_ip without https
 * default user/pass = admin/
