@@ -1,5 +1,4 @@
-## General
-### Installation
+# Raspbian Installation
 
 * add empty file ssh in the SD card
 * connect raspberry directly to PC through network cable
@@ -21,7 +20,7 @@ dtoverlay=disable-bt
 * Re-enter the new password followed by the Enter key.
 * Your password has now been changed.
 
-## motioneyeos
+# motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
 1. write version 20201026 on SD card
 2. copy from SD card root folder file start.elf on PC computer
@@ -69,8 +68,11 @@ key_mgmt=WPA-PSK
  username + password
 ```
 
-## pi-hole
+# pi-hole
 * install: curl -sSL https://install.pi-hole.net | bash
 * http://pi.hole/admin or http://localhost/admin
 * change ui pwd in command line only :`pihole -a -p`
 * change page on forbidden domain: http://knowcitrix.com/pihole-custom-block-page/
+
+# Potatoe
+* use image ubuntu-22.04.1-preinstalled-desktop-arm64+aml-s905x-cc.img.xz
