@@ -28,6 +28,7 @@ dtoverlay=disable-bt
 3. write version 20200606 and copy to root folder the file start.elf and rename the existing file start4.elf into start4.elf.old
 4. boot from LAN 
 5. When you are connected first time with LAN, in the GUI configuration you can activate wifi and define a static IP (static ip works only with 20200606)
+* do not use "Fast Network Camera mode"
 * Do not add empty ssh file, motioneyeos already has ssh
 
 * ---> PI ZERO ONLY! configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
