@@ -23,6 +23,10 @@ dtoverlay=disable-bt
 
 ## motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
+1. write version 20201026
+2. copy from root folder file start.elf on PC computer
+3. write version 20200606 and copy to root folder the file start.elf and rename the existing file start4.elf into start4.elf.old
+4. boot from LAN 
 * Do not add empty ssh file, motioneyeos already has ssh
 * ---> PI ZERO ONLY! configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
 * create new file wpa_supplicant.conf (must be created only directly on memory card, not in command line, from windows computer and make sure to have UNIX LF)
