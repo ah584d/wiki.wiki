@@ -27,7 +27,9 @@ dtoverlay=disable-bt
 2. copy from root folder file start.elf on PC computer
 3. write version 20200606 and copy to root folder the file start.elf and rename the existing file start4.elf into start4.elf.old
 4. boot from LAN 
+5. When you are connected first time with LAN, in the GUI configuration you can activate wifi and define a static IP (it does not work well with some versions)
 * Do not add empty ssh file, motioneyeos already has ssh
+
 * ---> PI ZERO ONLY! configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
 * create new file wpa_supplicant.conf (must be created only directly on memory card, not in command line, from windows computer and make sure to have UNIX LF)
 ```
@@ -41,7 +43,7 @@ network={
  psk="YOUR_NETWORK_PASSWORD"
 }
 ```
-* When you are connected first time with LAN, in the GUI configuration you can activate wifi and define a static IP
+* If the previous version does not work use this one
 
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
