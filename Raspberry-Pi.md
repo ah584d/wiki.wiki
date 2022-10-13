@@ -36,7 +36,19 @@ network={
  ssid="YOUR_NETWORK_NAME"
  psk="YOUR_NETWORK_PASSWORD"
 }
+```
 * When you are connected first time with LAN, in the GUI configuration you can activate wifi and define a static IP
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=il
+
+network={
+ssid="SSID"
+psk="password"
+key_mgmt=WPA-PSK
+}
 ```
 * http://your_raspberry_lan_ip without https
 * default user/pass = admin/
