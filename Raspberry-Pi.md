@@ -23,10 +23,10 @@ dtoverlay=disable-bt
 
 ## motioneyeos
 * https://github.com/ccrisan/motioneyeos/releases
-1. write version 20201026
-2. copy from root folder file start.elf on PC computer
-3. write version 20200606 and copy to root folder the file start.elf and rename the existing file start4.elf into start4.elf.old
-4. boot from LAN 
+1. write version 20201026 on SD card
+2. copy from SD card root folder file start.elf on PC computer
+3. write version 20200606, on SD card, and copy to root folder the file start.elf (from PC), and rename the existing file start4.elf into start4.elf.old
+4. boot with LAN, do not configure ant network setting 
 5. When you are connected first time with LAN, in the GUI configuration you can activate wifi and define a static IP (static ip works only with 20200606)
 * do not use "Fast Network Camera mode"
 * Do not add empty ssh file, motioneyeos already has ssh
@@ -58,7 +58,7 @@ psk="password"
 key_mgmt=WPA-PSK
 }
 ```
-
+### Gui access after first installation
 * http://your_raspberry_lan_ip without https
 * default user/pass = admin/
 
