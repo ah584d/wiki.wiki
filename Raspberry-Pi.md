@@ -30,6 +30,7 @@ dtoverlay=disable-bt
 5. When you are connected first time with LAN, in the GUI configuration you can activate wifi and define a static IP (static ip works only with 20200606)
 * do not use "Fast Network Camera mode"
 * Do not add empty ssh file, motioneyeos already has ssh
+* עד כאן ל RPI4
 
 * ---> PI ZERO ONLY! configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
 * create new file wpa_supplicant.conf (must be created only directly on memory card, not in command line, from windows computer and make sure to have UNIX LF)
@@ -57,9 +58,11 @@ psk="password"
 key_mgmt=WPA-PSK
 }
 ```
+
 * http://your_raspberry_lan_ip without https
 * default user/pass = admin/
-* on adding camera choose
+
+### Add cam in the menu
 ```
  network camera
  rtsp://my_ip:554//h264Preview_01_sub
