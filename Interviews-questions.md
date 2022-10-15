@@ -6,6 +6,8 @@
 * https://quiz.typeofnan.dev/
 * https://jakearchibald.com/2021/export-default-thing-vs-thing-as-default/
 * https://jsisweird.com/
+* TS challenges:
+  - https://blog.bitsrc.io/typescript-challenge-implement-the-built-in-omit-t-k-utility-type-5e953d5c94c
 
 ### https://jskatas.org/#bundle-es1-learn-by-rewriting
 ```
