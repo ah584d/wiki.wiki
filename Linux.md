@@ -56,7 +56,9 @@ static routers=default gateway ip
 static domain_name_servers=default gateway ip
 
 ```
-check your ip with : `hostname -I`
+check your ip with : `hostname -i`
+
+* display routing table `route -n`
 
 ## Date
 * date -d '06/12/2012 07:21:22' +"%s"
