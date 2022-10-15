@@ -30,7 +30,10 @@ dtoverlay=disable-bt
 * do not use "Fast Network Camera mode"
 * Do not add empty ssh file, motioneyeos already has ssh
 * עד כאן ל RPI4
-
+* to check that your static ip is correctly in the system run
+```
+cat /data/etc/static_ip.conf
+```
 * ---> PI ZERO ONLY! configure wifi in motioneyeos: https://github.com/ccrisan/motioneyeos/wiki/Wifi-Preconfiguration
 * create new file wpa_supplicant.conf (must be created only directly on memory card, not in command line, from windows computer and make sure to have UNIX LF)
 ```
