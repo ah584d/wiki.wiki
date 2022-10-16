@@ -87,6 +87,7 @@ network={
 ```
 sudo apt update && sudo apt upgrade -y
 sudo apt install openssh-server
+sudo systemctl enable ssh // auto-start
 sudo systemctl status ssh // checks status
 sudo ufw allow ssh  // it opens the FW rule
 sudo apt autoremove // remove unused libs
