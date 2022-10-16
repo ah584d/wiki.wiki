@@ -79,3 +79,10 @@ key_mgmt=WPA-PSK
 
 # Potatoe
 * use image ubuntu-22.04.1-preinstalled-desktop-arm64+aml-s905x-cc.img.xz
+* add ssh:
+```
+sudo apt update
+sudo apt install openssh-server
+sudo systemctl status ssh // checks status
+sudo ufw allow ssh  // it opens the FW rule
+```
