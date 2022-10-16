@@ -104,5 +104,9 @@ apt-get install python3 -y
  curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py
  python2 get-pip.py
 ....
-* after all the installation instrutions open http://ip:8765/
+```
+* after all the installation instructions open http://ip:8765/
 ### Add static ip on eth0
+
+#Add vnc
+* https://leesiropi.blogspot.com/2019/12/installsetup-xfce-and-tightvnc-to.html
