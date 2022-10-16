@@ -106,6 +106,8 @@ apt-get install python3 -y
 ....
 ```
 * after all the installation instructions open http://ip:8765/
+* sudo apt remove libreoffice*
+* sudo apt remove thunderbird*
 ### Add static ip on eth0
 
 #Add vnc ubuntu
