@@ -81,11 +81,26 @@ network={
 * change page on forbidden domain: http://knowcitrix.com/pihole-custom-block-page/
 
 # Potatoe
+* http://share.loverpi.com/board/libre-computer-project/libre-computer-board-aml-s905x-cc/image/ubuntu/README.php
 * use image ubuntu-22.04.1-preinstalled-desktop-arm64+aml-s905x-cc.img.xz
 * add ssh:
 ```
-sudo apt update
+sudo apt update && sudo apt upgrade -y
 sudo apt install openssh-server
 sudo systemctl status ssh // checks status
 sudo ufw allow ssh  // it opens the FW rule
 ```
+### motioneye installation
+* https://www.youtube.com/watch?v=b_FoMNQq5TU
+* https://github.com/motioneye-project/motioneye/wiki/%28Install-On-Ubuntu-%2820.04-or-Newer%29
+
+```
+sudo -i 
+apt update && sudo apt upgrade -y
+apt-get install ssh curl motion ffmpeg v4l-utils -y
+reboot
+apt-get install python3 -y
+ curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py
+ python2 get-pip.py
+....
+* after all the installation instrutions open http://ip:8765/
