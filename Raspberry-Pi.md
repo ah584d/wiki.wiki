@@ -89,6 +89,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install openssh-server
 sudo systemctl status ssh // checks status
 sudo ufw allow ssh  // it opens the FW rule
+sudo apt autoremove // remove unused libs
 ```
 ### motioneye installation
 * https://www.youtube.com/watch?v=b_FoMNQq5TU
@@ -104,3 +105,4 @@ apt-get install python3 -y
  python2 get-pip.py
 ....
 * after all the installation instrutions open http://ip:8765/
+### Add static ip on eth0
