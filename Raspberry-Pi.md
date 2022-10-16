@@ -108,5 +108,6 @@ apt-get install python3 -y
 * after all the installation instructions open http://ip:8765/
 ### Add static ip on eth0
 
-#Add vnc
+#Add vnc ubuntu
+* https://www.youtube.com/watch?v=63uppKZ_Alk
 * https://leesiropi.blogspot.com/2019/12/installsetup-xfce-and-tightvnc-to.html
