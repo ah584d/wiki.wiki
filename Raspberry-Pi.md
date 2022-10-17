@@ -109,7 +109,7 @@ apt-get install python3 -y
 * after all the installation instructions open http://ip:8765/
 * sudo apt remove libreoffice*
 * sudo apt remove thunderbird*
-### Add static ip on eth0
+* Add static ip on eth0 with network manager gui, do not add default gateway, and the ip MUST be a different range than the wifi 
 
 #Add vnc ubuntu
 * https://www.youtube.com/watch?v=63uppKZ_Alk
