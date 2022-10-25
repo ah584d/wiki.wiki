@@ -93,5 +93,43 @@ performance
 different platform
 web cloud FE/BE
 
+### Roman to integer:
+```
+
+
+const dictionary = {
+'I':1,
+'V':             5,
+'X':             10,
+'L':             50,
+'C':             100,
+'D':             500,
+'M':             1000
+}
+var romanToInt = function(s) {
+ const stringToArray = s.split('');
+    let total=0;
+    console.log('Array: ', stringToArray);
+    let previous=-1;
+    stringToArray.forEach((elem, index) => {
+      console.log('elem:', dictionary[elem])
+      if(dictionary[previous] < dictionary[elem]) {
+        console.log('previous:', dictionary[previous], 'elem :', dictionary[elem]);
+        total = total - dictionary[previous];
+        total = total + (dictionary[elem]- dictionary[previous]);
+      } else {
+        total = total + dictionary[elem];
+      }
+      previous = elem;
+      console.log('total:\n\n', total);
+    });
+    
+    return total;
+};
+
+
+45, 15, 79, 90, 10, 55, 12, 20, 50
+```
+
 
 
