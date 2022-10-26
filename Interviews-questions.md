@@ -130,6 +130,45 @@ var romanToInt = function(s) {
 
 45, 15, 79, 90, 10, 55, 12, 20, 50
 ```
+### Binary search
+```
+const inputArr = [5,6,7,8,9,23,25,45,56];
+const divideAndConquere = (searchingTarget, searchingArrayTarget, startIndex, endIndex) => {
 
+  startIndex= startIndex ?? 0;
+  endIndex = endIndex ?? searchingArrayTarget?.length -1;
+
+  console.log('startIndex, endIndex: ', startIndex, endIndex);
+
+  if(startIndex > endIndex) {
+    console.log('startIndex > endIndex: ', startIndex, endIndex);
+
+    return searchingTarget;
+  }
+
+  const middle = Math.floor((startIndex + endIndex)/2);
+  const pivotElem = searchingArrayTarget[middle];
+
+  console.log('pivotElem: index', middle, 'value:', pivotElem);
+
+  if(searchingTarget === pivotElem) {
+    console.log('Element found at pivot: ', pivotElem);
+    return searchingTarget;
+  }
+
+  if(searchingTarget > pivotElem) {
+    console.log('Search Right - pivot: ', pivotElem , 'start: ', middle, 'stop:', endIndex);
+    return divideAndConquere(searchingTarget, searchingArrayTarget, middle, endIndex);
+  } else {
+    console.log('Search Left - pivot ', pivotElem , 'start: ',startIndex, 'stop:', middle);
+    return divideAndConquere(searchingTarget, searchingArrayTarget, startIndex, middle);
+  }
+
+  return -1;
+}
+console.log('Start...');
+
+console.log('Result :', divideAndConquere(8, inputArr));
+```
 
 
