@@ -189,10 +189,12 @@ Open questions:
 * UT? automation?
 * thirds party security scanning?
 * design review?
+* offshore team?
 * is there enough work for everyone
 * silent strike
 * career evolution
 * hybrid work, how many days?
 * corporate bureaucracy
 * corona health policy 
+
 
