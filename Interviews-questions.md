@@ -171,4 +171,28 @@ console.log('Start...');
 console.log('Result :', divideAndConquere(8, inputArr));
 ```
 
+Open questions:
+* knowledge sharing
+* learning time
+* electrical engineering
+* code review
+* code standard document
+* mock server
+* how many people per team
+* which version of RN?
+* UI/UX product R&D collaboration
+* devops?
+* open mind to introduce new technology
+* design system
+* app security / regulation ransomware , IOT 
+* how many prog. per app? how many directory?
+* UT? automation?
+* thirds party security scanning?
+* design review?
+* is there enough work for everyone
+* silent strike
+* career evolution
+* hybrid work, how many days?
+* corporate bureaucracy
+* corona health policy 
 
