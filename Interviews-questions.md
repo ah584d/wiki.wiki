@@ -175,7 +175,7 @@ console.log('Result :', divideAndConquere(8, inputArr));
 ```
 function validAnagram(candidateStr1, candidateStr2){
   // add whatever parameters you deem necessary - good luck!
-  if(!candidateStr1 || !candidateStr2 || candidateStr1.length !== candidateStr2.length) {
+  if(candidateStr1 === undefined || candidateStr2 === undefined || candidateStr1.length !== candidateStr2.length) {
       return false;
   }
   
@@ -194,16 +194,16 @@ function validAnagram(candidateStr1, candidateStr2){
   console.log(count2);
 
   for (let key in count1) {
-   if(!count2.hasOwnProperty(key)) {
+      if(!count2.hasOwnProperty(key)) {
        return false;
-   }
+      }
    
-   if(count1[key] !== count2[key]) {
+      if(count1[key] !== count2[key]) {
        return false;
+      }
    }
-   
    return true;
-  }
+
 }
 
 console.log('Result:', validAnagram('bobppp', 'poppb'));
