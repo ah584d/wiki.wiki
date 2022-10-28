@@ -98,14 +98,15 @@ web cloud FE/BE
 
 
 const dictionary = {
-'I':1,
-'V':             5,
-'X':             10,
-'L':             50,
-'C':             100,
-'D':             500,
-'M':             1000
-}
+                     'I': 1,
+                     'V': 5,
+                     'X': 10,
+                     'L': 50,
+                     'C': 100,
+                     'D': 500,
+                     'M': 1000
+                   };
+
 var romanToInt = function(s) {
  const stringToArray = s.split('');
     let total=0;
@@ -170,7 +171,43 @@ console.log('Start...');
 
 console.log('Result :', divideAndConquere(8, inputArr));
 ```
+### Anagram
+```
+function validAnagram(candidateStr1, candidateStr2){
+  // add whatever parameters you deem necessary - good luck!
+  if(!candidateStr1 || !candidateStr2 || candidateStr1.length !== candidateStr2.length) {
+      return false;
+  }
+  
+  let count1={};
+  let count2={};
+  
+  for (let letter1 of candidateStr1) {
+    count1[letter1] = (count1[letter1] || 0) +1;    
+  }
+  
+  for (let letter2 of candidateStr2) {
+    count2[letter2] = (count2[letter2] || 0) +1;    
+  }
 
+  console.log(count1);
+  console.log(count2);
+
+  for (let key in count1) {
+   if(!count2.hasOwnProperty(key)) {
+       return false;
+   }
+   
+   if(count1[key] !== count2[key]) {
+       return false;
+   }
+   
+   return true;
+  }
+}
+
+console.log('Result:', validAnagram('bobppp', 'poppb'));
+```
 Open questions:
 * knowledge sharing
 * learning time
