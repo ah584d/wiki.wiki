@@ -92,7 +92,8 @@ performance
 התחלות חדשות של פרוייקטיים
 different platform
 web cloud FE/BE
-
+### Definitions
+* closure: A closure is a function that preserves the outer scope in its inner scope
 ### Roman to integer:
 ```
 
