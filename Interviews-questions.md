@@ -74,7 +74,7 @@ I'm also BE programmer I developed many micro services managed by kubernetes, an
 
 I knew almost each line of code, I went through each pull request and I decide to leave after 7 years to meet new challenges.
 
-I join recently a small cyber start up, but this is not what I expected in term on domain expertise and business area.
+I join recently a XXX start up, but this is not what I expected in term on domain expertise and business area.
 
 In my personal life I'm married + 3 kids and my hobby is running marathon which describe the best my DNA, I never renounce to a fight to matter how much it is difficult
 
@@ -92,6 +92,7 @@ performance
 התחלות חדשות של פרוייקטיים
 different platform
 web cloud FE/BE
+
 ### Definitions
 * closure: A closure is a function that preserves the outer scope in its inner scope
 ### Roman to integer:
