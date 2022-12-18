@@ -41,3 +41,6 @@ pod install --repo-update
  -  clang --version
  -  xcode-select --version
  -  https://mac.install.guide/commandlinetools/2.html
+
+* fix deployment version issue
+![image](https://user-images.githubusercontent.com/30211873/208296412-a727b8a3-9323-41b2-9184-107cec01bb77.png)
