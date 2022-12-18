@@ -43,7 +43,7 @@ pod install --repo-update
  -  https://mac.install.guide/commandlinetools/2.html
 
 * fix deployment version issue
- -   
+ - This is the error message:  
  
 ![image](https://user-images.githubusercontent.com/30211873/208296438-240096c4-10d8-413b-9da4-1cf22f02aa3b.png)
 
