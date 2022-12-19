@@ -13,6 +13,9 @@
 * 32/64 bits uname -a
 * number of thread in a process
 	ps H p 28720
+## Zsh
+* .zprofile : set the environment for login shells; .zprofile is based on the Bash's .bash_profile
+* .zshrc: gets loaded after .zprofile. It's typically a place where you "set it and forget it" type of parameters like $PATH, $PROMPT, aliases
 
 ## RPM
 * list of rmp installed: rpm -qa | grep -i ....
