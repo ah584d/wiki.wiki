@@ -35,5 +35,8 @@ https://www.fonepaw.com/hardware/trackpad-not-working-macbook.html
 
 ### Keyboard shortcuts
 
- * jump start of line: Ctrl +A
- * jump end of line: Ctrl + E 
+* jump start of line: Ctrl +A
+* jump end of line: Ctrl + E 
+
+### ARM 64 (M1)
+* check architecture: ```echo $(arch)``` 
