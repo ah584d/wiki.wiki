@@ -32,3 +32,8 @@ https://www.fonepaw.com/hardware/trackpad-not-working-macbook.html
 * java path on mac: /Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home/
 
 * jump head of line / end of line : ctrl + a / ctrl + e
+
+### Keyboard shortcuts
+
+ * jump start of line: Ctrl +A
+ * jump end of line: Ctrl + E 
