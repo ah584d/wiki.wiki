@@ -88,3 +88,10 @@ asyncSetState = <K extends keyof ChooseNewDeviceState>(newState: Pick<ChooseNewD
 means that newState is a type with only one key of existing type ChooseNewDeviceState
 * Pick<ChooseNewDeviceState, K> ==> indicates that we take a part of type ChooseNewDeviceState with keys as K
 * K extends keyof ChooseNewDeviceState ==> keyof ChooseNewDeviceState enumerates all the keys of ChooseNewDeviceState, and 'K extends ' means that we make sure that the key K of Pick<ChooseNewDeviceState, K>, is guaranteed to be on of the key returned by keyof
+
+### Object with key name variable
+```
+interface Items {
+  [key: `item${number}`]: any;
+}
+```
