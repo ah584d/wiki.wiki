@@ -44,6 +44,7 @@ avd mac in command line without launching android studio:
 * if you can't install the app on simulator:
   - File -> Invalidate cache and restart
 ### ADB troubleshooting
+
 *  if the device in 'unauthorized' in `adb devices` command:
   - Revoke USB debugging authorization on the device 
 ```
@@ -67,3 +68,13 @@ adb start-server
   - build clean project
   - index.android.js and npm run start for hot reload
   - see wiki table for vpn config
+
+### Flipper for android device
+* Install Flipper and open it
+* Connect physical android device to computer and run adb reverse tcp:8081 tcp:8081
+* Run js bundle with metro in command line and open your app on physical device
+* Open Flipper and you should see that flipper can’t get connected to your app
+* Open flipper settings
+* Make sure that 'Android SDK Location' points to the right SDK path (search your exact path in $PATH)
+* run adb reverse tcp:8097 tcp:8097
+* You should see that you are now connected :smiley: 
