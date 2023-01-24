@@ -43,6 +43,7 @@ avd mac in command line without launching android studio:
 
 * if you can't install the app on simulator:
   - File -> Invalidate cache and restart
+
 ### ADB troubleshooting
 
 *  if the device in 'unauthorized' in `adb devices` command:
@@ -52,7 +53,12 @@ adb kill-server
 adb start-server
 ```
 
-### Emulator troubleshooting
+### Install apk with adb
+
+* in android studio go to `build--> generate APK--> `
+* cd android/app/release && adb install app-release.apk
+
+## Emulator troubleshooting
 * clean up old application
   In Android Studio go to:
 
@@ -60,7 +66,7 @@ adb start-server
   - Select your emulator device
   - Click "Wipe data"
 
-### Android studio troubleshooting
+## Android studio troubleshooting
 
   - close the running emulator
   - build clean project
@@ -69,7 +75,7 @@ adb start-server
   - index.android.js and npm run start for hot reload
   - see wiki table for vpn config
 
-### Flipper for android device
+## Flipper for android device
 * Install Flipper and open it
 * Connect physical android device to computer and run adb reverse tcp:8081 tcp:8081
 * Run js bundle with metro in command line and open your app on physical device
