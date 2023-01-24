@@ -117,6 +117,17 @@ interface Child2 extends Parent {
   field4: never;
 }
 
+or 
+
+interface Child1 extends Parent {
+  field3: never;
+  field4: never;
+}
+
+interface Child2 extends Parent {
+  field3: boolean;
+  field4: {};
+}
 
 type Child = Child1 | Child2;
 
