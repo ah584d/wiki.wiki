@@ -95,3 +95,31 @@ interface Items {
   [key: `item${number}`]: any;
 }
 ```
+
+### Coupling two interfaces fields between them
+
+```
+
+interface Parent {
+ field1: string;
+ field2: string;
+ field3?: boolean;
+ field4?: {}
+}
+
+interface Child1 extends Parent {
+  field3: never;
+  field4: {};
+}
+
+interface Child2 extends Parent {
+  field3: boolean;
+  field4: never;
+}
+
+
+type Child = Child1 | Child2;
+
+By this way we must provide one of the option field3 or field4, but we can't omit both of them (things which was possible before this implementation because both are optionnals)
+
+```
