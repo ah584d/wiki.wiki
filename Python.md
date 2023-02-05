@@ -6,9 +6,9 @@
 
 ### General
 
-* print number
+* prints
 ```
-print('----> DEBUG', f"{os.getenv(FEATURE_FLAG_CONFIG_KEY, '').count(group_id)}")
+print(f"DEBUG -  {os.getenv(key)}")
 ```
 * string interpolation
 ```
