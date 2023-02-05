@@ -10,3 +10,7 @@
 ```
 print('----> DEBUG', f"{os.getenv(FEATURE_FLAG_CONFIG_KEY, '').count(group_id)}")
 ```
+* string interpolation
+```
+f'{feature_name}_ENABLED'
+```
