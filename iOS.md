@@ -61,6 +61,10 @@ pod install --repo-update
   - product--> archive 
   
   <img width="358" alt="image" src="https://user-images.githubusercontent.com/30211873/223526257-5e5374ac-39f5-4b9b-8d51-17d9e2256dfd.png">
+
+* edit schema
+  
+<img width="528" alt="image" src="https://user-images.githubusercontent.com/30211873/223548042-75c30dc3-2dbf-4108-8647-c4368ecbec4a.png">
  
 * open app store connect  - you should see your version under testflight tab
   
