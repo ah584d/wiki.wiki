@@ -44,15 +44,16 @@ pod install --repo-update
 
 * fix deployment version issue
   - This is the error message:  
- 
-   ![image](https://user-images.githubusercontent.com/30211873/208296438-240096c4-10d8-413b-9da4-1cf22f02aa3b.png)
+    
+    ![image](https://user-images.githubusercontent.com/30211873/208296438-240096c4-10d8-413b-9da4-1cf22f02aa3b.png)
 
   - fix it by changing here:
-   ![image](https://user-images.githubusercontent.com/30211873/208296412-a727b8a3-9323-41b2-9184-107cec01bb77.png)
+    
+    ![image](https://user-images.githubusercontent.com/30211873/208296412-a727b8a3-9323-41b2-9184-107cec01bb77.png)
 
 ## testflight
 * open xCode
-  - left up tab with app target iconicon
+  - left up tab with app target icon
   - general tab on right side
   - version and build to increment
   
@@ -64,9 +65,15 @@ pod install --repo-update
 
 * edit schema
   
-<img width="528" alt="image" src="https://user-images.githubusercontent.com/30211873/223548042-75c30dc3-2dbf-4108-8647-c4368ecbec4a.png">
+  <img width="528" alt="image" src="https://user-images.githubusercontent.com/30211873/223548042-75c30dc3-2dbf-4108-8647-c4368ecbec4a.png">
  
-<img width="925" alt="image" src="https://user-images.githubusercontent.com/30211873/223556261-7d0f9dfa-7bb8-4ab5-99f2-6001dbf968a4.png">
+  <img width="925" alt="image" src="https://user-images.githubusercontent.com/30211873/223556261-7d0f9dfa-7bb8-4ab5-99f2-6001dbf968a4.png">
+
+  The above editing will change the type of application build for dev only (when you click on Build button)
+  In order to change the archiving go there
+
+  
+ <img width="854" alt="image" src="https://user-images.githubusercontent.com/30211873/223558325-75e85e63-ee03-4d4d-ae4b-4460ad7bf857.png">
 
 * open app store connect  - you should see your version under testflight tab
   
