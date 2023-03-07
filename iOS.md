@@ -56,5 +56,5 @@ pod install --repo-update
   - general tab on right side
   - version and build to increment
   
-  <img width="1018" alt="image" src="https://user-images.githubusercontent.com/30211873/223523621-6f3266df-dec7-42f5-8d3a-1cd7c9d832f1.png">
+
 
