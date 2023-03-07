@@ -52,11 +52,15 @@ pod install --repo-update
 
 ## testflight
 * open xCode
-  - left up tab with blue folder icon
+  - left up tab with app target iconicon
   - general tab on right side
   - version and build to increment
   
   <img width="1052" alt="image" src="https://user-images.githubusercontent.com/30211873/223524485-08a1776d-f699-4845-b95d-6bc7902073e2.png">
 
+  - product--> archive 
+  
+  <img width="358" alt="image" src="https://user-images.githubusercontent.com/30211873/223526257-5e5374ac-39f5-4b9b-8d51-17d9e2256dfd.png">
+ 
 
 
