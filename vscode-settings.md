@@ -90,7 +90,7 @@ launch.json
    - Prettier - Code formatter
    - React Native Tools
    - SonarLint
-   - yntax Xcode Project Data
+   - syntax Xcode Project Data
    - Unused CSS Classes for JavaScript/Angular/React
    - vscode-icons
    - Color Highlight
