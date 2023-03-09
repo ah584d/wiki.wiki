@@ -8,6 +8,7 @@
 * https://jsisweird.com/
 * TS challenges:
   - https://blog.bitsrc.io/typescript-challenge-implement-the-built-in-omit-t-k-utility-type-5e953d5c94c
+* excellent question: "'return await promise' vs 'return promise' in JavaScript" https://dmitripavlutin.com/return-await-promise-javascript/
 
 ### https://jskatas.org/#bundle-es1-learn-by-rewriting
 ```
