@@ -40,3 +40,6 @@ https://www.fonepaw.com/hardware/trackpad-not-working-macbook.html
 
 ### ARM 64 (M1)
 * check architecture: ```echo $(arch)``` 
+
+### iterm2
+ * clear console: "cmd +k"
