@@ -180,6 +180,17 @@ expect(spyFetch.mock.calls[X][1]).toEqual(expect.objectContaining(expectedGetHea
     new RegExp('.*')
   );
 ```
+* spy directly an exported function without canceling its real implementation
+```
+
+export const myExportedFunc = () => {....};
+
+let spyDispatch: jest.SpyInstance | undefined;
+etc...
+spyDispatch = jest.fn(myExportedFunc);
+
+expect(spyDispatch).toHaveBeenNthCalledWith(1, { ..... });
+```
 # Restore/reset
 
 ### jest.clearAllMocks() and clearMocks:[boolean]
