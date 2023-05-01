@@ -29,7 +29,7 @@ Container is the ecosystem in which we run an image
   - sudo HTTP_PROXY=http://xxxxxx:8080/ docker pull xxxxx/core:403_mongo_node_060718_145023_40
 
 * run docker
-  - docker run --name IMAGE_TMP_NAME IMAGE_ID
+  - docker run --name IMAGE_NAME:VERSION IMAGE_ID
   - docker run -d --name base-image:master_dev_060418_133738_103
      [-d runs the container in detached mode, leaving the container running in the background,
 	  -it interactive mode]
