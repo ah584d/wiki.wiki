@@ -167,7 +167,7 @@ expect(mockFn).toHaveBeenCalledWith(expect.anything(), expect.anything(), expect
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
 ### Spy
-* syntax to check only the X cal of a spied function
+* syntax to check only the X call of a spied function
 ```
 expect(spyFetch.mock.calls[X][1]).toEqual(expect.objectContaining(expectedGetHeaderValue));
 ```
