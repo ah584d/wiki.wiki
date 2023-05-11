@@ -15,12 +15,6 @@ Container is the ecosystem in which we run an image
 * list dockers running
   - docker ps -a
 
-* list of IMAGES installed
-  - docker images
-
-* delete image
-  - docker rmi IMAGE_NAME
-
 * kill and delete docker
   - docker rm -f CONTAINER_ID
 
@@ -30,15 +24,18 @@ Container is the ecosystem in which we run an image
 
 * run docker
   - docker run --name IMAGE_NAME:VERSION IMAGE_ID
-  - docker run -d --name base-image:master_dev_060418_133738_103
+  - docker run -d --name IMAGE_NAME:VERSION IMAGE_ID
      [-d runs the container in detached mode, leaving the container running in the background,
 	  -it interactive mode]
 
+* restart docker
+  - docker container restart <CONTAINER_ID>
+
 * stop docker
-  - docker stop CONTAINER_ID
+  - docker stop <CONTAINER_ID>
 
 * stop and delete container
-  - docker rm -f CONTAINER_ID
+  - docker rm -f <CONTAINER_ID>
 
 * list all containers defined on my computer
   - docker ps [--all]
