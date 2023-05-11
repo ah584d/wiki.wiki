@@ -14,3 +14,8 @@ print(f"DEBUG -  {os.getenv(key)}")
 ```
 f'{feature_name}_ENABLED'
 ```
+* copy variable value from vs code, in tab debug console
+```
+import pprint
+pprint.pprint(my_variable)
+```
