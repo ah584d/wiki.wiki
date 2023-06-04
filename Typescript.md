@@ -95,7 +95,16 @@ interface Items {
   [key: `item${number}`]: any;
 }
 ```
+### Conditionnal types
+```
+// Example: Using conditional types in TypeScript
+type Check<T> = T extends string ? boolean : number;
 
+const result1: Check<"Hello"> = true;
+const result2: Check<42> = 42;
+console.log(result1); // Output: true
+console.log(result2); // Output: 42
+```
 ### Coupling two interfaces fields between them
 
 ```
