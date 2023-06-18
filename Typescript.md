@@ -25,6 +25,15 @@ export const getEnumKeyByValue =
 
 e.g. MyEnum[getEnumKeyByValue(MyEnum)('myStringValue') as keyof typeof MyEnum]
 ```
+### Alternative to enum
+```
+export const MeasurementSystemValues = {
+    IMPERIAL: 'IMPERIAL',
+    METRIC: 'METRIC',
+} as const;
+
+export type MeasurementSystem = typeof MeasurementSystemValues[keyof typeof MeasurementSystemValues];
+```
 ### Get function arguments as an array
 ```
 style('opacity', (...args)=> {
