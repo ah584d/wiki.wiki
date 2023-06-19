@@ -82,6 +82,10 @@ useEffect(() =>
 * nices hooks
  https://usehooks-typescript.com/react-hook/use-interval 
  https://github.com/streamich/react-use
+ useHooks.com
+
+# React design patterns
+https://portal.gitnation.org/contents/composition-vs-configuration-how-to-build-flexible-resilient-and-future-proof-components
 
 # Performance
 ### useCallback
@@ -115,7 +119,7 @@ for touchable opacity use also
 * not two lines in button text, use ellipsis instead
 - accessibilityHint
 
-# performance guides
+# Performance guides
 
 * usecallback
  - https://dmitripavlutin.com/dont-overuse-react-usecallback/
@@ -242,4 +246,4 @@ const childNumber = useMemo(() => {
 16. remove hard calculation add an const myArray = [1,2,3] in the parent and pass it down to the child, and show that the child will be rerender because of the new array creation each time that we click on the date
 
 17. add isEqual in memo argument - show that child is no more rerender
-18. finally remove useCAllback and whos that it is no more re-rendered
+18. finally remove useCallback and whos that it is no more re-rendered
