@@ -261,7 +261,7 @@ import { act } from 'react-dom/test-utils';
 ```
 import { waitFor } from '@testing-library/react-native';
 ```
-* how to use waitFor correctly: https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
+* how to use waitFor correctly + IMPORTANT RECOMEMNDATIONS TO READ: https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
 
 * use 'findByText' when you need to wait for the end of rendering (useEffect completion) before asserting for an element
 ```
