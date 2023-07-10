@@ -61,6 +61,7 @@ xcode-select -p
   -  clang --version
   -  xcode-select --version
   -  https://mac.install.guide/commandlinetools/2.html
+  - delete command line tools: sudo rm -rf /Library/Developer/CommandLineTools
 
 
 * If you work with many version of xCode installed on your computer you can't run them together
