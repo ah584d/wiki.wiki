@@ -51,6 +51,17 @@ pod install --repo-update
     
     ![image](https://user-images.githubusercontent.com/30211873/208296412-a727b8a3-9323-41b2-9184-107cec01bb77.png)
 
+or add this snippet into your Podfile
+```
+def handle_targets_config(installer)
+    installer.pods_project.targets.each do |target|
+      target.build_configurations.each do |config|
+          config.build_settings["DEVELOPMENT_TEAM"] = "MY_KEY"
+          config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '11.0'
+      end
+    end
+  end
+```
 ## testflight
 * open xCode
   - left up tab with app target icon
