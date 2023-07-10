@@ -38,7 +38,9 @@ pod install --repo-update
 ```
 xcode-select -p
 ```
- ( should get output : /Users/xxx/Documents/_MY_APP/xCode12.2/Xcode.app/Contents/Developer)
+ ( default is /Library/Developer/CommandLineTools
+   and if you have many Xcode 
+   will point to one of the versions /Users/xxx/Documents/_MY_APP/xCode12.2/Xcode.app/Contents/Developer)
 
 * switch xcode version
  
