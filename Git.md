@@ -124,6 +124,12 @@ or
    - click back to the commit at the head of the branch (the higher), and right click reset to this commit (soft)
    - now you will see in stage the files changes that you want to cancel, and commit all of them
 
+ * other way to do it:
+   - run : git reflog to detect the hash of the commit to which you want to go back or get it from source tree
+   - git checkout <commit-hash>
+   - now my branch is in detach mode [you will see "HEAD" tag]
+   - create a new branch from this head 
+   - merge new branch to original   
  * unable to update local ref
    - git gc --prune=now
    - git remote prune origin
