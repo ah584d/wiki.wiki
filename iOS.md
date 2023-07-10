@@ -46,6 +46,9 @@ xcode-select -p
 ``` 
      - sudo xcode-select -s /Applications/xCode12.2/Xcode.app (or --switch instead of -s)
 ```
+  - you can also switch from the UI
+![image](https://github.com/ah584d/wiki/assets/30211873/1d20ecfb-ac6a-4d3f-b834-0920c679f34f)
+
   -  after switching version make sure to run the following command to install the correct CLI (must be done once after installing a new version)
 ```
     -  sudo xcode-select --install
