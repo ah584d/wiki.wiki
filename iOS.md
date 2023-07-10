@@ -13,9 +13,9 @@ pod --version
 
 * uninstall
 ```
-gem uninstall cocoapods
-gem uninstall cocoapods-core
-gem uninstall cocoapods-downloader
+sudo gem uninstall cocoapods
+sudo gem uninstall cocoapods-core
+sudo gem uninstall cocoapods-downloader
 ``` 
 ## reset build hardly
 ```
