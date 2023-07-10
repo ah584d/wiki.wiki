@@ -2,6 +2,7 @@
 * npx react-native run-ios --verbose --scheme=myAPP --simulator='iPhone 11 Pro'
 
 ## cocoapods
+* prefer brew: brew install cocoapods
 * install specific version:
 ```
 sudo gem install cocoapods -v 1.11.3
