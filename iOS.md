@@ -2,11 +2,13 @@
 * npx react-native run-ios --verbose --scheme=myAPP --simulator='iPhone 11 Pro'
 
 ## cocoapods
-* prefer brew: 
+* prefer brew if you don't have rvm: 
 ```
+   brew update
    brew list --cask
    brew list
    brew install cocoapods
+
 ```
 * install specific version:
 ```
@@ -16,7 +18,11 @@
 ```
   pod --version
 ```
-
+* before running the first pod install check that you have a Xcode correctly pointed with command
+```
+sudo xcode-select --switch /Users/xxxx/Downloads/Xcode_14.1.app/
+xcode-select -p
+```
 * uninstall
 ```
   sudo gem uninstall cocoapods
