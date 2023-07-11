@@ -33,8 +33,9 @@ xcode-select -p
 ```
 rm -rf ~/Library/Developer/Xcode/DerivedData
 rm Podfile.lock
+rm -rf Pods
 pod cache clean --all
-pod deintegrate
+pod deintegrate //will change project xproj, not to do always
 pod install --repo-update
 ```
 
