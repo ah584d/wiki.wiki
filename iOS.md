@@ -85,7 +85,6 @@ xcode-select -p
   -  https://mac.install.guide/commandlinetools/2.html
   - delete command line tools: sudo rm -rf /Library/Developer/CommandLineTools
 
-
 * If you work with many version of xCode installed on your computer you can't run them together
 
 * fix deployment version issue
@@ -108,6 +107,30 @@ def handle_targets_config(installer)
     end
   end
 ```
+## Add Xcode dependencies
+To add a dependency in Xcode, you can follow these steps:
+
+1. Open your Xcode project: Launch Xcode and open your project by selecting it from the recent projects list or by navigating to the project's `.xcodeproj` file and double-clicking on it.
+
+2. Navigate to the project settings: In the project navigator on the left side of the Xcode window, select your project (the top-level item with the blue icon). This will open the project settings.
+
+3. Select the target: In the project settings, select the target for which you want to add the dependency. Targets represent different parts or configurations of your project, such as the main app target or a specific extension target.
+
+4. Open the target's settings: Once you've selected the target, the settings for that target will be displayed. Choose the "General" tab if it's not already selected.
+
+5. Add a dependency using Swift Package Manager (SPM):
+   - If the dependency is available as a Swift package, click on the "+" button under the "Frameworks, Libraries, and Embedded Content" section.
+   - Select "Add Package Dependency" from the dropdown menu.
+   - Enter the URL or repository address of the Swift package and click "Next".
+   - Choose the version or branch you want to use and click "Next".
+   - Select the target(s) where you want to add the dependency and click "Finish".
+
+6. Add a dependency using CocoaPods:
+   - If you are using CocoaPods for dependency management, you'll need to create a `Podfile` in your project's directory if you haven't already. Open Terminal, navigate to your project's directory, and run the command `pod init` to create a new `Podfile`.
+   - Open the `Podfile` in a text editor and add the dependency by specifying the pod name and version. For example: `pod 'Alamofire', '~> 5.4.0'`.
+   - Save the `Podfile` and return to the Terminal. Run the command `pod install` to install the dependencies specified in the `Podfile`.
+   - After successful installation, open the `.xcworkspace` file for your project. From now on, always use the workspace to work on your project.
+
 ## testflight
 
 * open Xcode
