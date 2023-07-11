@@ -31,6 +31,7 @@ xcode-select -p
 ``` 
 ## reset build hardly
 ```
+pod repo update
 rm -rf ~/Library/Developer/Xcode/DerivedData
 rm Podfile.lock
 rm -rf Pods
