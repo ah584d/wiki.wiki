@@ -1,18 +1,8 @@
 ## ios Simulator
 * npx react-native run-ios --verbose --scheme=myAPP --simulator='iPhone 11 Pro'
 
-## ruby
-
-install ruby with rvm
-```
-sudo rvm install 3.1.3
-```
 ## cocoapods
-* prefer installing cocoapods with rvm: 
-```
-   sudo gem install cocoapods
-```
-   if you don't have choice use brew
+* prefer brew if you don't have rvm: 
 ```
    brew doctor   
    brew update
@@ -22,6 +12,8 @@ sudo rvm install 3.1.3
 
 ```
 * install specific version:
+
+ - install new version of ruby with rvm only from Rosetta terminal
 ```
    sudo gem install cocoapods -v 1.11.3
 ```
@@ -45,7 +37,6 @@ xcode-select -p
   sudo gem uninstall cocoapods-downloader
 ``` 
 ## reset build hardly
-Xcode: clear all issues + clean build folder
 ```
 pod repo update
 rm -rf ~/Library/Developer/Xcode/DerivedData
@@ -59,7 +50,6 @@ pod install --repo-update
 ## Xcode
 * clean build: Product --> clean build folder
 
-* delete simulators: delte them from : /Library/Developer/CoreSimulator/
 * if you have troubleshooting in xcode build delete the following folder:
   - /Users/xxx/Library/Developer/Xcode/DerivedData
   - or go to file--> workspace settings
@@ -102,39 +92,6 @@ xcode-select -p
   -  xcode-select --version
   -  https://mac.install.guide/commandlinetools/2.html
   - delete command line tools: sudo rm -rf /Library/Developer/CommandLineTools
-
-* list of simulator devices
-  - cat ~/Library/Developer/CoreSimulator/Devices/device_set.plist
-
-* Hard delete Xcode
-  - sudo rm -rf /Library/Developer/CommandLineTools
-  - rm -rf ~/Library/Developer
-  - rm -rf ~/Library/Caches/com.apple.dt.Xcode
-  - rm -rf ~/Library/Application Support/Xcode
-
-  - Delete all the followings files
-  
-```
-/Applications/Xcode.app
-
-~/Library/MobileDevice
-
-~/Library/Developer
-
-/System/Library/Receipts/com.apple.pkg.XcodeSystemResources.plist
-
-/System/Library/Receipts/com.apple.pkg.XcodeExtensionSupport.plist
-
-/System/Library/Receipts/com.apple.pkg.XcodeSystemResources.bom
-
-/System/Library/Receipts/com.apple.pkg.XcodeExtensionSupport.bom
-
-~/Library/Caches/com.apple.dt.Xcode
-
-/Library/Preferences/com.apple.dt.Xcode.plist
-
-~/Library/Preferences/com.apple.dt.Xcode.plist
-```
 
 * If you work with many version of xCode installed on your computer you can't run them together
 
