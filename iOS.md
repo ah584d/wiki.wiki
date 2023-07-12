@@ -4,6 +4,7 @@
 ## cocoapods
 * prefer brew if you don't have rvm: 
 ```
+   brew doctor   
    brew update
    brew list --cask
    brew list
@@ -22,6 +23,10 @@
 ```
 sudo xcode-select --switch /Users/xxxx/Downloads/Xcode_14.1.app/
 xcode-select -p
+```
+* Delete command line tools
+```
+ sudo rm -rf /Library/Developer/CommandLineTools
 ```
 * uninstall
 ```
