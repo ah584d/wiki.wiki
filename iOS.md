@@ -1,8 +1,18 @@
 ## ios Simulator
 * npx react-native run-ios --verbose --scheme=myAPP --simulator='iPhone 11 Pro'
 
+## ruby
+
+install ruby with rvm
+```
+sudo rvm install 3.1.3
+```
 ## cocoapods
-* prefer brew if you don't have rvm: 
+* prefer installing cocoapods with rvm: 
+```
+   sudo gem install cocoapods
+```
+   if you don't have choice use brew
 ```
    brew doctor   
    brew update
