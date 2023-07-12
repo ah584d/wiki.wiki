@@ -107,7 +107,13 @@ xcode-select -p
   - cat ~/Library/Developer/CoreSimulator/Devices/device_set.plist
 
 * Hard delete Xcode
+  - sudo rm -rf /Library/Developer/CommandLineTools
+  - rm -rf ~/Library/Developer
+  - rm -rf ~/Library/Caches/com.apple.dt.Xcode
+  - rm -rf ~/Library/Application Support/Xcode
+
   - Delete all the followings files
+  
 ```
 /Applications/Xcode.app
 
