@@ -10,7 +10,23 @@ empty object {} is represented by Record<string, never>
 var arr : { [key:string]:number; } = {};
 var arr = new Map<string, any>();
 ```
+### Partial map type
+```
+interface User {
+  id: number;
+  name: string;
+  email: string;
+}
 
+type PartialUser = { [K in keyof User]?: User[K] };
+
+const partialUser: PartialUser = {
+  name: 'John Doe',
+  email: 'john@example.com'
+};
+
+console.log(partialUser); // Output: { name: 'John Doe', email: 'john@example.com' }
+```
 ### Enum
 ```
 export const enumValueValidator =
