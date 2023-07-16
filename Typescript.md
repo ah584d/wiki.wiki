@@ -168,3 +168,31 @@ type Child = Child1 | Child2;
 By this way we must provide one of the option field3 or field4, but we can't omit both of them (things which was possible before this implementation because both are optionnals)
 
 ```
+
+### Decorator
+```
+function uppercase(target: any, propertyKey: string) {
+  let value = target[propertyKey];
+
+  const getter = () => value;
+  const setter = (newValue: string) => {
+    value = newValue.toUpperCase();
+  };
+
+  Object.defineProperty(target, propertyKey, {
+    get: getter,
+    set: setter,
+    enumerable: true,
+    configurable: true
+  });
+}
+
+class Person {
+  @uppercase
+  name: string;
+}
+
+const person = new Person();
+person.name = 'John Doe';
+console.log(person.name); // Output: JOHN DOE
+```
