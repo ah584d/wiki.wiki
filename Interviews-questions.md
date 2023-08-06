@@ -236,5 +236,6 @@ Open questions:
 * hybrid work, how many days?
 * corporate bureaucracy
 * corona health policy 
+*  1. what happened with previous person in post why did he left
 
 
