@@ -96,6 +96,18 @@ Container is the ecosystem in which we run an image
 * [Image]debug crashibg container, by investigating the image:
  -docker run -it --entrypoint /bin/bash $IMAGE_NAME -s
 
+### Maintenance
+* cleanup disk space
+  - docker system df
+  - docker system prune -a
+
+* delete old volumes
+    
+![image](https://github.com/ah584d/wiki/assets/30211873/1fd9e299-2335-44a5-8d2a-052056b5a3ae)
+
+![image](https://github.com/ah584d/wiki/assets/30211873/f94f4c61-330a-4ea1-8b7c-2a4a1466f48a)
+
+
 ### Troubleshooting
 
 * error during connect: Get http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.30/info: open //./pipe/docker_engine: The system cannot find the file specified. In the default daemon configuration on Windows,
