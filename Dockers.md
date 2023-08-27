@@ -6,27 +6,38 @@ Container is the ecosystem in which we run an image
 
 * run deamon in mac: restart docker desktop
 
-* run docker image with port forwarding
+* build container  + run docker image with port forwarding
   - docker run -p 8002:8002 xxxx/xxxx-fe:master_091218_113959_36
 
-* get docker ip
-  - docker inspect --format '{{ .NetworkSettings.IPAddress }}' aoflow.dev
+* build container with more memory
+  - docker run -itd --shm-size=512m --name blabla
 
-* list dockers running
-  - docker ps -a
-
-* kill and delete docker
-  - docker rm -f CONTAINER_ID
-
-* pull an image and run a docker:
+* pull an image and run a container:
   - sudo docker run -p 1880:1880 xxxxx/core:403_mongo_node_060718_145023_40
   - sudo HTTP_PROXY=http://xxxxxx:8080/ docker pull xxxxx/core:403_mongo_node_060718_145023_40
 
-* run docker
+* build container + run docker
   - docker run --name IMAGE_NAME:VERSION IMAGE_ID
   - docker run -d --name IMAGE_NAME:VERSION IMAGE_ID
      [-d runs the container in detached mode, leaving the container running in the background,
 	  -it interactive mode]
+
+* run image, and instantiate new container:
+  - docker run --rm -p 49160:8080 -d --name james unbuntu
+  - docker run -d --rm -p 49160:8080 --name james unbuntu
+  - docker run -d -p 8080:1880 48f419768e56 
+   [ The -p flag redirects a public port to a private port inside the container,
+	 -d runs the container in detached mode, leaving the container running in the background,
+	 -it interactive mode]
+
+* get docker ip
+  - docker inspect --format '{{ .NetworkSettings.IPAddress }}' aoflow.dev
+
+* list containers running
+  - docker ps -a
+
+* kill and delete container
+  - docker rm -f CONTAINER_ID
 
 * restart docker
   - docker container restart <CONTAINER_ID>
@@ -37,25 +48,15 @@ Container is the ecosystem in which we run an image
 * stop and delete container
   - docker rm -f <CONTAINER_ID>
 
-* list all containers defined on my computer
-  - docker ps [--all]
-
 * get the external ip of a docker
    - docker inspect --format '{{ .NetworkSettings.IPAddress }}' aoflow.dev
 
 * display the log of a running container
    - watch -n 5 docker container logs CONTAINER_ID
 
-* dive into container
+* dive into container command line
   - docker exec -it CONTAINER_ID bash
 
-* run image, and instantiate new container:
-  - docker run --rm -p 49160:8080 -d --name james unbuntu
-  -  docker run -d --rm -p 49160:8080 --name james unbuntu
-  -  docker run -d -p 8080:1880 48f419768e56 
-   [ The -p flag redirects a public port to a private port inside the container,
-	 -d runs the container in detached mode, leaving the container running in the background,
-	 -it interactive mode]
 
 ### Images
 
