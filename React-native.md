@@ -247,3 +247,12 @@ const childNumber = useMemo(() => {
 
 17. add isEqual in memo argument - show that child is no more rerender
 18. finally remove useCallback and whos that it is no more re-rendered
+
+# Divers
+
+```
+customStyle?: StyleProp<ViewStyle>;
+or
+customStyle?: StyleProp<ViewProps>;
+```
+
