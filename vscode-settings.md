@@ -81,10 +81,13 @@ launch.json
    - ESLint
    - Git History
    - GitLens — Git supercharged
+   - import cost
    - glean
    - Jest Runner
    - Live Share
    - LottieFiles for VSCode
+   - lottie viewer
+   - svg preview
    - Move TS and JS - Move TypeScript/JS files and update relative imports
    - Peacock
    - Prettier - Code formatter
@@ -94,6 +97,11 @@ launch.json
    - Unused CSS Classes for JavaScript/Angular/React
    - vscode-icons
    - Color Highlight
+   - better comments
+   - cocoapods snippets
+   - syntax xcode project data
+   - code spell checker
+   - 
 
 
 * vertical Selection
