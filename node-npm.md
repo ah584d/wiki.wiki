@@ -23,6 +23,8 @@
 * list npm globally installed on computer
   - npm list -g --depth=0
 
+* check different versions of same lib
+  - npn ls my_lib_name
 *  npm tree
   - npm list --depth=2
   - npm ls graceful-ls
@@ -35,9 +37,9 @@
 
   or :
   - "scripts": {
-    "preinstall": "npm install ../my-own-module/"
+          "preinstall": "npm install ../my-own-module/"
 	}
-* npm cache clean --force
+
 
 ### Publish lib
 * npm login
