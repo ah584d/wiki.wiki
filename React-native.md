@@ -256,3 +256,5 @@ or
 customStyle?: StyleProp<ViewProps>;
 ```
 
+* forwardRef: https://mtsknn.fi/blog/react-fallback-ref/
+
