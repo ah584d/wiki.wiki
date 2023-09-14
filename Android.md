@@ -84,3 +84,6 @@ adb start-server
 * Make sure that 'Android SDK Location' points to the right SDK path (search your exact path in $PATH)
 * run `adb reverse tcp:8097 tcp:8097`
 * You should see that you are now connected :smiley: 
+
+## Android studio
+* launch from CMD: ```open -a /Applications/Android\ Studio.app```
