@@ -91,3 +91,4 @@ adb start-server
 ## Gradle
 * ./gradlew clean
 * ./gradlew build --scan
+* ./gradlew build --warning-mode all
