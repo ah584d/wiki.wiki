@@ -92,3 +92,4 @@ adb start-server
 * ./gradlew clean
 * ./gradlew build --scan
 * ./gradlew build --warning-mode all
+* ./gradlew build --stacktrace
