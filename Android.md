@@ -66,15 +66,17 @@ adb start-server
   - Select your emulator device
   - Click "Wipe data"
 
-## Android studio troubleshooting
+## Android studio
 
+### Troubleshooting
   - close the running emulator
   - build clean project
   - close the running emulator
   - build clean project
   - index.android.js and npm run start for hot reload
   - see wiki table for vpn config
-
+### launch from cmd
+  - launch from CMD: ```open -a /Applications/Android\ Studio.app```
 ## Flipper for android device
 * Install Flipper and open it
 * Connect physical android device to computer and run adb reverse tcp:8081 tcp:8081
@@ -85,5 +87,7 @@ adb start-server
 * run `adb reverse tcp:8097 tcp:8097`
 * You should see that you are now connected :smiley: 
 
-## Android studio
-* launch from CMD: ```open -a /Applications/Android\ Studio.app```
+
+## Gradle
+* ./gradlew clean
+* ./gradlew build --scan
