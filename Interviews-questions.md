@@ -61,7 +61,7 @@ We expect
 My Background
 
 Hi I'm a software engineer with 20 years experience in multiple languages and platforms.
-I have been working on mobile development for the last 3 years in React native.
+I have been working on mobile development for the last 3.5 years in React native.
 
 I was part of a large project at XXXX, I developed B2C application many millions users a day.
 The project was the end point customer application to manage billing , device upgrade, insurance , smart home management,
@@ -83,7 +83,6 @@ I' m searching technical challenge above all, interesting project.
 my main quality are great organization and details attention
 
 
-
 מחפש אתגר טכני לפני הכל
 טכנולוגיות חדשות ותחום עיסוק חדש עבורי
 צוות חזק
@@ -93,6 +92,48 @@ performance
 התחלות חדשות של פרוייקטיים
 different platform
 web cloud FE/BE
+
+שאלות לשאול:
+- באיזה שעה אנשים מגיעים לעבודה?
+- איך האווירה?
+- איך מתקבלים העובדים החדשים? האם יש תוכנית קליטה מסודרת?
+- האם יש עובדים עם ילדים ויודעים בכלל מה זה לגדל ילדים?
+- האם כל קוד ריוויו הופך להיות סיפור של הפגנת אגו?
+- באיזה שעה הדיילי?
+- האם יש התחלות של פרוייקטים חדשים?
+- האם יש עופק להתקדם?
+- האם יש תקציב ללמידה?
+- איך העבודה מול הצוותים האחרים?
+- האם האנשים הוותיקים יותר מתנסים על החדשים
+- מי ינהל אותי?
+- האם יש דתיים בכלל או כולם יוצאים מאותו פס יצור - ת״א חילונים   
+
+Open questions:
+* knowledge sharing
+* learning time
+* electrical engineering
+* code review
+* code standard document
+* mock server
+* how many people per team
+* which version of RN?
+* UI/UX product R&D collaboration
+* devops?
+* open mind to introduce new technology
+* design system
+* app security / regulation ransomware , IOT 
+* how many prog. per app? how many directory?
+* UT? automation?
+* thirds party security scanning?
+* design review?
+* offshore team?
+* is there enough work for everyone
+* silent strike
+* career evolution
+* hybrid work, how many days?
+* corporate bureaucracy
+* corona health policy 
+*  1. what happened with previous person in post why did he left
 
 ### Definitions
 * closure: A closure is a function that preserves the outer scope in its inner scope
@@ -211,31 +252,6 @@ function validAnagram(candidateStr1, candidateStr2){
 
 console.log('Result:', validAnagram('bobppp', 'poppb'));
 ```
-Open questions:
-* knowledge sharing
-* learning time
-* electrical engineering
-* code review
-* code standard document
-* mock server
-* how many people per team
-* which version of RN?
-* UI/UX product R&D collaboration
-* devops?
-* open mind to introduce new technology
-* design system
-* app security / regulation ransomware , IOT 
-* how many prog. per app? how many directory?
-* UT? automation?
-* thirds party security scanning?
-* design review?
-* offshore team?
-* is there enough work for everyone
-* silent strike
-* career evolution
-* hybrid work, how many days?
-* corporate bureaucracy
-* corona health policy 
-*  1. what happened with previous person in post why did he left
+
 
 
