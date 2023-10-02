@@ -84,6 +84,9 @@ useEffect(() =>
  https://github.com/streamich/react-use
  useHooks.com
 
+### fordwardRef
+* https://mtsknn.fi/blog/react-fallback-ref/#lazy-usestate-conditional-createref
+
 # React design patterns
 https://portal.gitnation.org/contents/composition-vs-configuration-how-to-build-flexible-resilient-and-future-proof-components
 
