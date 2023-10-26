@@ -139,6 +139,9 @@ To add a dependency in Xcode, you can follow these steps:
    - Save the `Podfile` and return to the Terminal. Run the command `pod install` to install the dependencies specified in the `Podfile`.
    - After successful installation, open the `.xcworkspace` file for your project. From now on, always use the workspace to work on your project.
 
+## Run rosetta simulator on xCode 14.3.1 and above
+![Xnip2023-10-26_13-09-43](https://github.com/ah584d/wiki/assets/30211873/6c360942-ced7-4961-81f8-b2f9c02c7d9a)
+
 ## testflight
 
 * open Xcode
