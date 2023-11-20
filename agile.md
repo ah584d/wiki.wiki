@@ -1,0 +1,10 @@
+ - BE
+ - FE
+ - Integration
+ - manuals tests
+ - UT
+ - android + iOS
+ - analytics
+ - pixel perfect
+ - demo
+ - apple store + google play
