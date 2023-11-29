@@ -101,7 +101,8 @@ launch.json
    - cocoapods snippets
    - syntax xcode project data
    - code spell checker
-   - 
+   - Path Intellisense
+   - Tailwind CSS IntelliSense 
 
 
 * vertical Selection
