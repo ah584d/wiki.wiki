@@ -202,6 +202,20 @@ const a = {
    ...(someCondition && {b: 5})
 }
 ```
+### Adding conditionally an item in an array:
+
+```
+
+const myArray = [{},  
+                ...(DEV_FEATURES_FLAGS.MY_CONDITION
+                ? [
+                      {
+                          conditional object
+                      }
+                  ]
+                : []),
+                {}]
+```
 - https://pawelgrzybek.com/til-the-power-of-json-stringify-replacer-parameter/
 ```
 const dude = {
