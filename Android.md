@@ -75,7 +75,7 @@ adb start-server
   - build clean project
   - index.android.js and npm run start for hot reload
   - see wiki table for vpn config
-### launch from cmd
+### launch from cmd [in case you need a specific node version which is not the default of your computer]
   - launch from CMD: ```open -a /Applications/Android\ Studio.app```
 ## Flipper for android device
 * Install Flipper and open it
