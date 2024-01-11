@@ -1,5 +1,8 @@
 # Trends
 https://risingstars.js.org/2021/en
+# Cheatsheet
+https://rafanavas.files.wordpress.com/2018/10/javascript_resumen.pdf
+
 # General JS
 ### Function parameter passed by value or reference
 It's always pass by value, but for objects the value of the variable is a reference. Because of this, when you pass an object and change its members, those changes persist outside of the function. This makes it look like pass by reference. But if you actually change the value of the object variable you will see that the change does not persist, proving it's really pass by value.
