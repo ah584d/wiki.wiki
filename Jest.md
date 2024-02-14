@@ -133,6 +133,28 @@ then you will still be able to track the function called into the mocked dispatc
 const setSpy = jest.spyOn(wbbSlice, 'setBoostersOffer'); //setBoostersOffer is the action called in the dispatch
 expect(setSpy).toHaveBeenLastCalledWith(expectedResult);
 ```
+
+### custom hook
+
+```
+import { useMyHook } from '@common/hooks/myHook.hook';
+
+
+jest.mock('@common/hooks/myHook.hook, () => ({
+  useMyHook: jest.fn()
+}));
+
+describe(`my suite`, ()=>{
+   beforeEach(() => {
+    (useMyHook as any).mockImplementation(() => ({ key: "value" }));
+  });
+
+  afterEach(() => (useMyHook as any).mockClear());
+
+  test.....
+})
+```
+
 # Mock a constant dynamically
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
 
