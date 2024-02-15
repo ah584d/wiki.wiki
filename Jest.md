@@ -97,6 +97,35 @@ test(``, () => {
  });
 }
 ```
+
+### useState (mock the first call of useState and then restore original)
+```
+const originalUseState = jest.requireActual('react').useState;
+jest.mock('react', () => ({
+  ...jest.requireActual('react'),
+  useState: jest.fn(),
+}));
+
+ describe('happy scenario', () => {
+    let useStateSpy: jest.SpyInstance;
+
+    beforeEach(() => useStateSpy = jest.spyOn(React, 'useState'));
+
+    afterEach(() => jest.restoreAllMocks());
+
+    it('should render bla bla bla...', () => {
+      // Arrange
+      let isFirstUseStateCall = true;
+      useStateSpy.mockImplementation((initialState: unknown) => {
+        if (isFirstUseStateCall) {
+          isFirstUseStateCall = false;
+          return [false, () => undefined]; // mock values returned by the first call to useState
+        }
+        return originalUseState(initialState); // next calls to useState
+      });
+      const { getByText, ..... } = render(<SMyComponent />);
+
+```
 ### useNavigation (mocking a deep function)
 ```generally the following part must be in jest mock module file
 
