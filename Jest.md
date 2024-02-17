@@ -60,10 +60,10 @@ jest.mock('react-redux', () => ({
 
 describe(`my suite`, ()=>{
    beforeEach(() => {
-    (useSelector as any).mockImplementation(() => ({ key: "value" }));
+    (useSelector as jest.Mock).mockImplementation(() => ({ key: "value" }));
   });
 
-  afterEach(() => (useSelector as any).mockClear());
+  afterEach(() => (useSelector as jest.Mock).mockClear());
 
   test.....
 })
@@ -140,7 +140,7 @@ jest.mock('@react-navigation/native', () => ({
 and the trick is:
 const mockNavigate = jest.fn().mockImplementation(() => undefined);
   beforeAll(() => {
-    (useNavigation as any).mockImplementation(() => ({
+    (useNavigation as jest.Mock).mockImplementation(() => ({
       navigate: mockNavigate,  // <-- you can't write here directly navigate: jest.fn().mockImplementation(() => undefined);
     }));                       // it must be done separately, first define a mock implementation with mockNavigate and then bind it to navigate
   });
@@ -175,10 +175,10 @@ jest.mock('@common/hooks/myHook.hook, () => ({
 
 describe(`my suite`, ()=>{
    beforeEach(() => {
-    (useMyHook as any).mockImplementation(() => ({ key: "value" }));
+    (useMyHook as jest.Mock).mockImplementation(() => ({ key: "value" }));
   });
 
-  afterEach(() => (useMyHook as any).mockClear());
+  afterEach(() => (useMyHook as jest.Mock).mockClear());
 
   test.....
 })
