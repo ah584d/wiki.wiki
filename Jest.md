@@ -39,6 +39,10 @@ test('Test openMap function. ', async () => {
 ```
 flushPromises will kick off all the pending promises, including the one inside the function openUrl ===> it does the trick
 
+or use for jest 27+
+```
+await new Promise(process.nextTick);
+```
 ### Delayed a promise response in mock
 ```
 jest.spyOn(deviceUpgradeApiService, 'getAccessoriesList').mockImplementation(() => new Promise((resolve) => setTimeout(() => resolve([null, {} as AccessoriesPayload]), 20000)));
