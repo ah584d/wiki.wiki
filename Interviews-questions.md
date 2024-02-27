@@ -11,6 +11,7 @@
 * excellent question: "'return await promise' vs 'return promise' in JavaScript" https://dmitripavlutin.com/return-await-promise-javascript/
 * good js questions: https://medium.com/gitconnected/8-advanced-javascript-interview-questions-for-senior-roles-c59e1b0f83e1
 * tricky js questions:https://javascript.plainenglish.io/interviewer-can-x-x-return-true-in-javascript-7e1d1fa7b5cd
+* my google interview:https://javascript.plainenglish.io/interviewer-you-have-been-working-for-3-years-and-you-cant-answer-this-algorithm-question-5f79cba18e06
 * React interview questions: https://dev.to/m_midas/44-react-frontend-interview-questions-2o63
 ### https://jskatas.org/#bundle-es1-learn-by-rewriting
 ```
