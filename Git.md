@@ -21,6 +21,23 @@ do the first clone from git bash:git clone git@gitlab:xxxx<br>
 * git config --global user.name "FistName LastName"
 * git config --global user.email global-config@example.com
 
+### .gitconfig file
+
+cat ~/.gitconfig
+[user]
+	name = my name
+	email = my@email.com
+[core]
+	excludesfile = /Users/xxx/.gitignore_global
+[commit]
+	template = /Users/xxx/.stCommitMsg
+[difftool "sourcetree"]
+	cmd = /Applications/Sourcetree.app/Contents/Resources/araxiscompare-w.sh -2 \"$LOCAL\" \"$REMOTE\"
+	path =
+[mergetool "sourcetree"]
+	cmd = /Applications/Sourcetree.app/Contents/Resources/araxisgitmerge-w.sh -3 \"$BASE\" \"$LOCAL\" \"$REMOTE\" -o \"$MERGED\"
+	trustExitCode = true
+
 ## Commands
 ### Managing repos
 ### Managing files
