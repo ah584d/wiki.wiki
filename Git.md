@@ -11,13 +11,15 @@ do the first clone from git bash:git clone git@gitlab:xxxx<br>
 ### Generate key for mac/windows:
 
 * ssh-keygen -t rsa -b 1024 -C "xxx@xxx.com"
-  -  the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
+  - the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
   - if you need to change the default key name use option: ssh-keygen -t rsa -b 1024 -C "xxx@xxx.com" -f ~/.ssh/my_key_rsa
-  -  the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
-  - test taht your connection works: ```ssh -T git@bitbucket.org```
-## Global config
+  - the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
+  - test that your connection works: ```ssh -T git@bitbucket.org```
+### Global config
 
-* /Users/ahamu/.gitconfig
+* git config --global --list
+* git config --global user.name "FistName LastName"
+* git config --global user.email global-config@example.com
 
 ## Commands
 ### Managing repos
