@@ -348,6 +348,7 @@ fireEvent(swipeButton, 'layout', {
 ```
 
 ### Helpers functions
+* toHaveStyle()
 * .not.toHaveProperty
 * instead of writing this:
 ```
