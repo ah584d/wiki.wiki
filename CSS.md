@@ -7,6 +7,19 @@
 ### attributes
  - inset: 0px, which is a shorthand that sets top, left, right, and bottom all to the same value, 0px
  - fit-content: will cause the element to shrink around its contents.
+ - overflow: controls how content that is too large to fit into its container is handled. It specifies whether to clip the content, add   scrollbars, or display it in some other way when it exceeds the boundaries of the container.
+The overflow property can take the following values:
+     - visible: This is the default value. Content that overflows the container's boundaries is rendered outside of the container, potentially overlapping other content on the page.
+
+     - hidden: Content that overflows the container is clipped and not visible. It will be effectively hidden from view.
+
+     - scroll: Scrollbars are added to the container, allowing the user to scroll to see the overflowed content.
+
+     - auto: Scrollbars are added to the container only if the content overflows its boundaries. If there's no overflow, no scrollbars are displayed.
+
+     - overlay: Scrollbars are only added if the content overflows its boundaries. Unlike auto, the scrollbar doesn't take up space in the container, which means it won't affect the layout of the content.
+
+    The overflow property can be applied to any block-level or inline-block element, including \<div\>, \<span\>, and many others. It's commonly   used in situations where the content inside a container may be larger than the container itself, such as in modals, dropdown menus, or text areas.
 
 ## Concepts
  #### Centering elements with unknown sizes: 
