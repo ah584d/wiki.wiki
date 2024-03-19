@@ -350,6 +350,7 @@ fireEvent(swipeButton, 'layout', {
 ### Helpers functions
 * toHaveStyle()
 * .not.toHaveProperty
+* if you work with style component you can use:```expect(mfaByEmailButton).toHaveStyleRule('margin-bottom', '1rem');``` 
 * instead of writing this:
 ```
 const myMockProps = cloneDeep(mockProps);
