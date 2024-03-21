@@ -311,12 +311,16 @@ jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialSta
 * use 'act' when the component contains a useEffect and we need to wait for end of useEffect before assertion occurs.
 ```
 import { act } from 'react-dom/test-utils';
+
+await act(async () => {
+   resultError = await sendOtcApi(mockSendOtcParams);
+});
 ```
 ... or use waitFor with following import: 
 ```
 import { waitFor } from '@testing-library/react-native';
 ```
-* how to use waitFor correctly + IMPORTANT RECOMEMNDATIONS TO READ: https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
+* how to use waitFor correctly + IMPORTANT RECOMMEMNDATIONS TO READ: https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
 
 * use 'findByText' when you need to wait for the end of rendering (useEffect completion) before asserting for an element
 ```
