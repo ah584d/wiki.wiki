@@ -308,12 +308,16 @@ jest.spyOn(store, 'getState').mockImplementation(() => ({ shmReducer: initialSta
 ```
 * use getBy... when you expect to find the object [and expect(...).tobeTruthy()], and queryBy... when you do not expect to find it [and expect(...).toBeNull()].
 
-* use 'act' when the component contains a useEffect and we need to wait for end of useEffect before assertion occurs.
+* use 'act' when the component contains a useEffect and we need to wait for end of useEffect, or any other promise to be resolved before assertion occurs.
 ```
 import { act } from 'react-dom/test-utils';
 
 await act(async () => {
    resultError = await sendOtcApi(mockSendOtcParams);
+});
+
+await act(async () => {
+    fireEvent.click(submitButton);
 });
 ```
 ... or use waitFor with following import: 
