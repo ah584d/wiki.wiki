@@ -373,6 +373,14 @@ const myMockProps = produce(mockProps, draftProps => {
    draftProps.deviceUpgradePayload.content.wireless.devices['pkey12038'].variants['sku1000482'].applicableInsurances = ['prod10350232'];
 });
 ```
+
+* check disabled button
+```
+expect(submitButton).toHaveStyle({'background': '#e2e1e6'});
+expect(submitButton).toBeDisabled();
+
+```
+
 * setup
 ```
 function setup(overrides: Partial<InsuranceComponentProps>) {
