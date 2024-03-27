@@ -377,7 +377,7 @@ const myMockProps = produce(mockProps, draftProps => {
 * check disabled button
 ```
 expect(submitButton).toHaveStyle({'background': '#e2e1e6'});
-expect(submitButton).toBeDisabled();
+expect(submitButton).toBeDisabled(); [add import '@testing-library/jest-dom';]
 
 ```
 
