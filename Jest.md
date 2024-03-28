@@ -359,7 +359,7 @@ fireEvent(swipeButton, 'layout', {
 ### Helpers functions
 * toHaveStyle()
 * .not.toHaveProperty
-* if you work with style component you can use:```expect(mfaByEmailButton).toHaveStyleRule('margin-bottom', '1rem');``` 
+* if you work with styled-component you can use:```expect(mfaByEmailButton).toHaveStyleRule('margin-bottom', '1rem');``` 
 * use textContent rather than innerHTML
 * instead of writing this:
 ```
