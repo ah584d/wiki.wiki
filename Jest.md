@@ -321,8 +321,21 @@ await act(async () => {
 });
 ```
 ... or use waitFor with following import: 
-```
 import { waitFor } from '@testing-library/react-native';
+```
+
+import React from 'react';
+import { render, cleanup, fireEvent, waitForElement } from '@testing-library/react';
+import TestAsync from './TestAsync'
+
+  const { getByTestId, getByText } = render(<TestAsync />); 
+
+  fireEvent.click(getByTestId('button-up'))
+
+  const counter = await waitForElement(() => getByText('1')) 
+
+  expect(counter).toHaveTextContent('1')
+
 ```
 * how to use waitFor correctly + IMPORTANT RECOMEMNDATIONS TO READ: https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
 
