@@ -21,6 +21,7 @@ The overflow property can take the following values:
 
     The overflow property can be applied to any block-level or inline-block element, including \<div\>, \<span\>, and many others. It's commonly   used in situations where the content inside a container may be larger than the container itself, such as in modals, dropdown menus, or text areas.
 
+ -  display: inline-block // the link will behave similarly to text content, allowing it to break at spaces while still being inline with other content. This should prevent the link from wrapping onto the next line on smaller screens
 ## Concepts
  #### Centering elements with unknown sizes: 
 ```
