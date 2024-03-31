@@ -23,6 +23,9 @@ The overflow property can take the following values:
 
  -  display: inline-block // the link will behave similarly to text content, allowing it to break at spaces while still being inline with other content. This should prevent the link from wrapping onto the next line on smaller screens
 ## Concepts
+ - display: contents is a CSS property value that causes an element's children to appear as if they were direct children of the element's parent, effectively making the element itself disappear from the document structure while keeping its children visible and intact.
+
+This property value is particularly useful for styling purposes when you want to visually manipulate the layout without affecting the document structure. It essentially "flattens" the structure temporarily.
  #### Centering elements with unknown sizes: 
 ```
 .element {
