@@ -33,7 +33,11 @@
 		"extensinons": [".ts", ".js", ".tsx", ".jsx"],
 	},
 	"eslint.runtime": "node",
-	"workbench.iconTheme": "vscode-icons"
+	"workbench.iconTheme": "vscode-icons",
+        "workbench.colorCustomizations": {
+              "tab.activeBorderTop": "#45e207", // Active Tab Top Highlighting
+              "tab.activeBackground": "#e55c0c"
+        }
 }
 ```
 launch.json
