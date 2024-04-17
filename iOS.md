@@ -142,6 +142,9 @@ To add a dependency in Xcode, you can follow these steps:
 ## Run rosetta simulator on xCode 14.3.1 and above
 ![Xnip2023-10-26_13-09-43](https://github.com/ah584d/wiki/assets/30211873/6c360942-ced7-4961-81f8-b2f9c02c7d9a)
 
+## Debug on MacOS safari application running on iOS chrome
+https://dev.to/nimajafari/remote-debugging-using-google-chrome-on-ios-devices-with-macos-ca9
+
 ## testflight
 
 * open Xcode
