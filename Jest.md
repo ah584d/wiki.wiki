@@ -187,6 +187,18 @@ describe(`my suite`, ()=>{
   test.....
 })
 ```
+# ToHaveBeenCalled
+* expect(mySpy).toHaveBeenCalledWith('test', 99, expect.anything());
+* expect(track).toHaveBeenCalledWith(
+  expect.objectContaining({
+   "action": "PublicationPage", 
+   "category": "PublicationPage", 
+   "label": "7",
+   "name": "n/a",
+   "intervalInMilliseconds": expect.toBeWithin(999, 1002)
+  })
+)
+
 
 # Mock a constant dynamically
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
