@@ -1,3 +1,6 @@
+### Write resume
+* https://blog.bytebytego.com/p/the-top-3-resume-mistakes-costing?utm_source=profile&utm_medium=reader2
+
 ### Interviews questions
 
 * https://github.com/lydiahallie/javascript-questions
