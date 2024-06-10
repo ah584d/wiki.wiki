@@ -198,7 +198,12 @@ describe(`my suite`, ()=>{
    "intervalInMilliseconds": expect.toBeWithin(999, 1002)
   })
 )
-
+### Exception thrown
+```
+expect(() => {
+  // Code block that should throw error
+}).toThrow(TypeError) // Or .toThrow('expectedErrorMessage')
+```
 
 # Mock a constant dynamically
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
