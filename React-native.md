@@ -260,4 +260,5 @@ customStyle?: StyleProp<ViewProps>;
 ```
 
 * forwardRef: https://mtsknn.fi/blog/react-fallback-ref/
+* server driven page: https://plainenglish.io/community/exploring-the-power-of-server-driven-ui-in-react-native-b21249?utm_source=substack&utm_medium=email
 
