@@ -267,7 +267,7 @@ console.log('Result:', validAnagram('bobppp', 'poppb'));
  - design system of login from cli
  - design system of pnc
  - react question
-   - the function sent to useEffect runs at which point of the comp. lifecycle? before the render - after the render before the insertion to the dom - after the insertion to the dom
+   - ![image](https://github.com/ah584d/wiki/assets/30211873/6ee588fb-3d4d-48c8-9466-3f60149c4190)
    - 
 ![image](https://github.com/ah584d/wiki/assets/30211873/3e32031d-c5ed-4a50-a99c-470bffbd68c7) 
    - 
