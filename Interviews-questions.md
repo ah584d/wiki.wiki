@@ -274,7 +274,24 @@ console.log('Result:', validAnagram('bobppp', 'poppb'));
 ![image](https://github.com/ah584d/wiki/assets/30211873/b0dd0a2a-4ee6-4abd-ae6e-23d95e115c86)
    - 
 ![image](https://github.com/ah584d/wiki/assets/30211873/d580139d-ebc4-43cb-b268-353493bc2ac8)
+
    - implementation of await time(2000)
+
+```
+async function time(delay) {
+  await new Promise((resolve) => setTimeout(resolve, delay));
+}
+
+// Usage:
+await time(2000);
+
+
+and I did return instead of await which means that the function return immediately the promise without waiting for the timeout
+
+async function time(delay) {
+  retutn new Promise((resolve) => setTimeout(resolve, delay));
+}
+```
 
 
 
