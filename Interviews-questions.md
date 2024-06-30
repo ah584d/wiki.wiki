@@ -147,8 +147,6 @@ Open questions:
 * closure: A closure is a function that preserves the outer scope in its inner scope
 ### Roman to integer:
 ```
-
-
 const dictionary = {
                      'I': 1,
                      'V': 5,
@@ -260,6 +258,25 @@ function validAnagram(candidateStr1, candidateStr2){
 
 console.log('Result:', validAnagram('bobppp', 'poppb'));
 ```
+
+### 2024 search
+
+ - implements get lodash function : get(object, 'p.a.t.h');
+ - provide function which randomly sleep between min and max
+ - thread manager question
+ - design system of login from cli
+ - design system of pnc
+ - react question
+   - the function sent to useEffect runs at which point of the comp. lifecycle? before the render - after the render before the insertion to the dom - after the insertion to the dom
+   - 
+![image](https://github.com/ah584d/wiki/assets/30211873/3e32031d-c5ed-4a50-a99c-470bffbd68c7) 
+   - 
+![image](https://github.com/ah584d/wiki/assets/30211873/b0dd0a2a-4ee6-4abd-ae6e-23d95e115c86)
+   - 
+![image](https://github.com/ah584d/wiki/assets/30211873/d580139d-ebc4-43cb-b268-353493bc2ac8)
+   - implementation of await time(2000)
+
+
 
 
 
