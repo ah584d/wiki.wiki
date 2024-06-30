@@ -265,6 +265,9 @@ console.log('Result:', validAnagram('bobppp', 'poppb'));
  - provide function which randomly sleep between min and max
  - thread manager question
  - design system of login from cli
+   - 
+![image](https://github.com/ah584d/wiki/assets/30211873/eeb83819-98ae-438a-a74a-3dd3d8e35aae)
+
  - design system of pnc
  - react question
    - ![image](https://github.com/ah584d/wiki/assets/30211873/6ee588fb-3d4d-48c8-9466-3f60149c4190)
