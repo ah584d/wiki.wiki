@@ -316,3 +316,103 @@ Bonus: Support running multiple servers on multiple machines, acting as a single
 
 
 solution: https://github.com/ah584d/tb9-homework/tree/main
+
+#### FE exercise
+ - explain async process in JS
+ - debounce
+ - event trigger propagation
+ - how useState is implemented
+ - implements this hook 
+```
+// useKeyboard("c", () => console.log("Closed Popup"), [])
+
+import { useEffect } from 'react';
+
+const useKeyboard = (
+  keyTyped: string,
+  cb: () => void,
+  arrayDeps: unknown[]
+) => {
+
+
+
+  useEffect(() => {
+    const runOnEvent = (event: KeyboardEvent) => {
+      if (event.key === keyTyped) {
+        cb();
+      }
+    };
+    document.addEventListener('keydown', runOnEvent);
+
+    return () => {
+      document.removeEventListener('keydown', runOnEvent);
+    };
+    
+  }, arrayDeps);
+
+};
+
+```
+
+ - implement type of TranscationDictionary
+```
+
+enum TransactionType {
+  PAYMENT,
+  DEPOSIT,
+  CHARGE,
+  REFUND,
+  TRANSFER,
+  FEE,
+}
+
+export type TranscationDictionaryType = Record<
+  TransactionType,
+  { label: string; icon: SVGProps<unknown>; cb: () => void }
+>;
+
+const TranscationDictionary: TranscationDictionaryType = {
+  [TransactionType.PAYMENT]: {label:'', icon: SVG, cb: ()=> void },
+};
+```
+ - timer box
+
+```
+import React, { FC, useRef, useState } from 'react';
+
+export const TimerBox: FC = () => {
+  const [timer, setTimer] = useState<number>(0);
+  const initialVal = useRef<number>();
+
+  const intervalRef = useRef<number>();
+  return (
+    <div style={{ flex: 1 }}>
+      <h2>Timer</h2>
+      <div>
+        <input
+          type="text"
+          onChange={(event) => {
+            initialVal.current = +event.target.value;
+            setTimer(0);
+          }}
+        />
+      </div>
+      <div>
+        <button onClick={startTimer}>Start</button>
+      </div>
+      <div>{timer}</div>
+    </div>
+  );
+
+  function startTimer() {
+    intervalRef.current = setInterval(() => {
+      console.log('DEBUG: ', timer, initialVal.current);
+      if (timer < initialVal.current) {
+        setTimer((val) => val + 1);
+      } else {
+        clearInterval(intervalRef.current);
+      }
+    }, 1000);
+  }
+};
+```
