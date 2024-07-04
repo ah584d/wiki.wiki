@@ -415,4 +415,53 @@ export const TimerBox: FC = () => {
     }, 1000);
   }
 };
+
+My solution is wrong.
+This is the correct solution
+
+import React, { FC, useRef, useState } from 'react';
+
+export const TimerBox: FC = () => {
+  const [timer, setTimer] = useState<number>(0);
+  const initialVal = useRef<number>(0);
+
+  const intervalRef = useRef<NodeJS.Timeout>();
+
+  return (
+    <div style={{ flex: 1 }}>
+      <h2>Timer</h2>
+      <div>
+        <input
+          type="text"
+          onChange={(event) => {
+            initialVal.current = +event.target.value;
+            setTimer(0);
+          }}
+        />
+      </div>
+      <div>
+        <button onClick={startTimer}>Start</button>
+      </div>
+      <div>{timer}</div>
+    </div>
+  );
+
+  function startTimer() {
+    if (intervalRef.current) {
+      clearInterval(intervalRef.current);
+    }
+
+    intervalRef.current = setInterval(() => {
+      setTimer((prevTimer) => {
+        if (prevTimer < initialVal.current) {
+          return prevTimer + 1;
+        } else {
+          clearInterval(intervalRef.current);
+          return prevTimer;
+        }
+      });
+    }, 1000);
+  }
+};
+
 ```
