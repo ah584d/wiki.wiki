@@ -107,6 +107,7 @@ launch.json
    - code spell checker
    - Path Intellisense
    - Tailwind CSS IntelliSense 
+   - svg gallery 
 
 
 * vertical Selection
