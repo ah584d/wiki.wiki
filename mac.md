@@ -39,7 +39,7 @@ https://www.fonepaw.com/hardware/trackpad-not-working-macbook.html
 * jump end of line: Ctrl + E 
 
 ### ARM 64 (M1)
-* check architecture: ```echo $(arch)``` 
+* check architecture: ```echo $(arch)``` or ```uname -m```
 
 ### iterm2
  * clear console: "cmd +k"
