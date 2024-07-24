@@ -2,7 +2,7 @@
 * npx react-native run-ios --verbose --scheme=myAPP --simulator='iPhone 11 Pro'
 
 ## cocoapods
-* prefer brew if you don't have rvm: 
+* prefer *brew* if you don't have rvm: 
 ```
    brew doctor   
    brew update
