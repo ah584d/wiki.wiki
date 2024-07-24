@@ -1,7 +1,8 @@
 * reset SMC: shut down computer and then press left shift , ctrl, option and power button for 10 sec
 * reduce launchpad icons size
-   - defaults write com.apple.dock springboard-rows -int 9
-   - defaults write com.apple.dock springboard-columns -int 9;killall Dock
+   - defaults write com.apple.dock springboard-columns -int 10
+   - defaults write com.apple.dock springboard-rows -int 4
+   - defaults write com.apple.dock ResetLaunchPad -bool TRUE;killall Dock
 
  * icons original size
    - defaults delete com.apple.dock springboard-rows
