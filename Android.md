@@ -7,6 +7,11 @@
  - export ANDROID_SDK=$HOME/Library/Android/sdk
  - export PATH=$ANDROID_SDK/emulator:$ANDROID_SDK/tools:$PATH
 
+or
+ - export JAVA_HOME=$(/usr/libexec/java_home)
+ - export ANDROID_HOME=/Users/$USER/Library/Android/sdk
+ - export PATH=$PATH:/Applications/Android\ Studio.app/Contents/MacOS/:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
+
 ## Emulator Android
 
 avd mac in command line without launching android studio:
