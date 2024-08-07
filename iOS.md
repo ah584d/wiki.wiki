@@ -23,7 +23,6 @@
 ```
 * before running the first pod install check that you have a Xcode correctly pointed with command
 ```
-sudo xcode-select --switch /Users/xxxx/Downloads/Xcode_14.1.app/
 xcode-select -p
 ```
 * Delete command line tools
