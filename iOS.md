@@ -183,3 +183,5 @@ https://dev.to/nimajafari/remote-debugging-using-google-chrome-on-ios-devices-wi
 TODO:
 https://betterprogramming.pub/how-to-create-development-staging-and-production-configs-in-xcode-ec58b2cc1df4
 
+## Troubleshooting
+ * if simulators list is empty: https://stackoverflow.com/questions/78372541/xcode-doesnt-show-simulators
