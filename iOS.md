@@ -56,7 +56,7 @@ pod install --repo-update
 * Embedded binary is not signed with the same certificate as the parent app. Verify the embedded binary target's code sign settings match the parent app's. Embedded Binary Signing Certificate: Not Code Signed Parent App Signing Certificate: - (Ad Hoc Code Signed)
   - We had this problem as well. Try switching to the legacy build system (under File->Project Settings or File->Workspace Settings).
 
-* show sdk version
+* show sdk version and simulators
   - xcodebuild -showsdks
 
 * run unit test
