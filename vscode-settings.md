@@ -117,7 +117,7 @@ launch.json
   - Use : Ctrl + K + 0 to fold all Ctrl + K + J to unfold all.
 
 * Remove Unused Imports command
- - Options + shift + O
+   - Options + shift + O
 
 * Intellisense
- - Options + esc
+   - Options + esc
