@@ -89,7 +89,11 @@ useEffect(() =>
 
 # React design patterns
 https://portal.gitnation.org/contents/composition-vs-configuration-how-to-build-flexible-resilient-and-future-proof-components
-
+# Analyse bundle
+ * npx react-native-bundle-visualizer - only-mapped - bundle-output ./myapp.bundle - format html
+ * npx react-native bundle --platform ios --dev false --entry-file index.js --bundle-output ios/main.jsbundle --assets-dest ios
+ * npx react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+ 
 # Performance
 ### useCallback
 
@@ -177,79 +181,13 @@ https://github.com/microsoft/TypeScript/wiki/Performance#using-type-annotations
 
 madge --circular --extensions ts,tsx --exclude '*.test.*' --image circularGraph.svg src
 madge --circular --extensions ts,tsx --exclude 'test.*' src
-
 madge --circular --extensions ts,tsx src
-
 
 
 perf demo
 
 <Text
 https://dev.to/hereisnaman/logical-or-vs-nullish-coalescing-operator-in-javascript-3851
-
-
-1. counter text without memo - show that child is re-render  on incrementing counter
-
-2. add memo, show that child re-render is stopped
-
-3. add counter value props down and even with memo, child is re-render which is correct [it is re-render because the props changed]
-
-4. now remove memo, and let props value counter
-
-5. remove comment around date button and click it will update something else in the father, and even if the props does not change the child is updated
-because it is still a child element...
-
-6. add back memo to child aleck, and show that it get updated only for props change and not for date update which is ideal situation
-
-7. so far so good because it was a primitive props, but what happens on object or function passed down?
-memo does a shallow comparison
-
-8. does someone remember how shallow equal works?
-add now a props callback to update the counter , pass down an inline function [() => setCounter(counter + 1)] and add button in child to invoke the call back
-
-<Button
-       customStyle={{ width: 275, margin: 20, alignSelf: 'center' }}
-       buttonId={'ManageSubscriptionButton'}
-       buttonType={ButtonType.BIG_BLUE}
-       text={'increment counter from child'}
-       onPress={callback}
-     />
-
-9. now updating the date in the parent show that child is re-render because of the new function creation on each parent re-render
-we redefine a new function on each parent re-render
-
-10. extract inline function to a regular function and show that the child comp is rendered again on clicking on date because on each parent render we create again myFun which get a new ref
-
-11. then use callback which create a new function ref only when the content of the array will change (so incrementing the counter will make a new child re-render)
-
-12. test here usecallback without memo, and you will see that on date update we get a new child re-render because useCAllback and memo works together, and it is even
- worse because garbage colelctor will never clean up this useCallback
-
-13. add back memo and  - now show that the counter does not get updated if you pass to usecallback an empty array
-
-14. add back counter into useCallback and remove child button and shoes that it sucks
-
-  add this in child comp. and {childNumber} in <Text>
-
-  let childNumber = 0;
-  for (let index = 0; index < 5000_000_000; index++) {
-     childNumber++;
-   }
-
-15. replace the function by usememo
-
-const childNumber = useMemo(() => {
-    let output = 0;
-    for (let index = 0; index < 5000_000_000; index++) {
-      output++;
-    }
-    return output;
-  }, []);
-
-16. remove hard calculation add an const myArray = [1,2,3] in the parent and pass it down to the child, and show that the child will be rerender because of the new array creation each time that we click on the date
-
-17. add isEqual in memo argument - show that child is no more rerender
-18. finally remove useCallback and whos that it is no more re-rendered
 
 # Divers
 
