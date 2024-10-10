@@ -372,7 +372,34 @@ fireEvent(swipeButton, 'layout', {
    nativeEvent: { layout: { width: 100 } },
 });
 ```
+### it.each
+```
+ import * as homeUnauthenticatedConst from '../../../bla bla bla';
 
+ jest.mock('./../../../models/homeUnauthenticated.const', () => ({
+   __esModule: true,
+   IS_NOT_MAX_FONT_SIZE_MULTIPLIER: null,
+ }));
+
+ const mockConfig = homeUnauthenticatedConst as { IS_NOT_MAX_FONT_SIZE_MULTIPLIER: boolean };
+
+ describe('getGradientImageHeight', () => {
+    it.each`
+      firsTime | isNotMaxFontSizeMultiplier | expected
+      ${true}  | ${true}                    | ${400}
+      ${false} | ${true}                    | ${300}
+      ${true}  | ${false}                   | ${600}
+      ${false} | ${false}                   | ${300}
+    `('should return %d when showEula is %s and IS_NOT_MAX_FONT_SIZE_MULTIPLIER is %s', ({ firsTime, isNotMaxFontSizeMultiplier, expected }) => {
+      // Arrange
+      mockConfig.IS_NOT_MAX_FONT_SIZE_MULTIPLIER = isNotMaxFontSizeMultiplier;
+      // Act
+      const result = getGradientImageHeight(firsTime);
+      // Assert
+      expect(result).toBe(expected);
+    });
+  });
+```
 ### Helpers functions
 * toHaveStyle()
 * .not.toHaveProperty
