@@ -107,7 +107,8 @@ launch.json
    - code spell checker
    - Path Intellisense
    - Tailwind CSS IntelliSense 
-   - svg gallery 
+   - svg gallery
+   - codesnap (custom parameters: https://github.com/kufii/CodeSnap?tab=readme-ov-file)
 
 
 * vertical Selection
