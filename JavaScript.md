@@ -205,10 +205,21 @@ const a = {
    ...(someCondition && {b: 5})
 }
 ```
+### Delete object field while doing a spread with others fields
+IIFE (Immediately Invoked Function Expression): This part (({ fullName, ...rest }) => rest)(formInputsFullData) is an immediately invoked function that destructures formInputsFullData, removing fullName and returning the rest of the object.
+Spread the result: The rest of the object (without fullName) is spread into updatedFormInputsFullData.
+Add firstName and lastName: Finally, firstName and lastName are added to the same object.
+
+```
+const updatedFormInputsFullData = {
+  ...((({ fullName, ...rest }) => rest)(formInputsFullData)),
+  firstName: mockFullUserDetails.firstName,
+  lastName: mockFullUserDetails.lastName,
+};
+```
 ### Adding conditionally an item in an array:
 
 ```
-
 const myArray = [{},  
                 ...(DEV_FEATURES_FLAGS.MY_CONDITION
                 ? [
