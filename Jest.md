@@ -80,7 +80,7 @@ jest.mock('react-redux', () => ({
 }));
 export const mockedUseSelector = <T>(mockedState: T) => (callback: (arg: T) => void): void => callback(mockedState);
 beforeAll(() => {
-     (useSelector as any).mockImplementation(mockedUseSelector<RootState>(StoreMock));
+     (useSelector as jest.Mock).mockImplementation(mockedUseSelector<RootState>(StoreMock));
 });
 ```
 ### useState
