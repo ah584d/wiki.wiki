@@ -347,6 +347,12 @@ await act(async () => {
 ... or use waitFor with following import: 
 ```
 import { waitFor } from '@testing-library/react-native';
+ await waitFor(() => {
+      expect(getByText('Test Title')).toBeTruthy();
+      expect(getByText('Recent')).toBeTruthy();
+      expect(getByText('location1')).toBeTruthy();
+      expect(getByText('location2')).toBeTruthy();
+    });
 ```
 
 * how to use waitFor correctly + IMPORTANT RECOMEMNDATIONS TO READ: https://kentcdodds.com/blog/common-mistakes-with-react-testing-library
