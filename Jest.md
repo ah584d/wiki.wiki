@@ -340,8 +340,14 @@ await act(async () => {
    resultError = await sendOtcApi(mockSendOtcParams);
 });
 
+// web
 await act(async () => {
     fireEvent.click(submitButton);
+});
+
+// mobile
+act(() => {
+    fireEvent(getByText('Test Title'), 'onOpen');
 });
 ```
 ... or use waitFor with following import: 
