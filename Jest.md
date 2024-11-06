@@ -198,6 +198,13 @@ describe(`my suite`, ()=>{
    "intervalInMilliseconds": expect.toBeWithin(999, 1002)
   })
 )
+* When u need to inspect a complex object:
+```
+expect(mockSet).toHaveBeenCalledTimes(3);
+let callArgs = mockSet.mock.calls[0]; // check the first call
+expect(callArgs[0]).toBe(`${LOCAL_STORAGE_PREFIX}1`);
+expect(JSON.parse(callArgs[1])).toEqual({ address: 'newAddress', time: expect.any(Number) });
+```
 ### Exception thrown
 ```
 expect(() => {
