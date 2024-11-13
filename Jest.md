@@ -452,3 +452,6 @@ function setup(overrides: Partial<InsuranceComponentProps>) {
   return render(<InsuranceComponent {...myMockProps} />);
 }
 ```
+### Breakpoints out of sync
+
+jest --clearCache
