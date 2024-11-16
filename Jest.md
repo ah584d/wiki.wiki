@@ -130,6 +130,15 @@ jest.mock('react', () => ({
       const { getByText, ..... } = render(<SMyComponent />);
 
 ```
+
+or when you need to mock 2nd and 3rd call and let the first as origibal behavior:
+```
+    const setDisplayTabsMock = jest.fn();
+    const setErrorMessageMock = jest.fn();
+    jest.spyOn(React, 'useState').mockImplementationOnce(React.useState); // keep original behavior
+    jest.spyOn(React, 'useState').mockImplementationOnce(() => [true, setDisplayTabsMock]); // Mock displayTabs state
+    jest.spyOn(React, 'useState').mockImplementationOnce(() => [null, setErrorMessageMock]); // Mock errorMessage state
+```
 ### useNavigation (mocking a deep function)
 ```generally the following part must be in jest mock module file
 
