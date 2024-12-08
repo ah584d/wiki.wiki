@@ -226,6 +226,53 @@ https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
 
 # Test custom hook
 https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
+# Date
+* mock current date:
+
+* code
+```
+export function isDateOlderThan(timestamp: string | number, offset = 1, unit?: ManipulateType): boolean {
+  unit = unit ?? 'year';
+  const givenDate = dayjs(timestamp);
+  const currentDate = dayjs();
+  const oneYearAgo = currentDate.subtract(offset, unit);
+
+  return givenDate.isBefore(oneYearAgo) || givenDate.isSame(oneYearAgo, 'day');
+}
+```
+* UT
+```
+import { ManipulateType } from 'dayjs';
+import MockDate from 'mockdate';
+import { isDateOlderThan } from '../dateTimeUtils';
+
+describe('isDateOlderThan', () => {
+  const mockCurrentDate = '2024-12-04T12:00:00Z';
+
+  beforeEach(() => {
+    MockDate.set(mockCurrentDate);
+  });
+
+  afterEach(() => {
+    MockDate.reset();
+  });
+
+  it.each([
+    // [timestamp, offset, unit, expected result]
+    ['2023-12-04T12:00:00Z', 1, 'year', true], // Exactly one year ago
+    ['2022-12-04T12:00:00Z', 1, 'year', true], // More than one year ago
+    ['2024-12-03T12:00:00Z', 1, 'year', false], // Less than one year ago
+    ['2024-12-04T12:00:00Z', 1, 'year', false], // Exactly today
+    ['2024-11-04T12:00:00Z', 1, 'month', true], // Exactly one month ago
+    ['2024-11-05T12:00:00Z', 1, 'month', false], // Less than one month ago
+    ['2024-12-03T12:00:00Z', 1, 'day', true], // Exactly one day ago
+    ['2024-12-03T23:59:59Z', 1, 'day', true], // Less than one day ago but same day
+    ['2024-12-04T00:00:00Z', 1, 'day', false], // Exactly today
+  ])('should return %s when timestamp is %s, offset is %d, and unit is %s', (timestamp, offset, unit, expected) => {
+    expect(isDateOlderThan(timestamp, offset, unit as ManipulateType)).toBe(expected);
+  });
+});
+```
 
 # Others
 ### Mock a child component
