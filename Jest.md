@@ -196,6 +196,9 @@ describe(`my suite`, ()=>{
   test.....
 })
 ```
+### Test custom hook
+https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
+
 # ToHaveBeenCalled
 * expect(mySpy).toHaveBeenCalledWith('test', 99, expect.anything());
 * expect(track).toHaveBeenCalledWith(
@@ -224,8 +227,6 @@ expect(() => {
 # Mock a constant dynamically
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
 
-# Test custom hook
-https://dev.to/flexdinesh/react-hooks-test-custom-hooks-with-enzyme-40ib
 
 # Date
 
