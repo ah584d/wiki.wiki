@@ -1,2 +1,59 @@
  * https://docs.bland.ai/welcome-to-bland
  * https://flowiseai.com/
+ * napkin
+ * notebook LM
+
+# Prompt tips
+- define the goal
+- provide context
+- be specific
+- stay positive
+- be impolite
+### Roles
+- act as an expert on a domain
+- frame the response to my Point Of View
+- adjust the answer to an audience
+
+### Inquiry-Powered Generation
+- create a basic game, ask me any questions necessary to output the best results
+
+```
+you are a resume writing expert who specializes in the tech industry
+your task is to edit my [resume] and adjust to fit the [job description]
+[resume]=
+[job description]= 
+```
+
+### Few shot
+- less instructions, and provide examples
+
+``` act as Ramzi, based on these [quotes]. Generetes phrases that ramzi could say.
+[quotes]=
+1.
+2.
+
+### Chain of thought
+
+concept:
+- reasoning abilities
+- reduce hallucinations
+- transparency and trust
+use key word to trigger:
+- step by step
+- explain your reasoning
+- elaborate on each step
+- breakdown yor task into steps
+- number the steps
+- first/then/before/after
+
+### Tree of thought
+
+### Meta prompting (it's like step by step but you define the steps)
+task: fix the {error} in my {code}
+Solution structure:
+1. read the code {code} and explain
+
+### RAG - Retrieval Augmented Generation
+
+
+
