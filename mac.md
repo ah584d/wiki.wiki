@@ -4,9 +4,12 @@
    - defaults write com.apple.dock springboard-rows -int 4
    - defaults write com.apple.dock ResetLaunchPad -bool TRUE;killall Dock
 
- * icons original size
+* icons original size
    - defaults delete com.apple.dock springboard-rows
    - defaults delete com.apple.dock springboard-columns;killall Dock
+
+* change spaces between up bar icons
+  - defaults -currentHost write -globalDomain NSStatusItemSpacing -int 8
 
 * refresh browser: command + shift + R
 
