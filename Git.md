@@ -155,3 +155,9 @@ or
  * unable to update local ref
    - git gc --prune=now
    - git remote prune origin
+
+ * restore deleted stash
+   - git fsck | awk '{print $3}' > tmp.txt
+   - cat tmp.txt | xargs git show > tmp2.tx
+   - search in tmp2.txt a part of your deleted code and you will find above a commit id
+   - git stash apply commit_id
