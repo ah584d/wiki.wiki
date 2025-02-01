@@ -31,3 +31,18 @@ f'{feature_name}_ENABLED'
 import pprint
 pprint.pprint(my_variable)
 ```
+
+* unpack operator
+```
+* (Single Asterisk):
+
+    Used to unpack iterables (tuples, lists, etc.) into positional arguments.
+
+    Example: sub(*args) unpacks args = (1, 7) into sub(1, 7).
+
+** (Double Asterisk):
+
+    Used to unpack dictionaries into keyword arguments.
+
+    Example: sub(**args2) unpacks args2 = {'a': 1, 'b': 2} into sub(a=1, b=2).
+```
