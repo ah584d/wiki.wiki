@@ -46,3 +46,8 @@ pprint.pprint(my_variable)
 
     Example: sub(**args2) unpacks args2 = {'a': 1, 'b': 2} into sub(a=1, b=2).
 ```
+
+* Math
+```
+2*2*2 = 2**
+```
