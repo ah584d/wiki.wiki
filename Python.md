@@ -49,5 +49,5 @@ pprint.pprint(my_variable)
 
 * Math
 ```
-2*2*2 = 2**
+2*2*2 = 2**3
 ```
