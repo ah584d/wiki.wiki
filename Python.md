@@ -51,3 +51,8 @@ pprint.pprint(my_variable)
 ```
 2*2*2 = 2**3
 ```
+
+* I/O
+```
+x=int(input('Type the number:'))
+```
