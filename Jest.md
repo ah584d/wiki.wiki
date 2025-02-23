@@ -308,7 +308,10 @@ jest.mock('../../EditSearchLocation/EditSearchLocation', () => ({
 ```
 expect(thumbIconComponent).toEqual(expect.objectContaining({ autoPlay: true, loop: false, style: { height: 30, width: 30 } }));
 ```
-
+### timers - pause during a test to let a animation to be finished
+```
+    await new Promise((r) => setTimeout(r, 1000));
+```
 * Test specific argument of spy
 ```
 // we test here only the 4th argument which has been prepared in the function 'getShopComponentsToRender'.
