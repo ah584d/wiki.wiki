@@ -274,7 +274,22 @@ describe('isDateOlderThan', () => {
   });
 });
 ```
+* When working with date in the code, it is better to mock the date in the code, in order to have constant results:
 
+```
+const MOCK_ACTUAL_TIMESTAMP = 10000;
+
+beforeEach(() => {
+  jest.spyOn(Date, 'now').mockReturnValue(MOCK_ACTUAL_TIMESTAMP);
+});
+
+and then we can control the value of date in the tests:
+
+const addresses = [
+    { address: 'address1', time: Date.now() },
+    { address: 'address2', time: Date.now() },
+];
+```
 # Others
 ### Mock a child component
  * Neutralise children tag with default export:
