@@ -31,7 +31,7 @@ your task is to edit my [resume] and adjust to fit the [job description]
 [quotes]=
 1.
 2.
-
+```
 ### Chain of thought
 
 concept:
@@ -55,9 +55,9 @@ Solution structure:
 
 ### RAG - Retrieval Augmented Generation
 
+
 ### Presentation - PPT
  - [https://gamma.app](https://gamma.app)
  - [https://pitch.com/](https://pitch.com/)
-
 
 
