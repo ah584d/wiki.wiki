@@ -55,5 +55,9 @@ Solution structure:
 
 ### RAG - Retrieval Augmented Generation
 
+### Presentation - PPT
+ - https://gamma.app
+ - https://pitch.com/
+
 
 
