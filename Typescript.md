@@ -48,6 +48,7 @@ export const MeasurementSystemValues = {
     METRIC: 'METRIC',
 } as const;
 
+export type MeasurementKey = keyof typeof MeasurementValues;
 export type MeasurementSystem = typeof MeasurementSystemValues[keyof typeof MeasurementSystemValues];
 ```
 ### Get function arguments as an array
