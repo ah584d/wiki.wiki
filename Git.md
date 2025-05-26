@@ -136,6 +136,8 @@ or
 * git checkout branch with slash
   - git checkout -b origin/rc/7.0
 
+* abort merge mess with too many conflicts
+  - git merge --abort
 
 ### Scenarios
 
