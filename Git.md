@@ -38,6 +38,46 @@ cat ~/.gitconfig
 	cmd = /Applications/Sourcetree.app/Contents/Resources/araxisgitmerge-w.sh -3 \"$BASE\" \"$LOCAL\" \"$REMOTE\" -o \"$MERGED\"
 	trustExitCode = true
 
+### Working with many rsa keys
+```
+#!/bin/bash
+
+# Navigate to the .ssh directory
+cd ~/.ssh
+
+# Check if the script argument is "perso"
+if [ "$1" == "perso" ]; then
+  # Check if already in "perso" mode
+  if [ -f id_rsa.tmp ] && [ -f id_rsa.pub.tmp ]; then
+    echo "Already in 'perso' mode."
+  else
+    # Rename id_rsa and id_rsa.pub to temporary filenames
+    mv id_rsa id_rsa.tmp
+    mv id_rsa.pub id_rsa.pub.tmp
+
+    # Rename id_rsa.github.perso and id_rsa.pub.github.perso to id_rsa and id_rsa.pub
+    mv id_rsa.github.perso id_rsa
+    mv id_rsa.pub.github.perso id_rsa.pub
+    echo "Switched to 'perso' mode."
+  fi
+elif [ "$1" == "avoda" ]; then
+  # Check if already in "avoda" mode
+  if [ -f id_rsa.github.perso ] && [ -f id_rsa.pub.github.perso ]; then
+    echo "Already in 'avoda' mode."
+  else
+    # Rename id_rsa and id_rsa.pub to temporary filenames
+    mv id_rsa id_rsa.github.perso
+    mv id_rsa.pub id_rsa.pub.github.perso
+
+    # Rename id_rsa.tmp and id_rsa.pub.tmp to id_rsa and id_rsa.pub
+    mv id_rsa.tmp id_rsa
+    mv id_rsa.pub.tmp id_rsa.pub
+    echo "Switched to 'avoda' mode."
+  fi
+else
+  echo "Invalid argument. Please use 'perso' or 'avoda' as the argument."
+fi
+```
 ## Commands
 ### Managing repos
 ### Managing files
