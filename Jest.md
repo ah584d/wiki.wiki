@@ -228,6 +228,37 @@ expect(() => {
 https://mikeborozdin.com/post/changing-jest-mocks-between-tests/
 
 
+# Mock a default module
+```
+file configuration.ts
+
+export default () => ({
+	NODE_ENV: process.env.NODE_ENV,
+	DB_HOST: process.env.DB_HOST,
+	DB_PORT: parseInt(process.env.DB_PORT ?? '5432', 10),
+	DB_USER: process.env.DB_USER,
+	DB_PASSWORD: process.env.DB_PASSWORD,
+	DB_NAME: process.env.DB_NAME,
+});
+
+so in code you will use it like :
+
+import configuration from '../../config/configuration';
+
+configuration().NODE_ENV;
+
+mock it like this when you need it in test file
+
+jest.mock('../../config/configuration', () => {
+	const actual = jest.requireActual('../../config/configuration');
+	return {
+		__esModule: true,
+		default: () => ({
+			...actual.default(),
+			FF_PG_NATIVE: false,
+		}),
+	};
+});
 # Date
 
 * code
@@ -493,6 +524,28 @@ fireEvent(swipeButton, 'layout', {
       expect(result).toBe(expected);
     });
   });
+
+
+describe('splitPriorityFilters', () => {
+		it.each`
+			description                                         | filters                                                          | priorityFields | expectedPrioritized             | expectedNonPrioritized
+			${'returns empty arrays when filters is empty'}     | ${{}}                                                            | ${[]}          | ${[]}                           | ${[]}
+			${'splits keys correctly into prioritized and non'} | ${{ a: 1, b: 2, c: 3 }}                                          | ${['a', 'c']}  | ${[['a', 1], ['c', 3]]}         | ${[['b', 2]]}
+			${'ignores falsy values and "limit" key'}           | ${{ a: 1, b: 0, c: '', d: false, e: null, limit: 10, f: 'ok' }}  | ${['a', 'f']}  | ${[['a', 1], ['f', 'ok']]}      | ${[['b', 0], ['c', ''], ['d', false]]}
+			${'all keys prioritized'}                           | ${{ x: 'foo', y: 'bar' }}                                        | ${['x', 'y']}  | ${[['x', 'foo'], ['y', 'bar']]} | ${[]}
+			${'all keys non-prioritized'}                       | ${{ m: 1, n: 2 }}                                                | ${[]}          | ${[]}                           | ${[['m', 1], ['n', 2]]}
+			${'handles mixed types'}                            | ${{ a: 1, b: 'str', c: true, d: undefined, e: null }}            | ${['b', 'c']}  | ${[['b', 'str'], ['c', true]]}  | ${[['a', 1]]}
+			${'prioritized order matches priorityFields order'} | ${{ a: 1, b: 2, c: 3 }}                                          | ${['c', 'a']}  | ${[['c', 3], ['a', 1]]}         | ${[['b', 2]]}
+			${'ignores falsy values and "extent" key'}          | ${{ a: 1, b: 0, c: '', d: false, e: null, extent: {}, f: 'ok' }} | ${['a', 'f']}  | ${[['a', 1], ['f', 'ok']]}      | ${[['b', 0], ['c', ''], ['d', false]]}
+		`('$description', ({ filters, priorityFields, expectedPrioritized, expectedNonPrioritized }) => {
+			// Act
+			const [prioritized, nonPrioritized] = splitPriorityFilters(filters, priorityFields);
+
+			// Assert
+			expect(prioritized).toEqual(expectedPrioritized);
+			expect(nonPrioritized).toEqual(expectedNonPrioritized);
+		});
+	});
 ```
 ### Helpers functions
 * toHaveStyle()
