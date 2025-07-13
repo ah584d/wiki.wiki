@@ -14,6 +14,17 @@ I used expo to create where are my stuff, and i installed both cli, npm install 
 * In-App Developer Menu
   - command + m
 
+## Start new project with expo
+* npx create-expo-app@latest
+* npm install -g expo-cli [ yy need to install it globally in order to log in and to eject the project ]
+* get logged in
+  - npx expo whoami
+  - npx expo login
+* see config
+  - npx expo config --full
+* eject ios and android folders
+  - expo prebuild
+
 ## react-native cli 
 * run: `react-native start` to start metro bundler
 * run: `react-native run-android/run-ios` to install app on emulator/simulator and get connected to running bundler in another command line
