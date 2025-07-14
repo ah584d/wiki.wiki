@@ -24,6 +24,8 @@ I used expo to create where are my stuff, and i installed both cli, npm install 
   - npx expo config --full
 * eject ios and android folders
   - expo prebuild
+* clear expo cache
+  - npx expo start --clear
 
 ## react-native cli 
 * run: `react-native start` to start metro bundler
