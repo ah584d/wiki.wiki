@@ -205,6 +205,7 @@ https://dev.to/hereisnaman/logical-or-vs-nullish-coalescing-operator-in-javascri
 customStyle?: StyleProp<ViewStyle>;
 or
 customStyle?: StyleProp<ViewProps>;
+customStyle?: StyleProp<TextStyle>;
 ```
 
 * forwardRef: https://mtsknn.fi/blog/react-fallback-ref/
