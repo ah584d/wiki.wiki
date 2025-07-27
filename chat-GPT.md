@@ -1,3 +1,0 @@
-## Prompts
-
-https://prompts.chat/
