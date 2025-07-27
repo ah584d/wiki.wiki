@@ -4,6 +4,7 @@
  * notebook LM
 
 # Prompt tips
+- https://prompts.chat/
 - define the goal
 - provide context
 - be specific
