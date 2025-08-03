@@ -21,6 +21,13 @@ do the first clone from git bash:git clone git@gitlab:xxxx<br>
 * git config --global user.name "FistName LastName"
 * git config --global user.email global-config@example.com
 
+### Global config for araxis
+core.excludesfile=/Users/xxxuser/.gitignore_global
+difftool.sourcetree.cmd=/Applications/Sourcetree.app/Contents/Resources/araxiscompare-w.sh -2 "$LOCAL" "$REMOTE"
+difftool.sourcetree.path=
+mergetool.sourcetree.cmd=/Applications/Sourcetree.app/Contents/Resources/araxisgitmerge-w.sh "$REMOTE" "$BASE" "$LOCAL" "$MERGED"
+mergetool.sourcetree.trustexitcode=true
+
 ### .gitconfig file
 
 cat ~/.gitconfig
