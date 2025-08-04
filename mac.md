@@ -13,19 +13,17 @@
 
 * refresh browser: command + shift + R
 
-* hard reset : shut down , tehn shift ctrl option and power togetger,
-after logo releaseand restrart
+* hard reset : shut down , tehn shift ctrl option and power together, after logo release and restrart
 
 * hrad reload firefox : command shift R
-https://www.fonepaw.com/hardware/trackpad-not-working-macbook.html
+  https://www.fonepaw.com/hardware/trackpad-not-working-macbook.html
 
 
 * clear DNS cache
-
- - sudo killall -HUP mDNSResponder
+  - sudo killall -HUP mDNSResponder
 
 * List of all packages installed using Homebrew
- - brew list
+  - brew list
 * update specific brew package:
 * brew upgrade deno
 * cheatsheet : https://devhints.io/homebrew
