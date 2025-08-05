@@ -200,7 +200,13 @@ or
    - git checkout <commit-hash>
    - now my branch is in detach mode [you will see "HEAD" tag]
    - create a new branch from this head 
-   - merge new branch to original   
+   - merge new branch to original
+
+ * other way to do it:
+   - go the commit one below the one you want to be in the head of the branch
+   - right click reset to this commit (hard)
+   - git push --force origin myBranchName
+
  * unable to update local ref
    - git gc --prune=now
    - git remote prune origin
