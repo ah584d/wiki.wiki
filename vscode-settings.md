@@ -37,7 +37,9 @@
         "workbench.colorCustomizations": {
               "tab.activeBorderTop": "#45e207", // Active Tab Top Highlighting
               "tab.activeBackground": "#e55c0c"
-        }
+        },
+        "breadcrumbs.enabled": true
+
 }
 ```
 launch.json
