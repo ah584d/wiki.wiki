@@ -259,6 +259,7 @@ jest.mock('../../config/configuration', () => {
 		}),
 	};
 });
+```
 # Date
 
 * code
