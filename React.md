@@ -14,19 +14,19 @@ const SVGWrapper: React.FC<Props> = ({ svgElement }) => (
 ## Equivalent syntax for adding a classname on condition
 ```
 <FilterButton
- key={tab.id}
- {...tab}
- activeFilter={activeFilter}
- handleTabClick={handleTabClick}
- className={classNames({ [styles['filter-icon-first']]: index === 0 })}/>
+   key={tab.id}
+   {...tab}
+   activeFilter={activeFilter}
+   handleTabClick={handleTabClick}
+   className={classNames({ [styles['filter-icon-first']]: index === 0 })}/>
 
 
 <FilterButton
- key={tab.id}
- {...tab}
- activeFilter={activeFilter}
- handleTabClick={handleTabClick}
- className={index === 0 ? styles['filter-icon-first'] : undefined}/>
+   key={tab.id}
+   {...tab}
+   activeFilter={activeFilter}
+   handleTabClick={handleTabClick}
+   className={index === 0 ? styles['filter-icon-first'] : undefined}/>
 
 
 interface FilterButtonProps{
@@ -35,5 +35,5 @@ interface FilterButtonProps{
      className?: string;
 }
 
-index === 0 ? styles['filter-icon-first'] : undefined
+
 
