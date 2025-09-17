@@ -60,5 +60,6 @@ Solution structure:
 ### Presentation - PPT
  - [https://gamma.app](https://gamma.app)
  - [https://pitch.com/](https://pitch.com/)
+ - [https://notegpt.io/ai-keynote-generator](https://notegpt.io/ai-keynote-generator)
 
 
