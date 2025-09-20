@@ -62,6 +62,7 @@ adb start-server
 
 * in android studio go to `build--> generate APK--> `
 * cd android/app/release && adb install app-release.apk
+* when there is several devices connected to your computer use the command: adb -s device_id install myapp.apk
 
 ## Emulator troubleshooting
 * clean up old application
