@@ -44,8 +44,8 @@ e.g. MyEnum[getEnumKeyByValue(MyEnum)('myStringValue') as keyof typeof MyEnum]
 ### Alternative to enum
 ```
 export const MeasurementSystemValues = {
-    IMPERIAL: 'IMPERIAL',
-    METRIC: 'METRIC',
+    IMPERIAL: 'imperial',
+    METRIC: 'imperial',
 } as const;
 
 export type MeasurementKey = keyof typeof MeasurementValues;
