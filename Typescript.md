@@ -83,7 +83,7 @@ export type RequestStatus  = 'loading' | 'idle' | 'error';
 ```
 ## Types
 
-### Create conditional type
+### Create conditional type (discriminated union)
 ```
 type LoginAction = 
  | { type: string}
@@ -131,7 +131,7 @@ const result2: Check<42> = 42;
 console.log(result1); // Output: true
 console.log(result2); // Output: 42
 ```
-### Coupling two interfaces fields between them
+### Coupling two interfaces fields between them [Interfaces with Inheritance]
 
 ```
 
@@ -166,8 +166,10 @@ interface Child2 extends Parent {
 
 type Child = Child1 | Child2;
 
-By this way we must provide one of the option field3 or field4, but we can't omit both of them (things which was possible before this implementation because both are optionnals)
+By this way we must provide one of the option field3 or field4, but we can't omit both of them (things which was possible before this implementation because both are optional)
+Another option is to use discriminated union
 
+type Child = { field4: {}, field1: string, field2: string} | { field3: boolean, field1: string, field2: string };
 ```
 
 ### Decorator
