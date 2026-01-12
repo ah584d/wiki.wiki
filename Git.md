@@ -191,7 +191,7 @@ or
 
 ### worktrees
 
- - git worktree add -b <new-branch-name> <path/to/new-worktree> <start-point-branch>
+ - ```git worktree add -b <new-branch-name> <path/to/new-worktree> <start-point-branch>```
 
 ### Scenarios
 
