@@ -186,6 +186,8 @@ or
 * abort merge mess with too many conflicts
   - git merge --abort
 
+* fetch all and delete obsolete references
+  - git fetch --all --prune
 ### Scenarios
 
  * cancel many commits
@@ -216,3 +218,4 @@ or
    - cat tmp.txt | xargs git show > tmp2.tx
    - search in tmp2.txt a part of your deleted code and you will find above a commit id
    - git stash apply commit_id
+ 
