@@ -188,6 +188,11 @@ or
 
 * fetch all and delete obsolete references
   - git fetch --all --prune
+
+### worktrees
+
+ - git worktree add -b <new-branch-name> <path/to/new-worktree> <start-point-branch>
+
 ### Scenarios
 
  * cancel many commits
