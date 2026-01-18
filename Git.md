@@ -190,8 +190,27 @@ or
   - git fetch --all --prune
 
 ### worktrees
-
+ - ```git worktree list```
  - ```git worktree add -b <new-branch-name> <path/to/new-worktree> <start-point-branch>```
+ - remove worktree:
+
+```
+# 1. (Optional) confirm the path
+git worktree list
+arthur/dap_1                         9ebee9d09d [v26.1]
+arthur/dap_1.worktrees/bug_download  5a11ca87e5 [ar-00500/download_template_FE]
+arthur/dap_1.worktrees/cow_free      5f2f0d87de [tmp/status_ehb_upload]
+
+# 2. Remove the worktree by its path
+git worktree remove arthur/dap_1.worktrees/bug_download
+
+# 3. (Optional) manually delete the now-empty directory:
+rm -rf arthur/dap_1.worktrees/bug_download
+
+# 4. Delete the branch
+git branch -d ar-00500/download_template_FE
+
+```
 
 ### Scenarios
 
