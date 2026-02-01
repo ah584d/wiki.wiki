@@ -193,7 +193,6 @@ or
  - ```git worktree list```
  - ```git worktree add -b <new-branch-name> <path/to/new-worktree> <start-point-branch>```
  - remove worktree:
-
 ```
 # 1. (Optional) confirm the path
 git worktree list
@@ -210,6 +209,15 @@ rm -rf arthur/dap_1.worktrees/bug_download
 # 4. Delete the branch
 git branch -d ar-00500/download_template_FE
 
+```
+
+ - reuse an existing worktree after having merge it branch:
+```
+ # 1. fetch the 'master' to whitch you want to start teh new branch in the worktree
+git fetch origin master
+
+ # 2.create & switch to your feature branch at that commit
+git switch -c feature/my-new-task origin/v26.1
 ```
 
 ### Scenarios
