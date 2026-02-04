@@ -75,11 +75,15 @@ Include:
  - Main user flows / sequence steps. 
  - Error handling and observability. 
  - Security/privacy considerations. 
+
 Open questions / risks. 
-Constraints:
-do not invent requirements;
+
+Constraints: do not invent requirements;
+
 list unknowns as Open Questions.
+
 Don't write any code - just an MD file.
+
 put in a new folder.
 Be extensive and very specified. Note that we will break this HLD do smaller LLD so all relevant data should be there.
 
