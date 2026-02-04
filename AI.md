@@ -62,4 +62,20 @@ Solution structure:
  - [https://pitch.com/](https://pitch.com/)
  - [https://notegpt.io/ai-keynote-generator](https://notegpt.io/ai-keynote-generator)
 
+# Spec Driven Development
 
+You are a senior software architect. Read the following Markdown requirements and produce a High-Level Design (HLD).
+Include:
+Goals and non-goals
+Assumptions and constraints
+Architecture diagram (text form is fine)
+Key components/services and responsibilities
+Data model (high level)
+Main user flows / sequence steps
+Error handling and observability
+Security/privacy considerations
+Open questions / risks
+Constraints: do not invent requirements; list unknowns as Open Questions.
+Don't write any code - just an MD file.
+put in a new folder.
+Be extensive and very specified. Note that we will break this HLD do smaller LLD so all relevant data should be there.
