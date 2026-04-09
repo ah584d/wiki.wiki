@@ -164,3 +164,38 @@ Result: Element gets [transform: translateX(0)](vscode-file://vscode-app/Applica
 Result: Parent keeps [translateX(-100%)](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html), only child gets [translateX(0)](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) ❌
 
 Summary: Use & to override properties on the same element. Without &, you're styling a child element.
+
+### Concatenation Example
+
+```
+.button {
+  padding: 10px;
+  background: blue;
+  
+  &-primary {        // → .button-primary (NEW class name)
+    background: green;
+  }
+  
+  &-secondary {      // → .button-secondary (NEW class name)
+    background: gray;
+  }
+  
+  &-large {          // → .button-large (NEW class name)
+    padding: 20px;
+  }
+}
+```
+
+Compiled CSS:
+```
+.button { padding: 10px; background: blue; }
+.button-primary { background: green; }
+.button-secondary { background: gray; }
+.button-large { padding: 20px; }
+```
+Usage:
+```
+<button className="button-primary">Save</button>
+<button className="button-secondary">Cancel</button>
+<button className="button-large">Big Button</button>
+```
