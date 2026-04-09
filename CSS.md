@@ -125,3 +125,42 @@ button{
  <button>subscribe</button>
 </form>
 ```
+
+### Parent selector
+#### Example 1: WITH & - Override Parent Properties
+
+```
+.container {
+  transform: translateX(-100%);
+  transition: transform 500ms;
+  
+  &.open {  // → .container.open (both classes on SAME element)
+    transform: translateX(0);      // ✅ OVERRIDES parent transform
+    transition: transform 900ms;   // ✅ OVERRIDES parent transition
+  }
+}
+<div className="container open">  {/* Both classes on same element */}
+```
+Result: Element gets [transform: translateX(0)](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) and transition: 900ms ✅
+
+#### Example 2: WITHOUT & - Does NOT Override
+
+```
+.container {
+  transform: translateX(-100%);
+  transition: transform 500ms;
+  
+  .open {  // → .container .open (child element)
+    transform: translateX(0);   // ❌ Only applies to CHILD with .open
+  }
+}
+
+<div className="container">           {/* Gets transform: translateX(-100%) */}
+  <div className="open">              {/* Gets transform: translateX(0) */}
+  </div>
+</div>
+```
+
+Result: Parent keeps [translateX(-100%)](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html), only child gets [translateX(0)](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) ❌
+
+Summary: Use & to override properties on the same element. Without &, you're styling a child element.
