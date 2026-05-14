@@ -106,3 +106,13 @@ For each component include:
 Don't write any code - just an MD file.
 Be extensive and very specified. The SSD should very verbose so implementation tasks can be generated from it.
 Do the SSD as development phases so I can run on it iteratively.
+
+
+### SKills required for jobs
+
+
+
+    Agent Orchestration: Practical experience with planning, tool routing, and memory management.
+    Context Engineering: Expertise in optimizing context within agentic workflows.
+    LLMOps & Data: Experience with LLMOps, embedding models, data pipelines, and vector databases.
+    Code GenAI & RAG: Familiarity with using GenAI for code generation and analysis, including RAG.
