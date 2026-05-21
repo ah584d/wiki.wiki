@@ -121,3 +121,4 @@ Do the SSD as development phases so I can run on it iteratively.
 ## FE Skills
 
 https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md
+https://github.com/mattpocock/skills
