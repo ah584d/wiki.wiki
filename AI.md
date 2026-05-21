@@ -116,3 +116,8 @@ Do the SSD as development phases so I can run on it iteratively.
     Context Engineering: Expertise in optimizing context within agentic workflows.
     LLMOps & Data: Experience with LLMOps, embedding models, data pipelines, and vector databases.
     Code GenAI & RAG: Familiarity with using GenAI for code generation and analysis, including RAG.
+
+
+## FE Skills
+
+https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md
