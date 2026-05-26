@@ -219,6 +219,12 @@ git fetch origin master
  # 2.create & switch to your feature branch at that commit
 git switch -c feature/my-new-task origin/v26.1
 ```
+### Source Tree
+
+ - use tabs instead of multiple windows:
+```
+defaults delete -app Sourcetree AppleWindowTabbingMode
+```
 
 ### Scenarios
 
