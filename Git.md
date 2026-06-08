@@ -192,6 +192,7 @@ or
 ### worktrees
  - ```git worktree list```
  - ```git worktree add -b <new-branch-name> <path/to/new-worktree> <start-point-branch>```
+ - tie an existing branch to a worktree ```git worktree add <existing-branch-name> <path/to/new-worktree> <start-point-branch>```
  - remove worktree:
 ```
 # 1. (Optional) confirm the path
