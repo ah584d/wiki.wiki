@@ -131,7 +131,12 @@ launch.json
 ### Create a plugin
  - Login to Azure Devops, not regular Azure portal
  - https://aex.dev.azure.com/me 
- - create a new organization
+ - create a new organization, the project
  - create new personal access token, and in Scopes select Marketplace [acquire, manage]
  - copy your token and go to: https://marketplace.visualstudio.com/manage
  - follow instructions : https://marketplace.visualstudio.com/manage/publishers/id_of_your_publisher
+ - see script in https://github.com/ah584d/vscode-plugin-pr-status/blob/main/package.json
+   - `pnpm build`
+   - `pnpm publish:login` [here you will be asked to paste the key that you generated in website https://aex.dev.azure.com/me]
+   - `pnpm publish`
+   
