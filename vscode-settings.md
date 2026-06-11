@@ -1,3 +1,6 @@
+Save global preferences in
+cat ~/Library/Application\ Support/Code/User/settings.json
+in you want the customisations to apply to all your instances of vscode
 ```
 {
     "workbench.colorTheme": "Visual Studio Dark",
