@@ -124,3 +124,9 @@ launch.json
 
 * Intellisense
    - Options + esc
+
+### Create a plugin
+ - Login to Azure Devops, not regular Azure portal
+ - https://aex.dev.azure.com/me 
+ - create a new organization
+ - 
