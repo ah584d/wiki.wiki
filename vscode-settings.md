@@ -132,4 +132,6 @@ launch.json
  - Login to Azure Devops, not regular Azure portal
  - https://aex.dev.azure.com/me 
  - create a new organization
- - 
+ - create new personal access token, and in Scopes select Marketplace [acquire, manage]
+ - copy your token and go to: https://marketplace.visualstudio.com/manage
+ - follow instructions : https://marketplace.visualstudio.com/manage/publishers/id_of_your_publisher
