@@ -10,7 +10,7 @@ do the first clone from git bash:git clone git@gitlab:xxxx<br>
 
 ### Generate key for mac/windows:
 
-* ssh-keygen -t rsa -b 2048 -C "xxx@xxx.com"
+* ssh-keygen -t rsa -b 3072 -C "xxx@xxx.com"
   - the value "your@mail.com" MUST fit the value of field "title" in github ssh add key page
   - if you need to change the default key name use option: ssh-keygen -t rsa -C "xxx@xxx.com" -f ~/.ssh/my_key_rsa
   - the key is generated here: C:\Users\xxx\.ssh or un mac in /Users/you/.ssh/id_rsa
