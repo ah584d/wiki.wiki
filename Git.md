@@ -85,6 +85,22 @@ else
   echo "Invalid argument. Please use 'perso' or 'avoda' as the argument."
 fi
 ```
+
+or use alias:
+ - create file config in ~/.ssh
+
+with the following content:
+
+```
+# Repo 2
+Host personal    
+   HostName github.com
+   User git    IdentityFile ~/.ssh/id_rsa_personal
+
+# WorkHost github.com-work  
+   HostName github.com  
+   User git  IdentityFile ~/.ssh/id_rsa_work
+```
 ## Commands
 ### Managing repos
 ### Managing files
