@@ -10,6 +10,10 @@
 - be specific
 - stay positive
 - be impolite
+- when you want to edit a picture use this prompt:
+```
+Perform a surgical edit. Change only [describe change]. Preserve every other aspect of the image exactly as it is, including composition, perspective, lighting, colors, textures, text, proportions, and all objects. Do not introduce any additional changes or improvements.
+```
 ### Roles
 - act as an expert on a domain
 - frame the response to my Point Of View
