@@ -29,7 +29,7 @@ mergetool.sourcetree.cmd=/Applications/Sourcetree.app/Contents/Resources/araxisg
 mergetool.sourcetree.trustexitcode=true
 
 ### .gitconfig file
-
+```
 cat ~/.gitconfig
 [user]
 	name = my name
@@ -44,7 +44,7 @@ cat ~/.gitconfig
 [mergetool "sourcetree"]
 	cmd = /Applications/Sourcetree.app/Contents/Resources/araxisgitmerge-w.sh -3 \"$BASE\" \"$LOCAL\" \"$REMOTE\" -o \"$MERGED\"
 	trustExitCode = true
-
+```
 ### Working with many rsa keys
 ```
 #!/bin/bash
@@ -230,7 +230,7 @@ git branch -d ar-00500/download_template_FE
 
  - reuse an existing worktree after having merge it branch:
 ```
- # 1. fetch the 'master' to whitch you want to start teh new branch in the worktree
+ # 1. fetch the 'master' to which you want to start the new branch in the worktree
 git fetch origin master
 
  # 2.create & switch to your feature branch at that commit
