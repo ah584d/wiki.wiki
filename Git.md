@@ -209,6 +209,7 @@ or
  - ```git worktree list```
  - ```git worktree add -b <new-branch-name> <path/to/new-worktree> <start-point-branch>```
  - tie an existing branch to a worktree ```git worktree add /Users/xxx/dap_1.worktrees/fresh_horse origin/ah584d/ar-00000/grpc_error_skill```
+
  - remove worktree:
 ```
 # 1. (Optional) confirm the path
@@ -236,12 +237,12 @@ git fetch origin master
  # 2.create & switch to your feature branch at that commit
 git switch -c feature/my-new-task origin/v26.1
 ```
-### Source Tree
 
- - use tabs instead of multiple windows:
+- rename a worktree:
 ```
-defaults delete -app Sourcetree AppleWindowTabbingMode
+git worktree move /Users/ah/_avoda/artemis/dap_1.worktrees/cow_free /Users/ah/_avoda/artemis/dap_1.worktrees/green_2
 ```
+
 
 ### Scenarios
 
