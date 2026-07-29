@@ -35,6 +35,10 @@
 
 * jump head of line / end of line : ctrl + a / ctrl + e
 
+* Source Tree - use tabs instead of multiple windows:
+```
+defaults delete -app Sourcetree AppleWindowTabbingMode
+```
 ### Keyboard shortcuts
 
 * jump start of line: Ctrl +A
