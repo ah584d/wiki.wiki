@@ -207,7 +207,7 @@ or
 
 ### worktrees
  - ```git worktree list```
- - ```git worktree add -b <new-branch-name> <path/to/new-worktree> <start-point-branch>```
+ - ```git worktree add -b <new-branch-name> <path/to/new-worktree> /origin/main```
  - tie an existing branch to a worktree ```git worktree add /Users/xxx/dap_1.worktrees/fresh_horse origin/ah584d/ar-00000/grpc_error_skill```
 
  - remove worktree:
