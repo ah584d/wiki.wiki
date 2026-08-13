@@ -38,4 +38,8 @@
     - go to "מסלולים"
     - import file
     - press "שלח להתקן"
-    - in the watch, long press middle button and navigate 
+    - in the watch Press the top-right Start/Stop button to open your activity list.
+    - Select your activity type (e.g., Run, Trail Run, or Bike). 
+    - Do not start the timer yet.
+    - Hold the middle-left Up/Menu button for 2 seconds to open the options menu.
+    - Scroll down and select Navigation.Scroll down and select Courses.Look for your track name in the list
