@@ -29,3 +29,13 @@
     Press and hold the “Circle Arrow” button (bottom right button)
     While continuing to hold the “Circle Arrow” button, press and hold the “Power” button
     Select “Yes” when prompted
+
+## Load track
+    - open https://mapeak.com
+    - select way
+    - export single route gpx
+    - open garmin connect
+    - go to "מסלולים"
+    - import file
+    - press "שלח להתקן"
+    - in the watch, long press middle button and navigate 
