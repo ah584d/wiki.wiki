@@ -22,11 +22,18 @@ do the first clone from git bash:git clone git@gitlab:xxxx<br>
 * git config --global user.email global-config@example.com
 
 ### Global config for araxis
-core.excludesfile=/Users/xxxuser/.gitignore_global
-difftool.sourcetree.cmd=/Applications/Sourcetree.app/Contents/Resources/araxiscompare-w.sh -2 "$LOCAL" "$REMOTE"
-difftool.sourcetree.path=
-mergetool.sourcetree.cmd=/Applications/Sourcetree.app/Contents/Resources/araxisgitmerge-w.sh "$REMOTE" "$BASE" "$LOCAL" "$MERGED"
-mergetool.sourcetree.trustexitcode=true
+
+git config --global merge.tool meld
+git config --global diff.tool meld
+
+git config --global mergetool.meld.cmd '/Applications/Meld.app/Contents/MacOS/Meld --auto-merge "$LOCAL" "$BASE" "$REMOTE" --output="$MERGED"'
+git config --global difftool.meld.cmd '/Applications/Meld.app/Contents/MacOS/Meld "$LOCAL" "$REMOTE"
+
+git config --global mergetool.sourcetree.cmd '/Applications/Meld.app/Contents/MacOS/Meld --auto-merge "$LOCAL" "$BASE" "$REMOTE" --output="$MERGED"'
+git config --global difftool.sourcetree.cmd '/Applications/Meld.app/Contents/MacOS/Meld "$LOCAL" "$REMOTE"'
+
+git config --global mergetool.meld.trustexitcode false
+git config --global mergetool.sourcetree.trustexitcode false
 
 ### .gitconfig file
 ```
@@ -38,55 +45,10 @@ cat ~/.gitconfig
 	excludesfile = /Users/xxx/.gitignore_global
 [commit]
 	template = /Users/xxx/.stCommitMsg
-[difftool "sourcetree"]
-	cmd = /Applications/Sourcetree.app/Contents/Resources/araxiscompare-w.sh -2 \"$LOCAL\" \"$REMOTE\"
-	path =
-[mergetool "sourcetree"]
-	cmd = /Applications/Sourcetree.app/Contents/Resources/araxisgitmerge-w.sh -3 \"$BASE\" \"$LOCAL\" \"$REMOTE\" -o \"$MERGED\"
-	trustExitCode = true
+
 ```
-### Working with many rsa keys
-```
-#!/bin/bash
-
-# Navigate to the .ssh directory
-cd ~/.ssh
-
-# Check if the script argument is "perso"
-if [ "$1" == "perso" ]; then
-  # Check if already in "perso" mode
-  if [ -f id_rsa.tmp ] && [ -f id_rsa.pub.tmp ]; then
-    echo "Already in 'perso' mode."
-  else
-    # Rename id_rsa and id_rsa.pub to temporary filenames
-    mv id_rsa id_rsa.tmp
-    mv id_rsa.pub id_rsa.pub.tmp
-
-    # Rename id_rsa.github.perso and id_rsa.pub.github.perso to id_rsa and id_rsa.pub
-    mv id_rsa.github.perso id_rsa
-    mv id_rsa.pub.github.perso id_rsa.pub
-    echo "Switched to 'perso' mode."
-  fi
-elif [ "$1" == "avoda" ]; then
-  # Check if already in "avoda" mode
-  if [ -f id_rsa.github.perso ] && [ -f id_rsa.pub.github.perso ]; then
-    echo "Already in 'avoda' mode."
-  else
-    # Rename id_rsa and id_rsa.pub to temporary filenames
-    mv id_rsa id_rsa.github.perso
-    mv id_rsa.pub id_rsa.pub.github.perso
-
-    # Rename id_rsa.tmp and id_rsa.pub.tmp to id_rsa and id_rsa.pub
-    mv id_rsa.tmp id_rsa
-    mv id_rsa.pub.tmp id_rsa.pub
-    echo "Switched to 'avoda' mode."
-  fi
-else
-  echo "Invalid argument. Please use 'perso' or 'avoda' as the argument."
-fi
-```
-
-or use alias:
+** Multiple github accounts
+use alias:
  - create file config in ~/.ssh
 
 with the following content:
