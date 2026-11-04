@@ -169,7 +169,8 @@ or
 
 ### worktrees
  - ```git worktree list```
- - ```git worktree add -b <new-branch-name> <path/to/new-worktree> /origin/main```
+ - ```git worktree add -b <new-branch-name> <path/to/new-worktree> origin/main```
+ - `` e.g. git worktree add -b ah584d/bug_fix ../my_repo_name.worktrees/purple /origin/main````
  - tie an existing branch to a worktree ```git worktree add /Users/xxx/dap_1.worktrees/fresh_horse origin/ah584d/ar-00000/grpc_error_skill```
 
  - remove worktree:
